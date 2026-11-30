@@ -1,9 +1,9 @@
 import init,{RelateDb} from '@relate/relate-wasm';
 import wasmUrl from '@relate/relate-wasm/relate_bg.wasm?url';
 import './style.css';
-import {parseDiff} from './src/diff.mjs';
-import {riskSummary,prComment,agentPrompt,fullBrief} from './src/report.mjs';
-import {analyze,extensions,excluded} from './src/core.mjs';
+import {parseDiff} from '../src/diff.mjs';
+import {riskSummary,prComment,agentPrompt,fullBrief} from '../src/report.mjs';
+import {analyze,extensions,excluded} from '../src/core.mjs';
 
 await init({module_or_path:wasmUrl});
 const db=new RelateDb();

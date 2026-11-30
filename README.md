@@ -1,68 +1,81 @@
 # Reachline
 
-Evidence-first change review for TypeScript repos, built on Relate. Name chosen by the author; not a trademark search.
+**Before you change a file, see what follows.** Reachline parses a TypeScript repo locally, builds the import graph in Relate, and shows every file and test your change can reach, with the source line behind every hop, plus an honest list of what the graph cannot know. Nothing is uploaded. No account, no API key, no paid service.
 
-Before you change a file, see which files and tests can reach it through imports, with the source line behind every hop, and see what the analysis could not resolve. Unknown is reported as a result, never as a pass.
+![Reachline reviewing a change in the ky repository](docs/screenshots/polish-desktop.png)
 
-## What it does
+## Why
 
-- Parses a TS/JS project locally with the TypeScript compiler AST. Static imports, re-exports, type-only imports, `require`, and literal dynamic `import()`. Resolves relative paths and tsconfig `baseUrl` / `paths` aliases.
-- Every edge keeps its line number and a hash of the source file. File bodies are never stored.
-- Loads the graph into Relate (WASM 1.4.0, in the browser) and runs the real Cypher: a reach query and one `shortestPath` per affected file, up to eight hops.
-- Separates what it knows from what it does not: external packages, unresolved local or alias imports, non-literal dynamic imports, parse errors, skipped symlinks and oversize files.
-- With `--git`, adds a COCHANGES graph from `git log` and lists files that changed together in history but have no import path. Advisory, with measured limits in `docs/DIFFERENTIATOR.md`.
-- Paste a `git diff` and the changed files are detected (modified, added, deleted, renamed). Several files at once are analyzed together. Files not in the graph, such as configs, docs and new files, are listed as unknown effects.
-- Choose a project folder in the page and it is analyzed in the browser with the TypeScript compiler, no CLI and no upload. The result is identical to the command-line importer (same snapshot id on two real repos). No git history this way; use `--git` for that.
-- One-line risk summary at the top. It is rule-based from facts, not a score: narrow, moderate or wide by files reached (5 or more or 8% of non-test files is moderate, 25 or more or 25% is wide), plus every blind spot found (unresolved imports in the affected files, changed files not in the graph, cycles, history-only partners).
-- Copy the result as a PR comment or as an agent prompt, or download the full brief.
-- Flags import cycles, and offers a "runtime imports only" toggle that drops type-only edges.
-- Exports a Markdown review brief. Builds a native persistent Relate store (`scripts/persist.py`).
+Reviewers and coding agents change files blind: the blast radius of an edit usually shows up as the next failing build. Reachline makes the blast radius visible before the change, and says plainly when it does not know.
 
-## Evidence
+## Quick start (two minutes)
 
-Two pinned real-repo checks: sindresorhus/ky (98 TS files, 190 edges, `docs/EVAL-ky.md`) and shadcn-ui/taxonomy (129 files, tsconfig `@/*` aliases, `docs/EVAL-taxonomy.md`). Reach sets matched an independent BFS, all shortest paths verified, a real cycle hand-checked. Runtime-only mode on `source/utils/merge.ts` drops 15 downstream files and 38 tests to 3 and 36, hand-verified. Related tools and honest limits: `docs/DIFFERENTIATOR.md`.
-
-## Try it in two minutes
-
-```
+```bash
 npm ci
 npm run dev
 ```
 
-Open the printed local URL. Pick a sample graph from the dropdown (the ky and taxonomy samples are real MIT-licensed repos at pinned commits; they contain paths, line numbers, hashes and commit ids, no source and no author names), choose a changed file, and read the paths, unknowns and history panel. Tick "Runtime imports only" to drop type-only edges.
+Open the printed local URL. Pick a sample graph from the dropdown (sindresorhus/ky and shadcn-ui/taxonomy, real MIT-licensed repos at pinned commits; samples contain paths, line numbers, hashes and commit ids, no source and no author names), choose a changed file, and read the paths, unknowns and history panel. Tick "Runtime imports only" to drop type-only edges.
 
-## Relate capabilities used
+Or point it at your own work: paste a `git diff` and the changed files are detected automatically, or choose a local project folder and it is analyzed in your browser, byte-identical to the CLI result on the repos checked.
 
-- `@relate/relate-wasm` 1.4.0 in the browser: `CREATE` nodes and relationships with properties, variable-length paths, `shortestPath`, `nodes(p)`, `relationships(p)`, `DISTINCT`, `ORDER BY`, undirected relationship match.
-- `relate-db` 1.4.0 (Python) for a native persistent `.rl` store (`scripts/persist.py`). A prebuilt `fixture.rl` of the synthetic fixture is included.
-- No LLM, no paid service, no API key.
+## How Relate is used
 
-## Run it
+- **`@relate/relate-wasm` 1.4.0 in the browser.** The import graph is loaded with `CREATE` statements, then queried with real Cypher: one variable-length reach query and one `shortestPath` per affected file (up to eight hops), using `nodes(p)`, `relationships(p)`, `DISTINCT`, `ORDER BY` and undirected relationship matching. The page shows the actual Cypher it ran.
+- **Two graphs in one store.** `IMPORTS` edges from the TypeScript AST, each with its source line and file hash, plus `COCHANGES` edges from `git log`. That combination answers a question neither graph answers alone: which files changed together in history but have no import path?
+- **`relate-db` 1.4.0 (Python).** `scripts/persist.py` builds a native persistent `.rl` store from a snapshot; a prebuilt store for the synthetic fixture ships in `fixtures/checkout/fixture.rl`.
 
-Node 22+. No API key, account or paid service.
+## What you get
 
+- Change impact: downstream files and reachable tests, each with its shortest import path and the source line behind every hop.
+- A one-line risk reading (narrow, moderate or wide) computed from counts, with every blind spot listed. A reading aid, not a score.
+- Unknowns reported as results, never passed over: external packages, unresolved aliases, non-literal dynamic imports, parse errors, skipped files.
+- History-only partners: files that changed together but share no import path. Advisory, measured in [docs/evals/cochange-backtest.md](docs/evals/cochange-backtest.md).
+- A runtime-only toggle that drops type-only edges (49 of 190 edges on ky), and import-cycle flagging.
+- One-tap exports: copy as a PR comment, copy as a coding-agent prompt, or download the full Markdown brief.
+
+<p>
+  <img src="docs/screenshots/m1-top.png" width="280" alt="Reachline on a phone: diff input and changed files">
+  <img src="docs/screenshots/m2-bottom.png" width="280" alt="Reachline on a phone: risk summary and results">
+</p>
+
+## Checked on real repos
+
+| Repo (pinned commit) | Files | Edges | Result |
+|---|---|---|---|
+| [sindresorhus/ky](docs/evals/ky.md) @ 3541888 | 98 TS | 190 | Reach sets and every shortest path matched an independent BFS; a real import cycle found and hand-checked |
+| [shadcn-ui/taxonomy](docs/evals/taxonomy.md) @ 298a885 | 129 | 258 | tsconfig `@/*` aliases resolved; every importer of a sample component accounted for |
+
+Two repos so far; that is the honest sample size.
+
+## Honest limits
+
+- File-level reachability, not symbol-level. A reachable test is not proof of coverage. No tests are executed.
+- Static imports, re-exports, type-only imports, `require` and literal dynamic `import()`. Aliases: tsconfig `baseUrl` / `paths` at the repo root only (no `extends`, project references or package exports maps).
+- Eight-hop reach bound. Browser folder analysis caps at 2000 code files / 20 MB and carries no git history; use the CLI with `--git` for history.
+- The history signal is weak and advisory: about 25% precision at about one suggestion per change on ky.
+- Verified in Brave and headless Firefox 157; not tested in Safari.
+
+## Related tools
+
+- [Blastline](https://github.com/Nxtsoft/blastline): symbol-level test selection for CI, with a GitHub Action and MCP server. Deeper on selection, not built on Relate. Reachline is file-level and does not claim otherwise.
+- [PR Impact Map](https://devpost.com/software/pr-impact-map): Relate hackathon entry whose page describes a predefined graph, with automatic discovery as future work. Reachline builds the graph from your code, locally, and shows the evidence behind every answer.
+
+## Develop
+
+Node 22+.
+
+```bash
+npm test                                              # 13 tests
+npm run build                                         # production build
+node src/importer.mjs path/to/repo graph.json [--git] # snapshot a repo (refuses to overwrite)
+node scripts/eval-relate.mjs graph.json src/file.ts   # cross-check Relate against an independent BFS
+node scripts/backtest-cochange.mjs path/to/repo 60 10 # time-split test of the history signal
+python3 scripts/persist.py graph.json store.rl        # native Relate store (needs relate-db)
 ```
-npm ci
-npm test
-node src/importer.mjs path/to/repo graph.json [--git]   # refuses to overwrite; --git reads git log only
-npm run dev                                     # then load graph.json in the page
-node scripts/eval-relate.mjs graph.json src/some/file.ts   # check Relate against an independent BFS
-node scripts/backtest-cochange.mjs path/to/repo 60 10   # time-split check of the history signal
-python3 scripts/persist.py graph.json repo.rl   # optional, needs relate-db
-```
 
-`graph.json` contains file paths, import specifiers, line numbers and hashes. Review it before sharing.
+Layout: `web/` is the browser app (vite entry), `src/` the analyzer and CLI, `scripts/` evaluation and persistence, `test/` the node tests, `fixtures/` synthetic test repos, `public/samples/` pinned real-repo snapshots, `docs/` evals, example exports and screenshots.
 
-## Limits
+A graph snapshot contains file paths, import specifiers, line numbers and hashes, never file bodies. Review it before sharing.
 
-- Folder picking uses the standard directory input. The browser lists every file in the folder, including node_modules, but only reads the code files that are not in excluded folders. Hidden folders, symlinks and files over 1 MB or beyond 2000 code files are skipped or refused. Folder picking verified in Brave and headless Firefox 157: same 98-file snapshot id as the CLI on the ky sample. Not tested in Safari.
-- The risk level is a reading aid. It does not predict breakage.
-
-- File-level reachability, not symbols. A reachable test is not proof of coverage. No tests are executed.
-- Alias support is tsconfig `baseUrl` / `paths` at the repo root only. No `extends`, project references or package exports maps.
-- Eight-hop bound. 2000-file cap in the browser.
-- Evaluated on two real repos so far.
-
-Related tools and what is and is not claimed: `docs/DIFFERENTIATOR.md`.
-
-Licence: MIT. Uses `@relate/relate-wasm` (Apache-2.0). Not yet published or submitted.
+Licence: MIT. Uses `@relate/relate-wasm` (Apache-2.0).

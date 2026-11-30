@@ -1,21 +1,20 @@
 {
   "name": "reachline",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Evidence-first change review for TypeScript repos, built on Relate",
+  "private": true,
+  "author": "arbonomous",
+  "license": "MIT",
+  "keywords": ["relate", "neo4j", "change-impact", "typescript", "code-review"],
   "scripts": {
     "test": "node --test test/importer.test.mjs test/ui-logic.test.mjs",
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "preview": "vite preview --host 127.0.0.1"
   },
-  "keywords": [],
-  "author": "",
-  "license": "MIT",
   "dependencies": {
     "@relate/relate-wasm": "1.4.0",
     "typescript": "5.9.3",
     "vite": "8.4.0"
-  },
-  "private": true
+  }
 }
