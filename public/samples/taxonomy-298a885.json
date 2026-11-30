@@ -1,0 +1,5132 @@
+{
+  "schema": "reachline/v1",
+  "files": [
+    {
+      "path": "app/(auth)/layout.tsx",
+      "hash": "d788718dbf4a8fda35e40a6464f57b466bec0d7d39cf387804bc2a4851da388c",
+      "test": false
+    },
+    {
+      "path": "app/(auth)/login/page.tsx",
+      "hash": "a6668362c95301c2d4e3cd9bb91357261aa31a7f28a496e908d02c1531c72967",
+      "test": false
+    },
+    {
+      "path": "app/(auth)/register/page.tsx",
+      "hash": "adbf8d5215f780bc3cd3c6065aaa963d9c72f42fb0e684c7cdcacd5a755dd0b8",
+      "test": false
+    },
+    {
+      "path": "app/(dashboard)/dashboard/billing/loading.tsx",
+      "hash": "a1d7a589cf5cbfa498aa5727811f3c3dd6cb381089e82270c27aa18380014e0a",
+      "test": false
+    },
+    {
+      "path": "app/(dashboard)/dashboard/billing/page.tsx",
+      "hash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c",
+      "test": false
+    },
+    {
+      "path": "app/(dashboard)/dashboard/layout.tsx",
+      "hash": "5ea47d38ec3aa1889a59d743e33dcad9d1c8a754642f919c03cca3578d12cc1d",
+      "test": false
+    },
+    {
+      "path": "app/(dashboard)/dashboard/loading.tsx",
+      "hash": "bef454bee7939c8c83b10f61532becf020ae57be844910f2c788966206f48e71",
+      "test": false
+    },
+    {
+      "path": "app/(dashboard)/dashboard/page.tsx",
+      "hash": "83d63d968b9726a31eb158e94d59022fb58a8966c87e71227502785fb54e43ea",
+      "test": false
+    },
+    {
+      "path": "app/(dashboard)/dashboard/settings/loading.tsx",
+      "hash": "c5f4d92e42d3a8724944a40e48fec8d4127f2880721bc853f8d8b7ea8414da6d",
+      "test": false
+    },
+    {
+      "path": "app/(dashboard)/dashboard/settings/page.tsx",
+      "hash": "b12f684b8ab208ba02d0326572bbf8ba578f41b719561b96df419a4396676fdd",
+      "test": false
+    },
+    {
+      "path": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "hash": "27bf8d7f17ea8ac373e7687b0c91139993170722d65f1f5cf96f3f149451b392",
+      "test": false
+    },
+    {
+      "path": "app/(docs)/docs/layout.tsx",
+      "hash": "de4daa6fcd44a5a0be0c1d04b34be15ec5ba5513dbed970dd8bd46f6fa180cda",
+      "test": false
+    },
+    {
+      "path": "app/(docs)/guides/[...slug]/page.tsx",
+      "hash": "608c8cb5d1703a56ef4c2e34b691c905884ee0bad10ccd240e49ca5e44f52163",
+      "test": false
+    },
+    {
+      "path": "app/(docs)/guides/layout.tsx",
+      "hash": "dd60228921305a701d6b5f4eeca078323796cd881be2dea82256ccfe8840fe7c",
+      "test": false
+    },
+    {
+      "path": "app/(docs)/guides/page.tsx",
+      "hash": "5e9813b84904442d6b5fe0c40aca5dca21d69c8aca694f25c49da6ae2d467a81",
+      "test": false
+    },
+    {
+      "path": "app/(docs)/layout.tsx",
+      "hash": "11258cdc8a94c25c9ffb0feee006ae55b16b4c2c9e907a7f4594653d619c5ec7",
+      "test": false
+    },
+    {
+      "path": "app/(editor)/editor/[postId]/loading.tsx",
+      "hash": "42e69b59aa99bada96e3e0046b9c4c9cc938892d123910fa8ca04dcababeacd5",
+      "test": false
+    },
+    {
+      "path": "app/(editor)/editor/[postId]/not-found.tsx",
+      "hash": "d0c6d70496596eb5ab811df0dc43b1c3c13e1a25f0988913226ecf89f657ec76",
+      "test": false
+    },
+    {
+      "path": "app/(editor)/editor/[postId]/page.tsx",
+      "hash": "ece5c45660e8be5f58dae32d78ed2f3913d438131b80e9ac7d3a1b18681a6116",
+      "test": false
+    },
+    {
+      "path": "app/(editor)/editor/layout.tsx",
+      "hash": "b1d6219a23f22f6eabf21c7d4c42e18482a6cfe389940341e50ba167ac9d21a0",
+      "test": false
+    },
+    {
+      "path": "app/(marketing)/[...slug]/page.tsx",
+      "hash": "4303e63db5ffa450a2dee68c0bb65351e96f7259ac400cc3537755e63f36f514",
+      "test": false
+    },
+    {
+      "path": "app/(marketing)/blog/[...slug]/page.tsx",
+      "hash": "eeff6f0b7d8b5a78f2cf7b8b2e4c212e34926cb9bea687ae079916a4b6ea07ab",
+      "test": false
+    },
+    {
+      "path": "app/(marketing)/blog/page.tsx",
+      "hash": "feec5eca1ac7d882646e3b14952aaf2026e2e5b3cd806c5966cc347e34594a03",
+      "test": false
+    },
+    {
+      "path": "app/(marketing)/layout.tsx",
+      "hash": "f7292b98f4fd86dcde046850c8c3383a020edc869fff8e21d628a6f4541d3275",
+      "test": false
+    },
+    {
+      "path": "app/(marketing)/page.tsx",
+      "hash": "d3002b6f2e39d164aa5d11f200d43180a829822e6d698dd72f4930d5cd0eee6d",
+      "test": false
+    },
+    {
+      "path": "app/(marketing)/pricing/page.tsx",
+      "hash": "5f706d1356de2fe9f2487b896ec7438078b049b90b6ac8c714891356875c7755",
+      "test": false
+    },
+    {
+      "path": "app/api/auth/[...nextauth]/_route.ts",
+      "hash": "7469a4f2cfc09c69c22b3cc116df58decad5e0ca9a566071c8db317f978a1b67",
+      "test": false
+    },
+    {
+      "path": "app/api/og/route.tsx",
+      "hash": "2fd2378e91d9d5c6b1b1f84aa0ecf426b7aba8b43f850779dae8d7d2001bf347",
+      "test": false
+    },
+    {
+      "path": "app/api/posts/[postId]/route.ts",
+      "hash": "0793f8b58bd592378756a6763caf791d336d3232a13ad157dfa56b14f5e1a2e3",
+      "test": false
+    },
+    {
+      "path": "app/api/posts/route.ts",
+      "hash": "31f98edf51e763bfcd3f119a82593536f8895d54320aebcbdc1212502f798edf",
+      "test": false
+    },
+    {
+      "path": "app/api/users/[userId]/route.ts",
+      "hash": "f52e75f34ff2a296b4c92a757d3cdb461e64e1504f68eefdcd63f19b725fa471",
+      "test": false
+    },
+    {
+      "path": "app/api/users/stripe/route.ts",
+      "hash": "42d1cd2060a289025f2be1e6ef0147103fe1f4ec3fedf71d44c030120ed2cb14",
+      "test": false
+    },
+    {
+      "path": "app/api/webhooks/stripe/route.ts",
+      "hash": "c6984f90fdd2aeac6edb262f7dbead6502566fdeb563901168890b846226edd6",
+      "test": false
+    },
+    {
+      "path": "app/layout.tsx",
+      "hash": "20e476f0ca0504cf5c2be3fb6c82774c5433fca84d73b02e7e6b47e644cb8d73",
+      "test": false
+    },
+    {
+      "path": "app/robots.ts",
+      "hash": "ca5a7f8148801a942c1794d54d6abaa321af01848c8400cda5505b017f0a22c7",
+      "test": false
+    },
+    {
+      "path": "components/analytics.tsx",
+      "hash": "b2e79c728b0d21c40a95c4d96927f16804da3eeb6296fdddbf01aebb8cc6b8e4",
+      "test": false
+    },
+    {
+      "path": "components/billing-form.tsx",
+      "hash": "9bc284e6459ca68a18cd4dbbf9f99b1d26759251f49eee18ed6fac795fda0318",
+      "test": false
+    },
+    {
+      "path": "components/callout.tsx",
+      "hash": "72ce16355a9bf8cb27329076e75178f400fa15735fee05262e0b4f4584254a77",
+      "test": false
+    },
+    {
+      "path": "components/card-skeleton.tsx",
+      "hash": "3b409f885ad6e01491886703dc3fbcb2b4e8d1029ab3201c979c6c3230fe67de",
+      "test": false
+    },
+    {
+      "path": "components/editor.tsx",
+      "hash": "aa7a82ca7d58849988432eeab4f590835ec3d85931ff682786e024274ea8151e",
+      "test": false
+    },
+    {
+      "path": "components/empty-placeholder.tsx",
+      "hash": "9f49de2dad26a143f2891c8864b115f3605a5e61cf69e2d6ae917d00b744d1ab",
+      "test": false
+    },
+    {
+      "path": "components/header.tsx",
+      "hash": "ae7a9bbaa49f3ebe90fbace1ac6c51162379821d34dc4e1a73b3ea894dc098ea",
+      "test": false
+    },
+    {
+      "path": "components/icons.tsx",
+      "hash": "dd0d0a37e3472120326f1c47394e8c10e75656fa8c31dcb93f1d4a69c142bcb6",
+      "test": false
+    },
+    {
+      "path": "components/main-nav.tsx",
+      "hash": "5124f408ce1f69294214d656bb438b239a1e01aede94b4f333452e5e0aeb22ea",
+      "test": false
+    },
+    {
+      "path": "components/mdx-card.tsx",
+      "hash": "d0e3bbd73fd8b2940877e8655a53687eb07603f5d5ec3aba82172b893d852737",
+      "test": false
+    },
+    {
+      "path": "components/mdx-components.tsx",
+      "hash": "3092a33cf51a47dcfdb1a192b772979cdcc8aba2114e3c1f7e52e27da0580060",
+      "test": false
+    },
+    {
+      "path": "components/mobile-nav.tsx",
+      "hash": "4a131d2ff21aa6498f92b76468a8571a3c3f9e16817d78e8813229146c7006e1",
+      "test": false
+    },
+    {
+      "path": "components/mode-toggle.tsx",
+      "hash": "8f89f8cc580eec5b31af2211c063d4881b15226c62a596cca3149157d79bf96d",
+      "test": false
+    },
+    {
+      "path": "components/nav.tsx",
+      "hash": "d7fbe733253c1f8f126c482812fbab58df2297e0b47b627c297a4997ee60ff20",
+      "test": false
+    },
+    {
+      "path": "components/page-header.tsx",
+      "hash": "da9743331a2140fd1440fac0cecebea913df47ea913bead33cda9e20b1ce8cbf",
+      "test": false
+    },
+    {
+      "path": "components/pager.tsx",
+      "hash": "5de843d83b475b9414cc7dd35d97932fd3008440b9a18a6fe9d6effdf1f7d5be",
+      "test": false
+    },
+    {
+      "path": "components/post-create-button.tsx",
+      "hash": "cc4a6a42aac327a3b0c62ef91596f9262802ef0bfbcdea8b65bcc80edd0f6ef8",
+      "test": false
+    },
+    {
+      "path": "components/post-item.tsx",
+      "hash": "f7dabb5aae41ab5801706d2ba7f641e2ae4bb53678edbcbb5a9017bfa53ffedf",
+      "test": false
+    },
+    {
+      "path": "components/post-operations.tsx",
+      "hash": "bfd61c10c0608d4b0f93914e184e3d13e6cbcfec5ce110c02bfd5393978b0f4e",
+      "test": false
+    },
+    {
+      "path": "components/search.tsx",
+      "hash": "4c6111b4e1a27fc62e12cb0f17ef757f30fd07ccd2ab25812eb1ed858bc2be44",
+      "test": false
+    },
+    {
+      "path": "components/shell.tsx",
+      "hash": "030dfcd9f33cf1896c0ce117713fa37be8f9b53eae7e16bac991ebcfaea0cdd7",
+      "test": false
+    },
+    {
+      "path": "components/sidebar-nav.tsx",
+      "hash": "13c0e9d59b51c7869e7d1b2a8358fabdc5a9bde3b99d295e05a47523571f37c5",
+      "test": false
+    },
+    {
+      "path": "components/site-footer.tsx",
+      "hash": "cedcb7290605d121e886199b51247d4e0b1fb600824f209a11a03e8662458584",
+      "test": false
+    },
+    {
+      "path": "components/tailwind-indicator.tsx",
+      "hash": "3dbad0bac309b341e0f1a930e0a163b1bd041f5375975a0f9ecca9b4783ad8f0",
+      "test": false
+    },
+    {
+      "path": "components/theme-provider.tsx",
+      "hash": "de749e7f86ee33a1874c595c605a45746138ef46b7d35b1699043abb01f1e7c3",
+      "test": false
+    },
+    {
+      "path": "components/toc.tsx",
+      "hash": "02e4cd8eab69f84c0c47907916c242b1616776f508df3d9af0a9d9efa257e035",
+      "test": false
+    },
+    {
+      "path": "components/ui/accordion.tsx",
+      "hash": "1b83472655f51ca7e9eaf398ec87d652157f36c394fb6e4c393b85378d95067d",
+      "test": false
+    },
+    {
+      "path": "components/ui/alert-dialog.tsx",
+      "hash": "8fbcaf8a6fbf345dcb14a4268f16f931dd94e62842ca16f4b4528e43ebd0f499",
+      "test": false
+    },
+    {
+      "path": "components/ui/alert.tsx",
+      "hash": "2a673d894bc8ef3f3bf3d71d5e4ee62c33b5b27164a0adee35a1e91ae0425642",
+      "test": false
+    },
+    {
+      "path": "components/ui/aspect-ratio.tsx",
+      "hash": "589c299c27e2ad99c2e96c9a90e6ad49051cf99fc88f0c42a13465177379186f",
+      "test": false
+    },
+    {
+      "path": "components/ui/avatar.tsx",
+      "hash": "e78b35ed76c67d8ff50603fbe0dfa4fe600097bd860d89e65beea3e16683dad8",
+      "test": false
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "hash": "d35eba16d92afe78dc3b218e5994c19eba7b4d5d9b802a7f8bac8d4acac0769c",
+      "test": false
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "hash": "ca8d9484968d464e3779ac344132494f8a41084d74ece61e5b19ec86e73bb0ad",
+      "test": false
+    },
+    {
+      "path": "components/ui/calendar.tsx",
+      "hash": "d80f07185cf46eb64bcca209d3bc12a5d0a7cd492ec9e58b000ab7385eed830a",
+      "test": false
+    },
+    {
+      "path": "components/ui/card.tsx",
+      "hash": "87076219716af7b99ec180816d56139380e308bdd483ca08a9987bfb4fdd0f43",
+      "test": false
+    },
+    {
+      "path": "components/ui/checkbox.tsx",
+      "hash": "a6b25729df4f5d6c32b2b49fead56ef9390b9de2fe2dfa27166e3ab241d2f957",
+      "test": false
+    },
+    {
+      "path": "components/ui/collapsible.tsx",
+      "hash": "f4cdd104de29928bfcd40b865c7d08eed9157a537fbb8b5e6d0921f02b63cc04",
+      "test": false
+    },
+    {
+      "path": "components/ui/command.tsx",
+      "hash": "f8c2a791775e1da6394e646a1411cb51deabaee7539ab64e3eeb305708cbe991",
+      "test": false
+    },
+    {
+      "path": "components/ui/context-menu.tsx",
+      "hash": "61d31f649d107d1c8c35c620771d6ed9fb6d3af3229ef63dd05e7929fc04e563",
+      "test": false
+    },
+    {
+      "path": "components/ui/dialog.tsx",
+      "hash": "5d11a6d64431ec73e954e096791cb1f2774d15c63286ee932a86f9e06673c03e",
+      "test": false
+    },
+    {
+      "path": "components/ui/dropdown-menu.tsx",
+      "hash": "5c21b2f867146cb9c1f4e28dbb63aa372f07ff2d417143f30104fdc208cb2dfd",
+      "test": false
+    },
+    {
+      "path": "components/ui/hover-card.tsx",
+      "hash": "a9d18a668af3815eb53afa0795f49d7b7f49107ceaebfd5ff609c373707579f4",
+      "test": false
+    },
+    {
+      "path": "components/ui/input.tsx",
+      "hash": "5b2a8b6a60d53614a934e87cc4a18f5be22e690e2b1c9b6e5420a379a9c97b60",
+      "test": false
+    },
+    {
+      "path": "components/ui/label.tsx",
+      "hash": "7af39387f79f03f800a750e0a6866a1f2731e8f4a67178b55517849856143738",
+      "test": false
+    },
+    {
+      "path": "components/ui/menubar.tsx",
+      "hash": "97e17b72fb57ee881c2f47a4cb8be84157902ea225096f0292853fab901ca5bc",
+      "test": false
+    },
+    {
+      "path": "components/ui/navigation-menu.tsx",
+      "hash": "1176270c2858b41621f85bde3faef528798e833ab785a7f0ffe7089e8bc2d89a",
+      "test": false
+    },
+    {
+      "path": "components/ui/popover.tsx",
+      "hash": "22e4a69c848bbfa0c0db19b70151c1f9de2af364d10f2d0079c973504d4dc3fe",
+      "test": false
+    },
+    {
+      "path": "components/ui/progress.tsx",
+      "hash": "8c036da4baed076de68d27719929dc98151a81b51456bfa6a2488d835303b1d7",
+      "test": false
+    },
+    {
+      "path": "components/ui/radio-group.tsx",
+      "hash": "2dec16ac23349197ceeefbdcd9013af06b96011941197084ccdb92356f404588",
+      "test": false
+    },
+    {
+      "path": "components/ui/scroll-area.tsx",
+      "hash": "23c64959c8dd120b610a6a7ae5df6e965cefd3ce39d75d972cf11cea43079316",
+      "test": false
+    },
+    {
+      "path": "components/ui/select.tsx",
+      "hash": "13b50315965a32ffe9d7a8ed1f9854d2ea052f0d2d85afe3621594a391bdb7df",
+      "test": false
+    },
+    {
+      "path": "components/ui/separator.tsx",
+      "hash": "995c54f1c5c688f712a675fe35d55bcada2b31dba561dcc71553a1ad601e59ec",
+      "test": false
+    },
+    {
+      "path": "components/ui/sheet.tsx",
+      "hash": "fc493372b7375a077d54034680071420c8b032077b4e27983a734e1be603c183",
+      "test": false
+    },
+    {
+      "path": "components/ui/skeleton.tsx",
+      "hash": "a72a9d8fc1c1999b5411a33391c5e70048863c5865629077280e943ca85689a8",
+      "test": false
+    },
+    {
+      "path": "components/ui/slider.tsx",
+      "hash": "48bd0ba32cc7f341ecca995374be73111da2f761694cfcf91dbf8d4d9e632c06",
+      "test": false
+    },
+    {
+      "path": "components/ui/switch.tsx",
+      "hash": "2b441c2680c1576442cb900cb5266d812e60943b02a2b00ac883d671625ecf81",
+      "test": false
+    },
+    {
+      "path": "components/ui/tabs.tsx",
+      "hash": "0a16955983c96c27e2a315ac3c930f624ff28f41a2815aa17151aa3bc574ebba",
+      "test": false
+    },
+    {
+      "path": "components/ui/textarea.tsx",
+      "hash": "fd91c5e4e30f3ce00b144cfd8ce6382e9079f5805354781b87e54dfcbf5be4e7",
+      "test": false
+    },
+    {
+      "path": "components/ui/toast.tsx",
+      "hash": "c5030401389d35acc38caf44eddcbd2bc43847a6c1e3de9aac00280bc5e12ad7",
+      "test": false
+    },
+    {
+      "path": "components/ui/toaster.tsx",
+      "hash": "7d04d69bd90f0aa8d894d9310f418057af63f470d7832f5ad1e0b154d86fe3a4",
+      "test": false
+    },
+    {
+      "path": "components/ui/toggle.tsx",
+      "hash": "1718ad08eb0606eaef6a2802ac9a4c46cb1e393d7190ee2d88d71c10e845972a",
+      "test": false
+    },
+    {
+      "path": "components/ui/tooltip.tsx",
+      "hash": "186dcf61f7aec0e566c18a87a0944d57fb8186844e5fa3ff9d1238a2b827191c",
+      "test": false
+    },
+    {
+      "path": "components/ui/use-toast.ts",
+      "hash": "c9df2eaa4484ee425665b0aeff5e6a0dc475557a4a11f6e8c9ca8a4f521dbe07",
+      "test": false
+    },
+    {
+      "path": "components/user-account-nav.tsx",
+      "hash": "d78ed8ed63d48bd005cda207ecd52d29aae2d2894aae726cbb8debd677eda6d7",
+      "test": false
+    },
+    {
+      "path": "components/user-auth-form.tsx",
+      "hash": "a9c57aadea8a169ad79f17e24d1d4790f0df0eb15e519434f62d1c4553bf31b8",
+      "test": false
+    },
+    {
+      "path": "components/user-avatar.tsx",
+      "hash": "72d1e09101ce18ced519526293b115346c19161d9477cf6881213690738bcb50",
+      "test": false
+    },
+    {
+      "path": "components/user-name-form.tsx",
+      "hash": "bcbfd1b88696959720353e55be54b4e375b880b9d663fdd84fe18115d4c4369c",
+      "test": false
+    },
+    {
+      "path": "config/dashboard.ts",
+      "hash": "2c6eabf093627346c7d329ba141d7c8fee2ddc237b36591a7d08d0447292f727",
+      "test": false
+    },
+    {
+      "path": "config/docs.ts",
+      "hash": "ab869d5844af6355e4534dc1f0d8cda7030d785a1e34bd22590ecd99bcb848a9",
+      "test": false
+    },
+    {
+      "path": "config/marketing.ts",
+      "hash": "eac3c00edf1c04ac1ab6988b4620ebcbf3f33713b91740a4d73a7b9fe52c5033",
+      "test": false
+    },
+    {
+      "path": "config/site.ts",
+      "hash": "71bf0ade0a175358c4620591bc27ee8c07592b9ba2ebd56f736601d5f811fa98",
+      "test": false
+    },
+    {
+      "path": "config/subscriptions.ts",
+      "hash": "2ddee81955ab5aec25b504c4ae920085853313026c1c2f4541171c7e281093ed",
+      "test": false
+    },
+    {
+      "path": "contentlayer.config.js",
+      "hash": "cf72b7dbd9cd09b8a2b392d003fade4dba4f9b7a97add811c1c8cbb7352a0db3",
+      "test": false
+    },
+    {
+      "path": "env.mjs",
+      "hash": "fba291a215fc35379094bfa1891d3c340d3daf50e97c9ad3609330d5215a737e",
+      "test": false
+    },
+    {
+      "path": "hooks/use-lock-body.ts",
+      "hash": "95d8a9daee1caa3d52e2e898ff3991a0948451bf84f90ab867892bf9d8dc64b9",
+      "test": false
+    },
+    {
+      "path": "hooks/use-mounted.ts",
+      "hash": "455ae135ab7d0b86b0e6f2a95b2d1798197732e1330ab51597ff92a11011509e",
+      "test": false
+    },
+    {
+      "path": "lib/auth.ts",
+      "hash": "0fa7deb8e367064023a369287e52929c1c8d93bce6669cbeb3bee53b8638e371",
+      "test": false
+    },
+    {
+      "path": "lib/db.ts",
+      "hash": "1b9e27bccbe712d0a6379e9cc618ea83ebd5a1528bf0271b9fa56a2a0e0c64d5",
+      "test": false
+    },
+    {
+      "path": "lib/exceptions.ts",
+      "hash": "5e1c6470f7d1b5346605ac888bb1e14a5f03e16a8cbf7404df810f29b2d8b5dc",
+      "test": false
+    },
+    {
+      "path": "lib/session.ts",
+      "hash": "e46072a444981bfff7bb6aaf146c6daaa2d9a637d6e7b9c26da269abe52a676d",
+      "test": false
+    },
+    {
+      "path": "lib/stripe.ts",
+      "hash": "35a73401cea3a3c065a4e1c0b4c3f2930f542488db23a5816b1adff835405de7",
+      "test": false
+    },
+    {
+      "path": "lib/subscription.ts",
+      "hash": "72454a5a805080982af7f1905fa123a5bf4b3a3bbde51688d164819f56919eba",
+      "test": false
+    },
+    {
+      "path": "lib/toc.ts",
+      "hash": "7daa90dc7fcda3914b15e5fd4be2adeeebe6eba103c37cafd6d63fd157cf29ac",
+      "test": false
+    },
+    {
+      "path": "lib/utils.ts",
+      "hash": "2376607088264f80a61abc1c3f1ab774904a38da0735b40e623549f8ec677c7c",
+      "test": false
+    },
+    {
+      "path": "lib/validations/auth.ts",
+      "hash": "231930746602e4438e43630a2a8fa6bf759db3cb22dd68f84e6951a1c6da7c10",
+      "test": false
+    },
+    {
+      "path": "lib/validations/og.ts",
+      "hash": "8517b44f4a35e787eaaaff61d2d75377bbb007b1ef57660a66e874703fbf46dd",
+      "test": false
+    },
+    {
+      "path": "lib/validations/post.ts",
+      "hash": "fee70388390a3e5a16934bc399ce45415ef9f18be1fbed561e16cd2d2088ceb0",
+      "test": false
+    },
+    {
+      "path": "lib/validations/user.ts",
+      "hash": "4310c088f4b1d559f53120049e660cadcfee7aa78fbfd84143eb9cfcaa41f1f8",
+      "test": false
+    },
+    {
+      "path": "middleware.ts",
+      "hash": "40922cde5aabc0c1965b9315d88fccf921796b75fe33df5662a911a1d9d43811",
+      "test": false
+    },
+    {
+      "path": "next.config.mjs",
+      "hash": "060ccbf87ccb84ff86415d18fc40d504684bcd3c8715dbd55a0683b182602182",
+      "test": false
+    },
+    {
+      "path": "pages/api/auth/[...nextauth].ts",
+      "hash": "5de11f2b0ebaf79a0181e2953255957b116fdf76eeabb51646854ed942a4a255",
+      "test": false
+    },
+    {
+      "path": "postcss.config.js",
+      "hash": "251ecddd4672c9cf467547e3dc535de00ad2129df26e7e7ae728fa4e5ac45fc5",
+      "test": false
+    },
+    {
+      "path": "prettier.config.js",
+      "hash": "258e7041c889a0937b3711625c7f0275ff13e3d55b2b3eea30e7be9b251379b4",
+      "test": false
+    },
+    {
+      "path": "tailwind.config.js",
+      "hash": "49e4946025041da3ad73a578b705aefb9d1315ecc4e8e098a8ec9e0e090b76d9",
+      "test": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "app/(auth)/login/page.tsx",
+      "to": "lib/utils.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "a6668362c95301c2d4e3cd9bb91357261aa31a7f28a496e908d02c1531c72967"
+    },
+    {
+      "from": "app/(auth)/login/page.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "a6668362c95301c2d4e3cd9bb91357261aa31a7f28a496e908d02c1531c72967"
+    },
+    {
+      "from": "app/(auth)/login/page.tsx",
+      "to": "components/icons.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "a6668362c95301c2d4e3cd9bb91357261aa31a7f28a496e908d02c1531c72967"
+    },
+    {
+      "from": "app/(auth)/login/page.tsx",
+      "to": "components/user-auth-form.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/user-auth-form",
+      "typeOnly": false,
+      "sourceHash": "a6668362c95301c2d4e3cd9bb91357261aa31a7f28a496e908d02c1531c72967"
+    },
+    {
+      "from": "app/(auth)/register/page.tsx",
+      "to": "lib/utils.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "adbf8d5215f780bc3cd3c6065aaa963d9c72f42fb0e684c7cdcacd5a755dd0b8"
+    },
+    {
+      "from": "app/(auth)/register/page.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "adbf8d5215f780bc3cd3c6065aaa963d9c72f42fb0e684c7cdcacd5a755dd0b8"
+    },
+    {
+      "from": "app/(auth)/register/page.tsx",
+      "to": "components/icons.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "adbf8d5215f780bc3cd3c6065aaa963d9c72f42fb0e684c7cdcacd5a755dd0b8"
+    },
+    {
+      "from": "app/(auth)/register/page.tsx",
+      "to": "components/user-auth-form.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/user-auth-form",
+      "typeOnly": false,
+      "sourceHash": "adbf8d5215f780bc3cd3c6065aaa963d9c72f42fb0e684c7cdcacd5a755dd0b8"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/loading.tsx",
+      "to": "components/card-skeleton.tsx",
+      "line": 1,
+      "kind": "import",
+      "spec": "@/components/card-skeleton",
+      "typeOnly": false,
+      "sourceHash": "a1d7a589cf5cbfa498aa5727811f3c3dd6cb381089e82270c27aa18380014e0a"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/loading.tsx",
+      "to": "components/header.tsx",
+      "line": 2,
+      "kind": "import",
+      "spec": "@/components/header",
+      "typeOnly": false,
+      "sourceHash": "a1d7a589cf5cbfa498aa5727811f3c3dd6cb381089e82270c27aa18380014e0a"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/loading.tsx",
+      "to": "components/shell.tsx",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/components/shell",
+      "typeOnly": false,
+      "sourceHash": "a1d7a589cf5cbfa498aa5727811f3c3dd6cb381089e82270c27aa18380014e0a"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/page.tsx",
+      "to": "lib/auth.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/page.tsx",
+      "to": "lib/session.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/session",
+      "typeOnly": false,
+      "sourceHash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/page.tsx",
+      "to": "lib/stripe.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/stripe",
+      "typeOnly": false,
+      "sourceHash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/page.tsx",
+      "to": "lib/subscription.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/subscription",
+      "typeOnly": false,
+      "sourceHash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/page.tsx",
+      "to": "components/ui/alert.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/ui/alert",
+      "typeOnly": false,
+      "sourceHash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/page.tsx",
+      "to": "components/ui/card.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/ui/card",
+      "typeOnly": false,
+      "sourceHash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/page.tsx",
+      "to": "components/billing-form.tsx",
+      "line": 15,
+      "kind": "import",
+      "spec": "@/components/billing-form",
+      "typeOnly": false,
+      "sourceHash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/page.tsx",
+      "to": "components/header.tsx",
+      "line": 16,
+      "kind": "import",
+      "spec": "@/components/header",
+      "typeOnly": false,
+      "sourceHash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/page.tsx",
+      "to": "components/icons.tsx",
+      "line": 17,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/billing/page.tsx",
+      "to": "components/shell.tsx",
+      "line": 18,
+      "kind": "import",
+      "spec": "@/components/shell",
+      "typeOnly": false,
+      "sourceHash": "7741aa5cab043c97d43dd8cfc1437cd65b0edb4377f95e89c381499ad92b7c4c"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/layout.tsx",
+      "to": "config/dashboard.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/config/dashboard",
+      "typeOnly": false,
+      "sourceHash": "5ea47d38ec3aa1889a59d743e33dcad9d1c8a754642f919c03cca3578d12cc1d"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/layout.tsx",
+      "to": "lib/session.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/session",
+      "typeOnly": false,
+      "sourceHash": "5ea47d38ec3aa1889a59d743e33dcad9d1c8a754642f919c03cca3578d12cc1d"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/layout.tsx",
+      "to": "components/main-nav.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/main-nav",
+      "typeOnly": false,
+      "sourceHash": "5ea47d38ec3aa1889a59d743e33dcad9d1c8a754642f919c03cca3578d12cc1d"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/layout.tsx",
+      "to": "components/nav.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/nav",
+      "typeOnly": false,
+      "sourceHash": "5ea47d38ec3aa1889a59d743e33dcad9d1c8a754642f919c03cca3578d12cc1d"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/layout.tsx",
+      "to": "components/site-footer.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/site-footer",
+      "typeOnly": false,
+      "sourceHash": "5ea47d38ec3aa1889a59d743e33dcad9d1c8a754642f919c03cca3578d12cc1d"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/layout.tsx",
+      "to": "components/user-account-nav.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/user-account-nav",
+      "typeOnly": false,
+      "sourceHash": "5ea47d38ec3aa1889a59d743e33dcad9d1c8a754642f919c03cca3578d12cc1d"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/loading.tsx",
+      "to": "components/header.tsx",
+      "line": 1,
+      "kind": "import",
+      "spec": "@/components/header",
+      "typeOnly": false,
+      "sourceHash": "bef454bee7939c8c83b10f61532becf020ae57be844910f2c788966206f48e71"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/loading.tsx",
+      "to": "components/post-create-button.tsx",
+      "line": 2,
+      "kind": "import",
+      "spec": "@/components/post-create-button",
+      "typeOnly": false,
+      "sourceHash": "bef454bee7939c8c83b10f61532becf020ae57be844910f2c788966206f48e71"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/loading.tsx",
+      "to": "components/post-item.tsx",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/components/post-item",
+      "typeOnly": false,
+      "sourceHash": "bef454bee7939c8c83b10f61532becf020ae57be844910f2c788966206f48e71"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/loading.tsx",
+      "to": "components/shell.tsx",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/components/shell",
+      "typeOnly": false,
+      "sourceHash": "bef454bee7939c8c83b10f61532becf020ae57be844910f2c788966206f48e71"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/page.tsx",
+      "to": "lib/auth.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "83d63d968b9726a31eb158e94d59022fb58a8966c87e71227502785fb54e43ea"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/page.tsx",
+      "to": "lib/db.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/db",
+      "typeOnly": false,
+      "sourceHash": "83d63d968b9726a31eb158e94d59022fb58a8966c87e71227502785fb54e43ea"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/page.tsx",
+      "to": "lib/session.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/session",
+      "typeOnly": false,
+      "sourceHash": "83d63d968b9726a31eb158e94d59022fb58a8966c87e71227502785fb54e43ea"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/page.tsx",
+      "to": "components/empty-placeholder.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/empty-placeholder",
+      "typeOnly": false,
+      "sourceHash": "83d63d968b9726a31eb158e94d59022fb58a8966c87e71227502785fb54e43ea"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/page.tsx",
+      "to": "components/header.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/header",
+      "typeOnly": false,
+      "sourceHash": "83d63d968b9726a31eb158e94d59022fb58a8966c87e71227502785fb54e43ea"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/page.tsx",
+      "to": "components/post-create-button.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/post-create-button",
+      "typeOnly": false,
+      "sourceHash": "83d63d968b9726a31eb158e94d59022fb58a8966c87e71227502785fb54e43ea"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/page.tsx",
+      "to": "components/post-item.tsx",
+      "line": 9,
+      "kind": "import",
+      "spec": "@/components/post-item",
+      "typeOnly": false,
+      "sourceHash": "83d63d968b9726a31eb158e94d59022fb58a8966c87e71227502785fb54e43ea"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/page.tsx",
+      "to": "components/shell.tsx",
+      "line": 10,
+      "kind": "import",
+      "spec": "@/components/shell",
+      "typeOnly": false,
+      "sourceHash": "83d63d968b9726a31eb158e94d59022fb58a8966c87e71227502785fb54e43ea"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/settings/loading.tsx",
+      "to": "components/ui/card.tsx",
+      "line": 1,
+      "kind": "import",
+      "spec": "@/components/ui/card",
+      "typeOnly": false,
+      "sourceHash": "c5f4d92e42d3a8724944a40e48fec8d4127f2880721bc853f8d8b7ea8414da6d"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/settings/loading.tsx",
+      "to": "components/card-skeleton.tsx",
+      "line": 2,
+      "kind": "import",
+      "spec": "@/components/card-skeleton",
+      "typeOnly": false,
+      "sourceHash": "c5f4d92e42d3a8724944a40e48fec8d4127f2880721bc853f8d8b7ea8414da6d"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/settings/loading.tsx",
+      "to": "components/header.tsx",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/components/header",
+      "typeOnly": false,
+      "sourceHash": "c5f4d92e42d3a8724944a40e48fec8d4127f2880721bc853f8d8b7ea8414da6d"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/settings/loading.tsx",
+      "to": "components/shell.tsx",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/components/shell",
+      "typeOnly": false,
+      "sourceHash": "c5f4d92e42d3a8724944a40e48fec8d4127f2880721bc853f8d8b7ea8414da6d"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/settings/page.tsx",
+      "to": "lib/auth.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "b12f684b8ab208ba02d0326572bbf8ba578f41b719561b96df419a4396676fdd"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/settings/page.tsx",
+      "to": "lib/session.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/session",
+      "typeOnly": false,
+      "sourceHash": "b12f684b8ab208ba02d0326572bbf8ba578f41b719561b96df419a4396676fdd"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/settings/page.tsx",
+      "to": "components/header.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/header",
+      "typeOnly": false,
+      "sourceHash": "b12f684b8ab208ba02d0326572bbf8ba578f41b719561b96df419a4396676fdd"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/settings/page.tsx",
+      "to": "components/shell.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/shell",
+      "typeOnly": false,
+      "sourceHash": "b12f684b8ab208ba02d0326572bbf8ba578f41b719561b96df419a4396676fdd"
+    },
+    {
+      "from": "app/(dashboard)/dashboard/settings/page.tsx",
+      "to": "components/user-name-form.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/user-name-form",
+      "typeOnly": false,
+      "sourceHash": "b12f684b8ab208ba02d0326572bbf8ba578f41b719561b96df419a4396676fdd"
+    },
+    {
+      "from": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "to": "lib/toc.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/toc",
+      "typeOnly": false,
+      "sourceHash": "27bf8d7f17ea8ac373e7687b0c91139993170722d65f1f5cf96f3f149451b392"
+    },
+    {
+      "from": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "to": "components/mdx-components.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/mdx-components",
+      "typeOnly": false,
+      "sourceHash": "27bf8d7f17ea8ac373e7687b0c91139993170722d65f1f5cf96f3f149451b392"
+    },
+    {
+      "from": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "to": "components/page-header.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/page-header",
+      "typeOnly": false,
+      "sourceHash": "27bf8d7f17ea8ac373e7687b0c91139993170722d65f1f5cf96f3f149451b392"
+    },
+    {
+      "from": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "to": "components/pager.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/pager",
+      "typeOnly": false,
+      "sourceHash": "27bf8d7f17ea8ac373e7687b0c91139993170722d65f1f5cf96f3f149451b392"
+    },
+    {
+      "from": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "to": "components/toc.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/toc",
+      "typeOnly": false,
+      "sourceHash": "27bf8d7f17ea8ac373e7687b0c91139993170722d65f1f5cf96f3f149451b392"
+    },
+    {
+      "from": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "to": "env.mjs",
+      "line": 13,
+      "kind": "import",
+      "spec": "@/env.mjs",
+      "typeOnly": false,
+      "sourceHash": "27bf8d7f17ea8ac373e7687b0c91139993170722d65f1f5cf96f3f149451b392"
+    },
+    {
+      "from": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "to": "lib/utils.ts",
+      "line": 14,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "27bf8d7f17ea8ac373e7687b0c91139993170722d65f1f5cf96f3f149451b392"
+    },
+    {
+      "from": "app/(docs)/docs/layout.tsx",
+      "to": "config/docs.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "@/config/docs",
+      "typeOnly": false,
+      "sourceHash": "de4daa6fcd44a5a0be0c1d04b34be15ec5ba5513dbed970dd8bd46f6fa180cda"
+    },
+    {
+      "from": "app/(docs)/docs/layout.tsx",
+      "to": "components/sidebar-nav.tsx",
+      "line": 2,
+      "kind": "import",
+      "spec": "@/components/sidebar-nav",
+      "typeOnly": false,
+      "sourceHash": "de4daa6fcd44a5a0be0c1d04b34be15ec5ba5513dbed970dd8bd46f6fa180cda"
+    },
+    {
+      "from": "app/(docs)/guides/[...slug]/page.tsx",
+      "to": "lib/toc.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/toc",
+      "typeOnly": false,
+      "sourceHash": "608c8cb5d1703a56ef4c2e34b691c905884ee0bad10ccd240e49ca5e44f52163"
+    },
+    {
+      "from": "app/(docs)/guides/[...slug]/page.tsx",
+      "to": "components/icons.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "608c8cb5d1703a56ef4c2e34b691c905884ee0bad10ccd240e49ca5e44f52163"
+    },
+    {
+      "from": "app/(docs)/guides/[...slug]/page.tsx",
+      "to": "components/mdx-components.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/mdx-components",
+      "typeOnly": false,
+      "sourceHash": "608c8cb5d1703a56ef4c2e34b691c905884ee0bad10ccd240e49ca5e44f52163"
+    },
+    {
+      "from": "app/(docs)/guides/[...slug]/page.tsx",
+      "to": "components/page-header.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/page-header",
+      "typeOnly": false,
+      "sourceHash": "608c8cb5d1703a56ef4c2e34b691c905884ee0bad10ccd240e49ca5e44f52163"
+    },
+    {
+      "from": "app/(docs)/guides/[...slug]/page.tsx",
+      "to": "components/toc.tsx",
+      "line": 9,
+      "kind": "import",
+      "spec": "@/components/toc",
+      "typeOnly": false,
+      "sourceHash": "608c8cb5d1703a56ef4c2e34b691c905884ee0bad10ccd240e49ca5e44f52163"
+    },
+    {
+      "from": "app/(docs)/guides/[...slug]/page.tsx",
+      "to": "env.mjs",
+      "line": 14,
+      "kind": "import",
+      "spec": "@/env.mjs",
+      "typeOnly": false,
+      "sourceHash": "608c8cb5d1703a56ef4c2e34b691c905884ee0bad10ccd240e49ca5e44f52163"
+    },
+    {
+      "from": "app/(docs)/guides/[...slug]/page.tsx",
+      "to": "lib/utils.ts",
+      "line": 15,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "608c8cb5d1703a56ef4c2e34b691c905884ee0bad10ccd240e49ca5e44f52163"
+    },
+    {
+      "from": "app/(docs)/guides/[...slug]/page.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 16,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "608c8cb5d1703a56ef4c2e34b691c905884ee0bad10ccd240e49ca5e44f52163"
+    },
+    {
+      "from": "app/(docs)/guides/page.tsx",
+      "to": "lib/utils.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "5e9813b84904442d6b5fe0c40aca5dca21d69c8aca694f25c49da6ae2d467a81"
+    },
+    {
+      "from": "app/(docs)/guides/page.tsx",
+      "to": "components/page-header.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/page-header",
+      "typeOnly": false,
+      "sourceHash": "5e9813b84904442d6b5fe0c40aca5dca21d69c8aca694f25c49da6ae2d467a81"
+    },
+    {
+      "from": "app/(docs)/layout.tsx",
+      "to": "config/docs.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/config/docs",
+      "typeOnly": false,
+      "sourceHash": "11258cdc8a94c25c9ffb0feee006ae55b16b4c2c9e907a7f4594653d619c5ec7"
+    },
+    {
+      "from": "app/(docs)/layout.tsx",
+      "to": "config/site.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/config/site",
+      "typeOnly": false,
+      "sourceHash": "11258cdc8a94c25c9ffb0feee006ae55b16b4c2c9e907a7f4594653d619c5ec7"
+    },
+    {
+      "from": "app/(docs)/layout.tsx",
+      "to": "components/icons.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "11258cdc8a94c25c9ffb0feee006ae55b16b4c2c9e907a7f4594653d619c5ec7"
+    },
+    {
+      "from": "app/(docs)/layout.tsx",
+      "to": "components/main-nav.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/main-nav",
+      "typeOnly": false,
+      "sourceHash": "11258cdc8a94c25c9ffb0feee006ae55b16b4c2c9e907a7f4594653d619c5ec7"
+    },
+    {
+      "from": "app/(docs)/layout.tsx",
+      "to": "components/search.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/search",
+      "typeOnly": false,
+      "sourceHash": "11258cdc8a94c25c9ffb0feee006ae55b16b4c2c9e907a7f4594653d619c5ec7"
+    },
+    {
+      "from": "app/(docs)/layout.tsx",
+      "to": "components/sidebar-nav.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/sidebar-nav",
+      "typeOnly": false,
+      "sourceHash": "11258cdc8a94c25c9ffb0feee006ae55b16b4c2c9e907a7f4594653d619c5ec7"
+    },
+    {
+      "from": "app/(docs)/layout.tsx",
+      "to": "components/site-footer.tsx",
+      "line": 9,
+      "kind": "import",
+      "spec": "@/components/site-footer",
+      "typeOnly": false,
+      "sourceHash": "11258cdc8a94c25c9ffb0feee006ae55b16b4c2c9e907a7f4594653d619c5ec7"
+    },
+    {
+      "from": "app/(editor)/editor/[postId]/loading.tsx",
+      "to": "components/ui/skeleton.tsx",
+      "line": 1,
+      "kind": "import",
+      "spec": "@/components/ui/skeleton",
+      "typeOnly": false,
+      "sourceHash": "42e69b59aa99bada96e3e0046b9c4c9cc938892d123910fa8ca04dcababeacd5"
+    },
+    {
+      "from": "app/(editor)/editor/[postId]/not-found.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "d0c6d70496596eb5ab811df0dc43b1c3c13e1a25f0988913226ecf89f657ec76"
+    },
+    {
+      "from": "app/(editor)/editor/[postId]/not-found.tsx",
+      "to": "components/empty-placeholder.tsx",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/components/empty-placeholder",
+      "typeOnly": false,
+      "sourceHash": "d0c6d70496596eb5ab811df0dc43b1c3c13e1a25f0988913226ecf89f657ec76"
+    },
+    {
+      "from": "app/(editor)/editor/[postId]/page.tsx",
+      "to": "lib/auth.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "ece5c45660e8be5f58dae32d78ed2f3913d438131b80e9ac7d3a1b18681a6116"
+    },
+    {
+      "from": "app/(editor)/editor/[postId]/page.tsx",
+      "to": "lib/db.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/db",
+      "typeOnly": false,
+      "sourceHash": "ece5c45660e8be5f58dae32d78ed2f3913d438131b80e9ac7d3a1b18681a6116"
+    },
+    {
+      "from": "app/(editor)/editor/[postId]/page.tsx",
+      "to": "lib/session.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/session",
+      "typeOnly": false,
+      "sourceHash": "ece5c45660e8be5f58dae32d78ed2f3913d438131b80e9ac7d3a1b18681a6116"
+    },
+    {
+      "from": "app/(editor)/editor/[postId]/page.tsx",
+      "to": "components/editor.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/editor",
+      "typeOnly": false,
+      "sourceHash": "ece5c45660e8be5f58dae32d78ed2f3913d438131b80e9ac7d3a1b18681a6116"
+    },
+    {
+      "from": "app/(marketing)/[...slug]/page.tsx",
+      "to": "components/mdx-components.tsx",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/components/mdx-components",
+      "typeOnly": false,
+      "sourceHash": "4303e63db5ffa450a2dee68c0bb65351e96f7259ac400cc3537755e63f36f514"
+    },
+    {
+      "from": "app/(marketing)/[...slug]/page.tsx",
+      "to": "env.mjs",
+      "line": 9,
+      "kind": "import",
+      "spec": "@/env.mjs",
+      "typeOnly": false,
+      "sourceHash": "4303e63db5ffa450a2dee68c0bb65351e96f7259ac400cc3537755e63f36f514"
+    },
+    {
+      "from": "app/(marketing)/[...slug]/page.tsx",
+      "to": "config/site.ts",
+      "line": 10,
+      "kind": "import",
+      "spec": "@/config/site",
+      "typeOnly": false,
+      "sourceHash": "4303e63db5ffa450a2dee68c0bb65351e96f7259ac400cc3537755e63f36f514"
+    },
+    {
+      "from": "app/(marketing)/[...slug]/page.tsx",
+      "to": "lib/utils.ts",
+      "line": 11,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "4303e63db5ffa450a2dee68c0bb65351e96f7259ac400cc3537755e63f36f514"
+    },
+    {
+      "from": "app/(marketing)/blog/[...slug]/page.tsx",
+      "to": "components/mdx-components.tsx",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/components/mdx-components",
+      "typeOnly": false,
+      "sourceHash": "eeff6f0b7d8b5a78f2cf7b8b2e4c212e34926cb9bea687ae079916a4b6ea07ab"
+    },
+    {
+      "from": "app/(marketing)/blog/[...slug]/page.tsx",
+      "to": "env.mjs",
+      "line": 11,
+      "kind": "import",
+      "spec": "@/env.mjs",
+      "typeOnly": false,
+      "sourceHash": "eeff6f0b7d8b5a78f2cf7b8b2e4c212e34926cb9bea687ae079916a4b6ea07ab"
+    },
+    {
+      "from": "app/(marketing)/blog/[...slug]/page.tsx",
+      "to": "lib/utils.ts",
+      "line": 12,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "eeff6f0b7d8b5a78f2cf7b8b2e4c212e34926cb9bea687ae079916a4b6ea07ab"
+    },
+    {
+      "from": "app/(marketing)/blog/[...slug]/page.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 13,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "eeff6f0b7d8b5a78f2cf7b8b2e4c212e34926cb9bea687ae079916a4b6ea07ab"
+    },
+    {
+      "from": "app/(marketing)/blog/[...slug]/page.tsx",
+      "to": "components/icons.tsx",
+      "line": 14,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "eeff6f0b7d8b5a78f2cf7b8b2e4c212e34926cb9bea687ae079916a4b6ea07ab"
+    },
+    {
+      "from": "app/(marketing)/blog/page.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "feec5eca1ac7d882646e3b14952aaf2026e2e5b3cd806c5966cc347e34594a03"
+    },
+    {
+      "from": "app/(marketing)/layout.tsx",
+      "to": "config/marketing.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/config/marketing",
+      "typeOnly": false,
+      "sourceHash": "f7292b98f4fd86dcde046850c8c3383a020edc869fff8e21d628a6f4541d3275"
+    },
+    {
+      "from": "app/(marketing)/layout.tsx",
+      "to": "lib/utils.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "f7292b98f4fd86dcde046850c8c3383a020edc869fff8e21d628a6f4541d3275"
+    },
+    {
+      "from": "app/(marketing)/layout.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "f7292b98f4fd86dcde046850c8c3383a020edc869fff8e21d628a6f4541d3275"
+    },
+    {
+      "from": "app/(marketing)/layout.tsx",
+      "to": "components/main-nav.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/main-nav",
+      "typeOnly": false,
+      "sourceHash": "f7292b98f4fd86dcde046850c8c3383a020edc869fff8e21d628a6f4541d3275"
+    },
+    {
+      "from": "app/(marketing)/layout.tsx",
+      "to": "components/site-footer.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/site-footer",
+      "typeOnly": false,
+      "sourceHash": "f7292b98f4fd86dcde046850c8c3383a020edc869fff8e21d628a6f4541d3275"
+    },
+    {
+      "from": "app/(marketing)/page.tsx",
+      "to": "env.mjs",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/env.mjs",
+      "typeOnly": false,
+      "sourceHash": "d3002b6f2e39d164aa5d11f200d43180a829822e6d698dd72f4930d5cd0eee6d"
+    },
+    {
+      "from": "app/(marketing)/page.tsx",
+      "to": "config/site.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/config/site",
+      "typeOnly": false,
+      "sourceHash": "d3002b6f2e39d164aa5d11f200d43180a829822e6d698dd72f4930d5cd0eee6d"
+    },
+    {
+      "from": "app/(marketing)/page.tsx",
+      "to": "lib/utils.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "d3002b6f2e39d164aa5d11f200d43180a829822e6d698dd72f4930d5cd0eee6d"
+    },
+    {
+      "from": "app/(marketing)/page.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "d3002b6f2e39d164aa5d11f200d43180a829822e6d698dd72f4930d5cd0eee6d"
+    },
+    {
+      "from": "app/(marketing)/pricing/page.tsx",
+      "to": "lib/utils.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "5f706d1356de2fe9f2487b896ec7438078b049b90b6ac8c714891356875c7755"
+    },
+    {
+      "from": "app/(marketing)/pricing/page.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "5f706d1356de2fe9f2487b896ec7438078b049b90b6ac8c714891356875c7755"
+    },
+    {
+      "from": "app/(marketing)/pricing/page.tsx",
+      "to": "components/icons.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "5f706d1356de2fe9f2487b896ec7438078b049b90b6ac8c714891356875c7755"
+    },
+    {
+      "from": "app/api/auth/[...nextauth]/_route.ts",
+      "to": "lib/auth.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "7469a4f2cfc09c69c22b3cc116df58decad5e0ca9a566071c8db317f978a1b67"
+    },
+    {
+      "from": "app/api/og/route.tsx",
+      "to": "lib/validations/og.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/validations/og",
+      "typeOnly": false,
+      "sourceHash": "2fd2378e91d9d5c6b1b1f84aa0ecf426b7aba8b43f850779dae8d7d2001bf347"
+    },
+    {
+      "from": "app/api/posts/[postId]/route.ts",
+      "to": "lib/auth.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "0793f8b58bd592378756a6763caf791d336d3232a13ad157dfa56b14f5e1a2e3"
+    },
+    {
+      "from": "app/api/posts/[postId]/route.ts",
+      "to": "lib/db.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/db",
+      "typeOnly": false,
+      "sourceHash": "0793f8b58bd592378756a6763caf791d336d3232a13ad157dfa56b14f5e1a2e3"
+    },
+    {
+      "from": "app/api/posts/[postId]/route.ts",
+      "to": "lib/validations/post.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/validations/post",
+      "typeOnly": false,
+      "sourceHash": "0793f8b58bd592378756a6763caf791d336d3232a13ad157dfa56b14f5e1a2e3"
+    },
+    {
+      "from": "app/api/posts/route.ts",
+      "to": "lib/auth.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "31f98edf51e763bfcd3f119a82593536f8895d54320aebcbdc1212502f798edf"
+    },
+    {
+      "from": "app/api/posts/route.ts",
+      "to": "lib/db.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/db",
+      "typeOnly": false,
+      "sourceHash": "31f98edf51e763bfcd3f119a82593536f8895d54320aebcbdc1212502f798edf"
+    },
+    {
+      "from": "app/api/posts/route.ts",
+      "to": "lib/exceptions.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/exceptions",
+      "typeOnly": false,
+      "sourceHash": "31f98edf51e763bfcd3f119a82593536f8895d54320aebcbdc1212502f798edf"
+    },
+    {
+      "from": "app/api/posts/route.ts",
+      "to": "lib/subscription.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/subscription",
+      "typeOnly": false,
+      "sourceHash": "31f98edf51e763bfcd3f119a82593536f8895d54320aebcbdc1212502f798edf"
+    },
+    {
+      "from": "app/api/users/[userId]/route.ts",
+      "to": "lib/auth.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "f52e75f34ff2a296b4c92a757d3cdb461e64e1504f68eefdcd63f19b725fa471"
+    },
+    {
+      "from": "app/api/users/[userId]/route.ts",
+      "to": "lib/db.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/db",
+      "typeOnly": false,
+      "sourceHash": "f52e75f34ff2a296b4c92a757d3cdb461e64e1504f68eefdcd63f19b725fa471"
+    },
+    {
+      "from": "app/api/users/[userId]/route.ts",
+      "to": "lib/validations/user.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/validations/user",
+      "typeOnly": false,
+      "sourceHash": "f52e75f34ff2a296b4c92a757d3cdb461e64e1504f68eefdcd63f19b725fa471"
+    },
+    {
+      "from": "app/api/users/stripe/route.ts",
+      "to": "config/subscriptions.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/config/subscriptions",
+      "typeOnly": false,
+      "sourceHash": "42d1cd2060a289025f2be1e6ef0147103fe1f4ec3fedf71d44c030120ed2cb14"
+    },
+    {
+      "from": "app/api/users/stripe/route.ts",
+      "to": "lib/auth.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "42d1cd2060a289025f2be1e6ef0147103fe1f4ec3fedf71d44c030120ed2cb14"
+    },
+    {
+      "from": "app/api/users/stripe/route.ts",
+      "to": "lib/stripe.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/stripe",
+      "typeOnly": false,
+      "sourceHash": "42d1cd2060a289025f2be1e6ef0147103fe1f4ec3fedf71d44c030120ed2cb14"
+    },
+    {
+      "from": "app/api/users/stripe/route.ts",
+      "to": "lib/subscription.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/subscription",
+      "typeOnly": false,
+      "sourceHash": "42d1cd2060a289025f2be1e6ef0147103fe1f4ec3fedf71d44c030120ed2cb14"
+    },
+    {
+      "from": "app/api/users/stripe/route.ts",
+      "to": "lib/utils.ts",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "42d1cd2060a289025f2be1e6ef0147103fe1f4ec3fedf71d44c030120ed2cb14"
+    },
+    {
+      "from": "app/api/webhooks/stripe/route.ts",
+      "to": "env.mjs",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/env.mjs",
+      "typeOnly": false,
+      "sourceHash": "c6984f90fdd2aeac6edb262f7dbead6502566fdeb563901168890b846226edd6"
+    },
+    {
+      "from": "app/api/webhooks/stripe/route.ts",
+      "to": "lib/db.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/db",
+      "typeOnly": false,
+      "sourceHash": "c6984f90fdd2aeac6edb262f7dbead6502566fdeb563901168890b846226edd6"
+    },
+    {
+      "from": "app/api/webhooks/stripe/route.ts",
+      "to": "lib/stripe.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/stripe",
+      "typeOnly": false,
+      "sourceHash": "c6984f90fdd2aeac6edb262f7dbead6502566fdeb563901168890b846226edd6"
+    },
+    {
+      "from": "app/layout.tsx",
+      "to": "config/site.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/config/site",
+      "typeOnly": false,
+      "sourceHash": "20e476f0ca0504cf5c2be3fb6c82774c5433fca84d73b02e7e6b47e644cb8d73"
+    },
+    {
+      "from": "app/layout.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "20e476f0ca0504cf5c2be3fb6c82774c5433fca84d73b02e7e6b47e644cb8d73"
+    },
+    {
+      "from": "app/layout.tsx",
+      "to": "components/ui/toaster.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/ui/toaster",
+      "typeOnly": false,
+      "sourceHash": "20e476f0ca0504cf5c2be3fb6c82774c5433fca84d73b02e7e6b47e644cb8d73"
+    },
+    {
+      "from": "app/layout.tsx",
+      "to": "components/analytics.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/analytics",
+      "typeOnly": false,
+      "sourceHash": "20e476f0ca0504cf5c2be3fb6c82774c5433fca84d73b02e7e6b47e644cb8d73"
+    },
+    {
+      "from": "app/layout.tsx",
+      "to": "components/tailwind-indicator.tsx",
+      "line": 9,
+      "kind": "import",
+      "spec": "@/components/tailwind-indicator",
+      "typeOnly": false,
+      "sourceHash": "20e476f0ca0504cf5c2be3fb6c82774c5433fca84d73b02e7e6b47e644cb8d73"
+    },
+    {
+      "from": "app/layout.tsx",
+      "to": "components/theme-provider.tsx",
+      "line": 10,
+      "kind": "import",
+      "spec": "@/components/theme-provider",
+      "typeOnly": false,
+      "sourceHash": "20e476f0ca0504cf5c2be3fb6c82774c5433fca84d73b02e7e6b47e644cb8d73"
+    },
+    {
+      "from": "components/billing-form.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "9bc284e6459ca68a18cd4dbbf9f99b1d26759251f49eee18ed6fac795fda0318"
+    },
+    {
+      "from": "components/billing-form.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "9bc284e6459ca68a18cd4dbbf9f99b1d26759251f49eee18ed6fac795fda0318"
+    },
+    {
+      "from": "components/billing-form.tsx",
+      "to": "components/ui/card.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/ui/card",
+      "typeOnly": false,
+      "sourceHash": "9bc284e6459ca68a18cd4dbbf9f99b1d26759251f49eee18ed6fac795fda0318"
+    },
+    {
+      "from": "components/billing-form.tsx",
+      "to": "components/ui/use-toast.ts",
+      "line": 16,
+      "kind": "import",
+      "spec": "@/components/ui/use-toast",
+      "typeOnly": false,
+      "sourceHash": "9bc284e6459ca68a18cd4dbbf9f99b1d26759251f49eee18ed6fac795fda0318"
+    },
+    {
+      "from": "components/billing-form.tsx",
+      "to": "components/icons.tsx",
+      "line": 17,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "9bc284e6459ca68a18cd4dbbf9f99b1d26759251f49eee18ed6fac795fda0318"
+    },
+    {
+      "from": "components/callout.tsx",
+      "to": "lib/utils.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "72ce16355a9bf8cb27329076e75178f400fa15735fee05262e0b4f4584254a77"
+    },
+    {
+      "from": "components/card-skeleton.tsx",
+      "to": "components/ui/card.tsx",
+      "line": 1,
+      "kind": "import",
+      "spec": "@/components/ui/card",
+      "typeOnly": false,
+      "sourceHash": "3b409f885ad6e01491886703dc3fbcb2b4e8d1029ab3201c979c6c3230fe67de"
+    },
+    {
+      "from": "components/card-skeleton.tsx",
+      "to": "components/ui/skeleton.tsx",
+      "line": 2,
+      "kind": "import",
+      "spec": "@/components/ui/skeleton",
+      "typeOnly": false,
+      "sourceHash": "3b409f885ad6e01491886703dc3fbcb2b4e8d1029ab3201c979c6c3230fe67de"
+    },
+    {
+      "from": "components/editor.tsx",
+      "to": "lib/utils.ts",
+      "line": 14,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "aa7a82ca7d58849988432eeab4f590835ec3d85931ff682786e024274ea8151e"
+    },
+    {
+      "from": "components/editor.tsx",
+      "to": "lib/validations/post.ts",
+      "line": 15,
+      "kind": "import",
+      "spec": "@/lib/validations/post",
+      "typeOnly": false,
+      "sourceHash": "aa7a82ca7d58849988432eeab4f590835ec3d85931ff682786e024274ea8151e"
+    },
+    {
+      "from": "components/editor.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 16,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "aa7a82ca7d58849988432eeab4f590835ec3d85931ff682786e024274ea8151e"
+    },
+    {
+      "from": "components/editor.tsx",
+      "to": "components/ui/use-toast.ts",
+      "line": 17,
+      "kind": "import",
+      "spec": "@/components/ui/use-toast",
+      "typeOnly": false,
+      "sourceHash": "aa7a82ca7d58849988432eeab4f590835ec3d85931ff682786e024274ea8151e"
+    },
+    {
+      "from": "components/editor.tsx",
+      "to": "components/icons.tsx",
+      "line": 18,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "aa7a82ca7d58849988432eeab4f590835ec3d85931ff682786e024274ea8151e"
+    },
+    {
+      "from": "components/empty-placeholder.tsx",
+      "to": "lib/utils.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "9f49de2dad26a143f2891c8864b115f3605a5e61cf69e2d6ae917d00b744d1ab"
+    },
+    {
+      "from": "components/empty-placeholder.tsx",
+      "to": "components/icons.tsx",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "9f49de2dad26a143f2891c8864b115f3605a5e61cf69e2d6ae917d00b744d1ab"
+    },
+    {
+      "from": "components/main-nav.tsx",
+      "to": "config/site.ts",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/config/site",
+      "typeOnly": false,
+      "sourceHash": "5124f408ce1f69294214d656bb438b239a1e01aede94b4f333452e5e0aeb22ea"
+    },
+    {
+      "from": "components/main-nav.tsx",
+      "to": "lib/utils.ts",
+      "line": 9,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "5124f408ce1f69294214d656bb438b239a1e01aede94b4f333452e5e0aeb22ea"
+    },
+    {
+      "from": "components/main-nav.tsx",
+      "to": "components/icons.tsx",
+      "line": 10,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "5124f408ce1f69294214d656bb438b239a1e01aede94b4f333452e5e0aeb22ea"
+    },
+    {
+      "from": "components/main-nav.tsx",
+      "to": "components/mobile-nav.tsx",
+      "line": 11,
+      "kind": "import",
+      "spec": "@/components/mobile-nav",
+      "typeOnly": false,
+      "sourceHash": "5124f408ce1f69294214d656bb438b239a1e01aede94b4f333452e5e0aeb22ea"
+    },
+    {
+      "from": "components/mdx-card.tsx",
+      "to": "lib/utils.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "d0e3bbd73fd8b2940877e8655a53687eb07603f5d5ec3aba82172b893d852737"
+    },
+    {
+      "from": "components/mdx-components.tsx",
+      "to": "lib/utils.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "3092a33cf51a47dcfdb1a192b772979cdcc8aba2114e3c1f7e52e27da0580060"
+    },
+    {
+      "from": "components/mdx-components.tsx",
+      "to": "components/callout.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/callout",
+      "typeOnly": false,
+      "sourceHash": "3092a33cf51a47dcfdb1a192b772979cdcc8aba2114e3c1f7e52e27da0580060"
+    },
+    {
+      "from": "components/mdx-components.tsx",
+      "to": "components/mdx-card.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/mdx-card",
+      "typeOnly": false,
+      "sourceHash": "3092a33cf51a47dcfdb1a192b772979cdcc8aba2114e3c1f7e52e27da0580060"
+    },
+    {
+      "from": "components/mobile-nav.tsx",
+      "to": "config/site.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/config/site",
+      "typeOnly": false,
+      "sourceHash": "4a131d2ff21aa6498f92b76468a8571a3c3f9e16817d78e8813229146c7006e1"
+    },
+    {
+      "from": "components/mobile-nav.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "4a131d2ff21aa6498f92b76468a8571a3c3f9e16817d78e8813229146c7006e1"
+    },
+    {
+      "from": "components/mobile-nav.tsx",
+      "to": "hooks/use-lock-body.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/hooks/use-lock-body",
+      "typeOnly": false,
+      "sourceHash": "4a131d2ff21aa6498f92b76468a8571a3c3f9e16817d78e8813229146c7006e1"
+    },
+    {
+      "from": "components/mobile-nav.tsx",
+      "to": "components/icons.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "4a131d2ff21aa6498f92b76468a8571a3c3f9e16817d78e8813229146c7006e1"
+    },
+    {
+      "from": "components/mode-toggle.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "8f89f8cc580eec5b31af2211c063d4881b15226c62a596cca3149157d79bf96d"
+    },
+    {
+      "from": "components/mode-toggle.tsx",
+      "to": "components/ui/dropdown-menu.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/ui/dropdown-menu",
+      "typeOnly": false,
+      "sourceHash": "8f89f8cc580eec5b31af2211c063d4881b15226c62a596cca3149157d79bf96d"
+    },
+    {
+      "from": "components/mode-toggle.tsx",
+      "to": "components/icons.tsx",
+      "line": 13,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "8f89f8cc580eec5b31af2211c063d4881b15226c62a596cca3149157d79bf96d"
+    },
+    {
+      "from": "components/nav.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "d7fbe733253c1f8f126c482812fbab58df2297e0b47b627c297a4997ee60ff20"
+    },
+    {
+      "from": "components/nav.tsx",
+      "to": "components/icons.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "d7fbe733253c1f8f126c482812fbab58df2297e0b47b627c297a4997ee60ff20"
+    },
+    {
+      "from": "components/page-header.tsx",
+      "to": "lib/utils.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "da9743331a2140fd1440fac0cecebea913df47ea913bead33cda9e20b1ce8cbf"
+    },
+    {
+      "from": "components/pager.tsx",
+      "to": "config/docs.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/config/docs",
+      "typeOnly": false,
+      "sourceHash": "5de843d83b475b9414cc7dd35d97932fd3008440b9a18a6fe9d6effdf1f7d5be"
+    },
+    {
+      "from": "components/pager.tsx",
+      "to": "lib/utils.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "5de843d83b475b9414cc7dd35d97932fd3008440b9a18a6fe9d6effdf1f7d5be"
+    },
+    {
+      "from": "components/pager.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "5de843d83b475b9414cc7dd35d97932fd3008440b9a18a6fe9d6effdf1f7d5be"
+    },
+    {
+      "from": "components/pager.tsx",
+      "to": "components/icons.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "5de843d83b475b9414cc7dd35d97932fd3008440b9a18a6fe9d6effdf1f7d5be"
+    },
+    {
+      "from": "components/post-create-button.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "cc4a6a42aac327a3b0c62ef91596f9262802ef0bfbcdea8b65bcc80edd0f6ef8"
+    },
+    {
+      "from": "components/post-create-button.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "cc4a6a42aac327a3b0c62ef91596f9262802ef0bfbcdea8b65bcc80edd0f6ef8"
+    },
+    {
+      "from": "components/post-create-button.tsx",
+      "to": "components/ui/use-toast.ts",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/ui/use-toast",
+      "typeOnly": false,
+      "sourceHash": "cc4a6a42aac327a3b0c62ef91596f9262802ef0bfbcdea8b65bcc80edd0f6ef8"
+    },
+    {
+      "from": "components/post-create-button.tsx",
+      "to": "components/icons.tsx",
+      "line": 9,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "cc4a6a42aac327a3b0c62ef91596f9262802ef0bfbcdea8b65bcc80edd0f6ef8"
+    },
+    {
+      "from": "components/post-item.tsx",
+      "to": "lib/utils.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "f7dabb5aae41ab5801706d2ba7f641e2ae4bb53678edbcbb5a9017bfa53ffedf"
+    },
+    {
+      "from": "components/post-item.tsx",
+      "to": "components/ui/skeleton.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/ui/skeleton",
+      "typeOnly": false,
+      "sourceHash": "f7dabb5aae41ab5801706d2ba7f641e2ae4bb53678edbcbb5a9017bfa53ffedf"
+    },
+    {
+      "from": "components/post-item.tsx",
+      "to": "components/post-operations.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/post-operations",
+      "typeOnly": false,
+      "sourceHash": "f7dabb5aae41ab5801706d2ba7f641e2ae4bb53678edbcbb5a9017bfa53ffedf"
+    },
+    {
+      "from": "components/post-operations.tsx",
+      "to": "components/ui/alert-dialog.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/ui/alert-dialog",
+      "typeOnly": false,
+      "sourceHash": "bfd61c10c0608d4b0f93914e184e3d13e6cbcfec5ce110c02bfd5393978b0f4e"
+    },
+    {
+      "from": "components/post-operations.tsx",
+      "to": "components/ui/dropdown-menu.tsx",
+      "line": 18,
+      "kind": "import",
+      "spec": "@/components/ui/dropdown-menu",
+      "typeOnly": false,
+      "sourceHash": "bfd61c10c0608d4b0f93914e184e3d13e6cbcfec5ce110c02bfd5393978b0f4e"
+    },
+    {
+      "from": "components/post-operations.tsx",
+      "to": "components/ui/use-toast.ts",
+      "line": 25,
+      "kind": "import",
+      "spec": "@/components/ui/use-toast",
+      "typeOnly": false,
+      "sourceHash": "bfd61c10c0608d4b0f93914e184e3d13e6cbcfec5ce110c02bfd5393978b0f4e"
+    },
+    {
+      "from": "components/post-operations.tsx",
+      "to": "components/icons.tsx",
+      "line": 26,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "bfd61c10c0608d4b0f93914e184e3d13e6cbcfec5ce110c02bfd5393978b0f4e"
+    },
+    {
+      "from": "components/search.tsx",
+      "to": "lib/utils.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "4c6111b4e1a27fc62e12cb0f17ef757f30fd07ccd2ab25812eb1ed858bc2be44"
+    },
+    {
+      "from": "components/search.tsx",
+      "to": "components/ui/input.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/ui/input",
+      "typeOnly": false,
+      "sourceHash": "4c6111b4e1a27fc62e12cb0f17ef757f30fd07ccd2ab25812eb1ed858bc2be44"
+    },
+    {
+      "from": "components/search.tsx",
+      "to": "components/ui/use-toast.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/ui/use-toast",
+      "typeOnly": false,
+      "sourceHash": "4c6111b4e1a27fc62e12cb0f17ef757f30fd07ccd2ab25812eb1ed858bc2be44"
+    },
+    {
+      "from": "components/shell.tsx",
+      "to": "lib/utils.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "030dfcd9f33cf1896c0ce117713fa37be8f9b53eae7e16bac991ebcfaea0cdd7"
+    },
+    {
+      "from": "components/sidebar-nav.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "13c0e9d59b51c7869e7d1b2a8358fabdc5a9bde3b99d295e05a47523571f37c5"
+    },
+    {
+      "from": "components/site-footer.tsx",
+      "to": "config/site.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/config/site",
+      "typeOnly": false,
+      "sourceHash": "cedcb7290605d121e886199b51247d4e0b1fb600824f209a11a03e8662458584"
+    },
+    {
+      "from": "components/site-footer.tsx",
+      "to": "lib/utils.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "cedcb7290605d121e886199b51247d4e0b1fb600824f209a11a03e8662458584"
+    },
+    {
+      "from": "components/site-footer.tsx",
+      "to": "components/icons.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "cedcb7290605d121e886199b51247d4e0b1fb600824f209a11a03e8662458584"
+    },
+    {
+      "from": "components/site-footer.tsx",
+      "to": "components/mode-toggle.tsx",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/components/mode-toggle",
+      "typeOnly": false,
+      "sourceHash": "cedcb7290605d121e886199b51247d4e0b1fb600824f209a11a03e8662458584"
+    },
+    {
+      "from": "components/toc.tsx",
+      "to": "lib/toc.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/toc",
+      "typeOnly": false,
+      "sourceHash": "02e4cd8eab69f84c0c47907916c242b1616776f508df3d9af0a9d9efa257e035"
+    },
+    {
+      "from": "components/toc.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "02e4cd8eab69f84c0c47907916c242b1616776f508df3d9af0a9d9efa257e035"
+    },
+    {
+      "from": "components/toc.tsx",
+      "to": "hooks/use-mounted.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/hooks/use-mounted",
+      "typeOnly": false,
+      "sourceHash": "02e4cd8eab69f84c0c47907916c242b1616776f508df3d9af0a9d9efa257e035"
+    },
+    {
+      "from": "components/ui/accordion.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "1b83472655f51ca7e9eaf398ec87d652157f36c394fb6e4c393b85378d95067d"
+    },
+    {
+      "from": "components/ui/alert-dialog.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "8fbcaf8a6fbf345dcb14a4268f16f931dd94e62842ca16f4b4528e43ebd0f499"
+    },
+    {
+      "from": "components/ui/alert-dialog.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "8fbcaf8a6fbf345dcb14a4268f16f931dd94e62842ca16f4b4528e43ebd0f499"
+    },
+    {
+      "from": "components/ui/alert.tsx",
+      "to": "lib/utils.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "2a673d894bc8ef3f3bf3d71d5e4ee62c33b5b27164a0adee35a1e91ae0425642"
+    },
+    {
+      "from": "components/ui/avatar.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "e78b35ed76c67d8ff50603fbe0dfa4fe600097bd860d89e65beea3e16683dad8"
+    },
+    {
+      "from": "components/ui/badge.tsx",
+      "to": "lib/utils.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "d35eba16d92afe78dc3b218e5994c19eba7b4d5d9b802a7f8bac8d4acac0769c"
+    },
+    {
+      "from": "components/ui/button.tsx",
+      "to": "lib/utils.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "ca8d9484968d464e3779ac344132494f8a41084d74ece61e5b19ec86e73bb0ad"
+    },
+    {
+      "from": "components/ui/calendar.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "d80f07185cf46eb64bcca209d3bc12a5d0a7cd492ec9e58b000ab7385eed830a"
+    },
+    {
+      "from": "components/ui/calendar.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "d80f07185cf46eb64bcca209d3bc12a5d0a7cd492ec9e58b000ab7385eed830a"
+    },
+    {
+      "from": "components/ui/card.tsx",
+      "to": "lib/utils.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "87076219716af7b99ec180816d56139380e308bdd483ca08a9987bfb4fdd0f43"
+    },
+    {
+      "from": "components/ui/checkbox.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "a6b25729df4f5d6c32b2b49fead56ef9390b9de2fe2dfa27166e3ab241d2f957"
+    },
+    {
+      "from": "components/ui/command.tsx",
+      "to": "lib/utils.ts",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "f8c2a791775e1da6394e646a1411cb51deabaee7539ab64e3eeb305708cbe991"
+    },
+    {
+      "from": "components/ui/command.tsx",
+      "to": "components/ui/dialog.tsx",
+      "line": 9,
+      "kind": "import",
+      "spec": "@/components/ui/dialog",
+      "typeOnly": false,
+      "sourceHash": "f8c2a791775e1da6394e646a1411cb51deabaee7539ab64e3eeb305708cbe991"
+    },
+    {
+      "from": "components/ui/context-menu.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "61d31f649d107d1c8c35c620771d6ed9fb6d3af3229ef63dd05e7929fc04e563"
+    },
+    {
+      "from": "components/ui/dialog.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "5d11a6d64431ec73e954e096791cb1f2774d15c63286ee932a86f9e06673c03e"
+    },
+    {
+      "from": "components/ui/dropdown-menu.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "5c21b2f867146cb9c1f4e28dbb63aa372f07ff2d417143f30104fdc208cb2dfd"
+    },
+    {
+      "from": "components/ui/hover-card.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "a9d18a668af3815eb53afa0795f49d7b7f49107ceaebfd5ff609c373707579f4"
+    },
+    {
+      "from": "components/ui/input.tsx",
+      "to": "lib/utils.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "5b2a8b6a60d53614a934e87cc4a18f5be22e690e2b1c9b6e5420a379a9c97b60"
+    },
+    {
+      "from": "components/ui/label.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "7af39387f79f03f800a750e0a6866a1f2731e8f4a67178b55517849856143738"
+    },
+    {
+      "from": "components/ui/menubar.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "97e17b72fb57ee881c2f47a4cb8be84157902ea225096f0292853fab901ca5bc"
+    },
+    {
+      "from": "components/ui/navigation-menu.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "1176270c2858b41621f85bde3faef528798e833ab785a7f0ffe7089e8bc2d89a"
+    },
+    {
+      "from": "components/ui/popover.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "22e4a69c848bbfa0c0db19b70151c1f9de2af364d10f2d0079c973504d4dc3fe"
+    },
+    {
+      "from": "components/ui/progress.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "8c036da4baed076de68d27719929dc98151a81b51456bfa6a2488d835303b1d7"
+    },
+    {
+      "from": "components/ui/radio-group.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "2dec16ac23349197ceeefbdcd9013af06b96011941197084ccdb92356f404588"
+    },
+    {
+      "from": "components/ui/scroll-area.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "23c64959c8dd120b610a6a7ae5df6e965cefd3ce39d75d972cf11cea43079316"
+    },
+    {
+      "from": "components/ui/select.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "13b50315965a32ffe9d7a8ed1f9854d2ea052f0d2d85afe3621594a391bdb7df"
+    },
+    {
+      "from": "components/ui/separator.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "995c54f1c5c688f712a675fe35d55bcada2b31dba561dcc71553a1ad601e59ec"
+    },
+    {
+      "from": "components/ui/sheet.tsx",
+      "to": "lib/utils.ts",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "fc493372b7375a077d54034680071420c8b032077b4e27983a734e1be603c183"
+    },
+    {
+      "from": "components/ui/skeleton.tsx",
+      "to": "lib/utils.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "a72a9d8fc1c1999b5411a33391c5e70048863c5865629077280e943ca85689a8"
+    },
+    {
+      "from": "components/ui/slider.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "48bd0ba32cc7f341ecca995374be73111da2f761694cfcf91dbf8d4d9e632c06"
+    },
+    {
+      "from": "components/ui/switch.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "2b441c2680c1576442cb900cb5266d812e60943b02a2b00ac883d671625ecf81"
+    },
+    {
+      "from": "components/ui/tabs.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "0a16955983c96c27e2a315ac3c930f624ff28f41a2815aa17151aa3bc574ebba"
+    },
+    {
+      "from": "components/ui/textarea.tsx",
+      "to": "lib/utils.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "fd91c5e4e30f3ce00b144cfd8ce6382e9079f5805354781b87e54dfcbf5be4e7"
+    },
+    {
+      "from": "components/ui/toast.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "c5030401389d35acc38caf44eddcbd2bc43847a6c1e3de9aac00280bc5e12ad7"
+    },
+    {
+      "from": "components/ui/toaster.tsx",
+      "to": "components/ui/toast.tsx",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/components/ui/toast",
+      "typeOnly": false,
+      "sourceHash": "7d04d69bd90f0aa8d894d9310f418057af63f470d7832f5ad1e0b154d86fe3a4"
+    },
+    {
+      "from": "components/ui/toaster.tsx",
+      "to": "components/ui/use-toast.ts",
+      "line": 11,
+      "kind": "import",
+      "spec": "@/components/ui/use-toast",
+      "typeOnly": false,
+      "sourceHash": "7d04d69bd90f0aa8d894d9310f418057af63f470d7832f5ad1e0b154d86fe3a4"
+    },
+    {
+      "from": "components/ui/toggle.tsx",
+      "to": "lib/utils.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "1718ad08eb0606eaef6a2802ac9a4c46cb1e393d7190ee2d88d71c10e845972a"
+    },
+    {
+      "from": "components/ui/tooltip.tsx",
+      "to": "lib/utils.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "186dcf61f7aec0e566c18a87a0944d57fb8186844e5fa3ff9d1238a2b827191c"
+    },
+    {
+      "from": "components/ui/use-toast.ts",
+      "to": "components/ui/toast.tsx",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/components/ui/toast",
+      "typeOnly": false,
+      "sourceHash": "c9df2eaa4484ee425665b0aeff5e6a0dc475557a4a11f6e8c9ca8a4f521dbe07"
+    },
+    {
+      "from": "components/user-account-nav.tsx",
+      "to": "components/ui/dropdown-menu.tsx",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/components/ui/dropdown-menu",
+      "typeOnly": false,
+      "sourceHash": "d78ed8ed63d48bd005cda207ecd52d29aae2d2894aae726cbb8debd677eda6d7"
+    },
+    {
+      "from": "components/user-account-nav.tsx",
+      "to": "components/user-avatar.tsx",
+      "line": 14,
+      "kind": "import",
+      "spec": "@/components/user-avatar",
+      "typeOnly": false,
+      "sourceHash": "d78ed8ed63d48bd005cda207ecd52d29aae2d2894aae726cbb8debd677eda6d7"
+    },
+    {
+      "from": "components/user-auth-form.tsx",
+      "to": "lib/utils.ts",
+      "line": 10,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "a9c57aadea8a169ad79f17e24d1d4790f0df0eb15e519434f62d1c4553bf31b8"
+    },
+    {
+      "from": "components/user-auth-form.tsx",
+      "to": "lib/validations/auth.ts",
+      "line": 11,
+      "kind": "import",
+      "spec": "@/lib/validations/auth",
+      "typeOnly": false,
+      "sourceHash": "a9c57aadea8a169ad79f17e24d1d4790f0df0eb15e519434f62d1c4553bf31b8"
+    },
+    {
+      "from": "components/user-auth-form.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 12,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "a9c57aadea8a169ad79f17e24d1d4790f0df0eb15e519434f62d1c4553bf31b8"
+    },
+    {
+      "from": "components/user-auth-form.tsx",
+      "to": "components/ui/input.tsx",
+      "line": 13,
+      "kind": "import",
+      "spec": "@/components/ui/input",
+      "typeOnly": false,
+      "sourceHash": "a9c57aadea8a169ad79f17e24d1d4790f0df0eb15e519434f62d1c4553bf31b8"
+    },
+    {
+      "from": "components/user-auth-form.tsx",
+      "to": "components/ui/label.tsx",
+      "line": 14,
+      "kind": "import",
+      "spec": "@/components/ui/label",
+      "typeOnly": false,
+      "sourceHash": "a9c57aadea8a169ad79f17e24d1d4790f0df0eb15e519434f62d1c4553bf31b8"
+    },
+    {
+      "from": "components/user-auth-form.tsx",
+      "to": "components/ui/use-toast.ts",
+      "line": 15,
+      "kind": "import",
+      "spec": "@/components/ui/use-toast",
+      "typeOnly": false,
+      "sourceHash": "a9c57aadea8a169ad79f17e24d1d4790f0df0eb15e519434f62d1c4553bf31b8"
+    },
+    {
+      "from": "components/user-auth-form.tsx",
+      "to": "components/icons.tsx",
+      "line": 16,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "a9c57aadea8a169ad79f17e24d1d4790f0df0eb15e519434f62d1c4553bf31b8"
+    },
+    {
+      "from": "components/user-avatar.tsx",
+      "to": "components/ui/avatar.tsx",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/components/ui/avatar",
+      "typeOnly": false,
+      "sourceHash": "72d1e09101ce18ced519526293b115346c19161d9477cf6881213690738bcb50"
+    },
+    {
+      "from": "components/user-avatar.tsx",
+      "to": "components/icons.tsx",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "72d1e09101ce18ced519526293b115346c19161d9477cf6881213690738bcb50"
+    },
+    {
+      "from": "components/user-name-form.tsx",
+      "to": "lib/utils.ts",
+      "line": 10,
+      "kind": "import",
+      "spec": "@/lib/utils",
+      "typeOnly": false,
+      "sourceHash": "bcbfd1b88696959720353e55be54b4e375b880b9d663fdd84fe18115d4c4369c"
+    },
+    {
+      "from": "components/user-name-form.tsx",
+      "to": "lib/validations/user.ts",
+      "line": 11,
+      "kind": "import",
+      "spec": "@/lib/validations/user",
+      "typeOnly": false,
+      "sourceHash": "bcbfd1b88696959720353e55be54b4e375b880b9d663fdd84fe18115d4c4369c"
+    },
+    {
+      "from": "components/user-name-form.tsx",
+      "to": "components/ui/button.tsx",
+      "line": 12,
+      "kind": "import",
+      "spec": "@/components/ui/button",
+      "typeOnly": false,
+      "sourceHash": "bcbfd1b88696959720353e55be54b4e375b880b9d663fdd84fe18115d4c4369c"
+    },
+    {
+      "from": "components/user-name-form.tsx",
+      "to": "components/ui/card.tsx",
+      "line": 13,
+      "kind": "import",
+      "spec": "@/components/ui/card",
+      "typeOnly": false,
+      "sourceHash": "bcbfd1b88696959720353e55be54b4e375b880b9d663fdd84fe18115d4c4369c"
+    },
+    {
+      "from": "components/user-name-form.tsx",
+      "to": "components/ui/input.tsx",
+      "line": 21,
+      "kind": "import",
+      "spec": "@/components/ui/input",
+      "typeOnly": false,
+      "sourceHash": "bcbfd1b88696959720353e55be54b4e375b880b9d663fdd84fe18115d4c4369c"
+    },
+    {
+      "from": "components/user-name-form.tsx",
+      "to": "components/ui/label.tsx",
+      "line": 22,
+      "kind": "import",
+      "spec": "@/components/ui/label",
+      "typeOnly": false,
+      "sourceHash": "bcbfd1b88696959720353e55be54b4e375b880b9d663fdd84fe18115d4c4369c"
+    },
+    {
+      "from": "components/user-name-form.tsx",
+      "to": "components/ui/use-toast.ts",
+      "line": 23,
+      "kind": "import",
+      "spec": "@/components/ui/use-toast",
+      "typeOnly": false,
+      "sourceHash": "bcbfd1b88696959720353e55be54b4e375b880b9d663fdd84fe18115d4c4369c"
+    },
+    {
+      "from": "components/user-name-form.tsx",
+      "to": "components/icons.tsx",
+      "line": 24,
+      "kind": "import",
+      "spec": "@/components/icons",
+      "typeOnly": false,
+      "sourceHash": "bcbfd1b88696959720353e55be54b4e375b880b9d663fdd84fe18115d4c4369c"
+    },
+    {
+      "from": "config/subscriptions.ts",
+      "to": "env.mjs",
+      "line": 2,
+      "kind": "import",
+      "spec": "@/env.mjs",
+      "typeOnly": false,
+      "sourceHash": "2ddee81955ab5aec25b504c4ae920085853313026c1c2f4541171c7e281093ed"
+    },
+    {
+      "from": "lib/auth.ts",
+      "to": "env.mjs",
+      "line": 7,
+      "kind": "import",
+      "spec": "@/env.mjs",
+      "typeOnly": false,
+      "sourceHash": "0fa7deb8e367064023a369287e52929c1c8d93bce6669cbeb3bee53b8638e371"
+    },
+    {
+      "from": "lib/auth.ts",
+      "to": "config/site.ts",
+      "line": 8,
+      "kind": "import",
+      "spec": "@/config/site",
+      "typeOnly": false,
+      "sourceHash": "0fa7deb8e367064023a369287e52929c1c8d93bce6669cbeb3bee53b8638e371"
+    },
+    {
+      "from": "lib/auth.ts",
+      "to": "lib/db.ts",
+      "line": 9,
+      "kind": "import",
+      "spec": "@/lib/db",
+      "typeOnly": false,
+      "sourceHash": "0fa7deb8e367064023a369287e52929c1c8d93bce6669cbeb3bee53b8638e371"
+    },
+    {
+      "from": "lib/session.ts",
+      "to": "lib/auth.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "e46072a444981bfff7bb6aaf146c6daaa2d9a637d6e7b9c26da269abe52a676d"
+    },
+    {
+      "from": "lib/stripe.ts",
+      "to": "env.mjs",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/env.mjs",
+      "typeOnly": false,
+      "sourceHash": "35a73401cea3a3c065a4e1c0b4c3f2930f542488db23a5816b1adff835405de7"
+    },
+    {
+      "from": "lib/subscription.ts",
+      "to": "config/subscriptions.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/config/subscriptions",
+      "typeOnly": false,
+      "sourceHash": "72454a5a805080982af7f1905fa123a5bf4b3a3bbde51688d164819f56919eba"
+    },
+    {
+      "from": "lib/subscription.ts",
+      "to": "lib/db.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "@/lib/db",
+      "typeOnly": false,
+      "sourceHash": "72454a5a805080982af7f1905fa123a5bf4b3a3bbde51688d164819f56919eba"
+    },
+    {
+      "from": "lib/utils.ts",
+      "to": "env.mjs",
+      "line": 4,
+      "kind": "import",
+      "spec": "@/env.mjs",
+      "typeOnly": false,
+      "sourceHash": "2376607088264f80a61abc1c3f1ab774904a38da0735b40e623549f8ec677c7c"
+    },
+    {
+      "from": "next.config.mjs",
+      "to": "env.mjs",
+      "line": 3,
+      "kind": "import",
+      "spec": "./env.mjs",
+      "typeOnly": false,
+      "sourceHash": "060ccbf87ccb84ff86415d18fc40d504684bcd3c8715dbd55a0683b182602182"
+    },
+    {
+      "from": "pages/api/auth/[...nextauth].ts",
+      "to": "lib/auth.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "@/lib/auth",
+      "typeOnly": false,
+      "sourceHash": "5de11f2b0ebaf79a0181e2953255957b116fdf76eeabb51646854ed942a4a255"
+    }
+  ],
+  "unknown": [
+    {
+      "file": "app/(auth)/login/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next"
+    },
+    {
+      "file": "app/(auth)/login/page.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/(auth)/register/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/(dashboard)/dashboard/billing/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "app/(dashboard)/dashboard/layout.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "app/(dashboard)/dashboard/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "app/(dashboard)/dashboard/settings/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "line": 2,
+      "kind": "alias-unresolved",
+      "specifier": "contentlayer/generated"
+    },
+    {
+      "file": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "line": 10,
+      "kind": "non-code-target",
+      "specifier": "@/styles/mdx.css"
+    },
+    {
+      "file": "app/(docs)/docs/[[...slug]]/page.tsx",
+      "line": 11,
+      "kind": "external-package",
+      "specifier": "next"
+    },
+    {
+      "file": "app/(docs)/guides/[...slug]/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/(docs)/guides/[...slug]/page.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "app/(docs)/guides/[...slug]/page.tsx",
+      "line": 3,
+      "kind": "alias-unresolved",
+      "specifier": "contentlayer/generated"
+    },
+    {
+      "file": "app/(docs)/guides/[...slug]/page.tsx",
+      "line": 11,
+      "kind": "non-code-target",
+      "specifier": "@/styles/mdx.css"
+    },
+    {
+      "file": "app/(docs)/guides/[...slug]/page.tsx",
+      "line": 12,
+      "kind": "external-package",
+      "specifier": "next"
+    },
+    {
+      "file": "app/(docs)/guides/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/(docs)/guides/page.tsx",
+      "line": 2,
+      "kind": "alias-unresolved",
+      "specifier": "contentlayer/generated"
+    },
+    {
+      "file": "app/(docs)/guides/page.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "date-fns"
+    },
+    {
+      "file": "app/(docs)/layout.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/(editor)/editor/[postId]/not-found.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/(editor)/editor/[postId]/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "app/(editor)/editor/[postId]/page.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "@prisma/client"
+    },
+    {
+      "file": "app/(marketing)/[...slug]/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "app/(marketing)/[...slug]/page.tsx",
+      "line": 2,
+      "kind": "alias-unresolved",
+      "specifier": "contentlayer/generated"
+    },
+    {
+      "file": "app/(marketing)/[...slug]/page.tsx",
+      "line": 6,
+      "kind": "non-code-target",
+      "specifier": "@/styles/mdx.css"
+    },
+    {
+      "file": "app/(marketing)/[...slug]/page.tsx",
+      "line": 7,
+      "kind": "external-package",
+      "specifier": "next"
+    },
+    {
+      "file": "app/(marketing)/blog/[...slug]/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "app/(marketing)/blog/[...slug]/page.tsx",
+      "line": 2,
+      "kind": "alias-unresolved",
+      "specifier": "contentlayer/generated"
+    },
+    {
+      "file": "app/(marketing)/blog/[...slug]/page.tsx",
+      "line": 6,
+      "kind": "non-code-target",
+      "specifier": "@/styles/mdx.css"
+    },
+    {
+      "file": "app/(marketing)/blog/[...slug]/page.tsx",
+      "line": 7,
+      "kind": "external-package",
+      "specifier": "next"
+    },
+    {
+      "file": "app/(marketing)/blog/[...slug]/page.tsx",
+      "line": 8,
+      "kind": "external-package",
+      "specifier": "next/image"
+    },
+    {
+      "file": "app/(marketing)/blog/[...slug]/page.tsx",
+      "line": 9,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/(marketing)/blog/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/image"
+    },
+    {
+      "file": "app/(marketing)/blog/page.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/(marketing)/blog/page.tsx",
+      "line": 3,
+      "kind": "alias-unresolved",
+      "specifier": "contentlayer/generated"
+    },
+    {
+      "file": "app/(marketing)/blog/page.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "date-fns"
+    },
+    {
+      "file": "app/(marketing)/layout.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/(marketing)/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/(marketing)/pricing/page.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "app/api/auth/[...nextauth]/_route.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next-auth"
+    },
+    {
+      "file": "app/api/og/route.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "@vercel/og"
+    },
+    {
+      "file": "app/api/posts/[postId]/route.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next-auth"
+    },
+    {
+      "file": "app/api/posts/[postId]/route.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "app/api/posts/route.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next-auth/next"
+    },
+    {
+      "file": "app/api/posts/route.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "app/api/users/[userId]/route.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next-auth/next"
+    },
+    {
+      "file": "app/api/users/[userId]/route.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "app/api/users/stripe/route.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next-auth/next"
+    },
+    {
+      "file": "app/api/users/stripe/route.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "app/api/webhooks/stripe/route.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/headers"
+    },
+    {
+      "file": "app/api/webhooks/stripe/route.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "stripe"
+    },
+    {
+      "file": "app/layout.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/font/google"
+    },
+    {
+      "file": "app/layout.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "next/font/local"
+    },
+    {
+      "file": "app/layout.tsx",
+      "line": 4,
+      "kind": "non-code-target",
+      "specifier": "@/styles/globals.css"
+    },
+    {
+      "file": "app/robots.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next"
+    },
+    {
+      "file": "components/analytics.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "@vercel/analytics/react"
+    },
+    {
+      "file": "components/billing-form.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/billing-form.tsx",
+      "line": 5,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 6,
+      "kind": "external-package",
+      "specifier": "@editorjs/editorjs"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 7,
+      "kind": "external-package",
+      "specifier": "@hookform/resolvers/zod"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 8,
+      "kind": "external-package",
+      "specifier": "@prisma/client"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 9,
+      "kind": "external-package",
+      "specifier": "react-hook-form"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 10,
+      "kind": "external-package",
+      "specifier": "react-textarea-autosize"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 11,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 13,
+      "kind": "non-code-target",
+      "specifier": "@/styles/editor.css"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 36,
+      "kind": "external-package",
+      "specifier": "@editorjs/editorjs"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 37,
+      "kind": "external-package",
+      "specifier": "@editorjs/header"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 38,
+      "kind": "external-package",
+      "specifier": "@editorjs/embed"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 39,
+      "kind": "external-package",
+      "specifier": "@editorjs/table"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 40,
+      "kind": "external-package",
+      "specifier": "@editorjs/list"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 41,
+      "kind": "external-package",
+      "specifier": "@editorjs/code"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 42,
+      "kind": "external-package",
+      "specifier": "@editorjs/link"
+    },
+    {
+      "file": "components/editor.tsx",
+      "line": 43,
+      "kind": "external-package",
+      "specifier": "@editorjs/inline-code"
+    },
+    {
+      "file": "components/empty-placeholder.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/icons.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/main-nav.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/main-nav.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "components/main-nav.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "components/main-nav.tsx",
+      "line": 7,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "components/mdx-card.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "components/mdx-components.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/mdx-components.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "next/image"
+    },
+    {
+      "file": "components/mdx-components.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "next-contentlayer/hooks"
+    },
+    {
+      "file": "components/mobile-nav.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/mobile-nav.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "components/mobile-nav.tsx",
+      "line": 4,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "components/mode-toggle.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/mode-toggle.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next-themes"
+    },
+    {
+      "file": "components/nav.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "components/nav.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "components/nav.tsx",
+      "line": 6,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "components/pager.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "components/pager.tsx",
+      "line": 2,
+      "kind": "alias-unresolved",
+      "specifier": "contentlayer/generated"
+    },
+    {
+      "file": "components/post-create-button.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/post-create-button.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "components/post-item.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "components/post-item.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "@prisma/client"
+    },
+    {
+      "file": "components/post-operations.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/post-operations.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "components/post-operations.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "components/post-operations.tsx",
+      "line": 6,
+      "kind": "external-package",
+      "specifier": "@prisma/client"
+    },
+    {
+      "file": "components/search.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/shell.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/sidebar-nav.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "components/sidebar-nav.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "components/sidebar-nav.tsx",
+      "line": 6,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "components/site-footer.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/theme-provider.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/theme-provider.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next-themes"
+    },
+    {
+      "file": "components/theme-provider.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "next-themes/dist/types"
+    },
+    {
+      "file": "components/toc.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/accordion.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/accordion.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-accordion"
+    },
+    {
+      "file": "components/ui/accordion.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/alert-dialog.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/alert-dialog.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-alert-dialog"
+    },
+    {
+      "file": "components/ui/alert.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/alert.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "class-variance-authority"
+    },
+    {
+      "file": "components/ui/aspect-ratio.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-aspect-ratio"
+    },
+    {
+      "file": "components/ui/avatar.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/avatar.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-avatar"
+    },
+    {
+      "file": "components/ui/badge.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/badge.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "class-variance-authority"
+    },
+    {
+      "file": "components/ui/button.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/button.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "class-variance-authority"
+    },
+    {
+      "file": "components/ui/calendar.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/calendar.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/calendar.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "react-day-picker"
+    },
+    {
+      "file": "components/ui/card.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/checkbox.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/checkbox.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-checkbox"
+    },
+    {
+      "file": "components/ui/checkbox.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/collapsible.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-collapsible"
+    },
+    {
+      "file": "components/ui/command.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/command.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-dialog"
+    },
+    {
+      "file": "components/ui/command.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "cmdk"
+    },
+    {
+      "file": "components/ui/command.tsx",
+      "line": 6,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/context-menu.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/context-menu.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-context-menu"
+    },
+    {
+      "file": "components/ui/context-menu.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/dialog.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/dialog.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-dialog"
+    },
+    {
+      "file": "components/ui/dialog.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/dropdown-menu.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/dropdown-menu.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-dropdown-menu"
+    },
+    {
+      "file": "components/ui/dropdown-menu.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/hover-card.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/hover-card.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-hover-card"
+    },
+    {
+      "file": "components/ui/input.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/label.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/label.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-label"
+    },
+    {
+      "file": "components/ui/label.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "class-variance-authority"
+    },
+    {
+      "file": "components/ui/menubar.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/menubar.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-menubar"
+    },
+    {
+      "file": "components/ui/menubar.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/navigation-menu.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/navigation-menu.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-navigation-menu"
+    },
+    {
+      "file": "components/ui/navigation-menu.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "class-variance-authority"
+    },
+    {
+      "file": "components/ui/navigation-menu.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/popover.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/popover.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-popover"
+    },
+    {
+      "file": "components/ui/progress.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/progress.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-progress"
+    },
+    {
+      "file": "components/ui/radio-group.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/radio-group.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-radio-group"
+    },
+    {
+      "file": "components/ui/radio-group.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/scroll-area.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/scroll-area.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-scroll-area"
+    },
+    {
+      "file": "components/ui/select.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/select.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-select"
+    },
+    {
+      "file": "components/ui/select.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/separator.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/separator.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-separator"
+    },
+    {
+      "file": "components/ui/sheet.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/sheet.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-dialog"
+    },
+    {
+      "file": "components/ui/sheet.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "class-variance-authority"
+    },
+    {
+      "file": "components/ui/sheet.tsx",
+      "line": 6,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/slider.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/slider.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-slider"
+    },
+    {
+      "file": "components/ui/switch.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/switch.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-switch"
+    },
+    {
+      "file": "components/ui/tabs.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/tabs.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-tabs"
+    },
+    {
+      "file": "components/ui/textarea.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/toast.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/toast.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-toast"
+    },
+    {
+      "file": "components/ui/toast.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "class-variance-authority"
+    },
+    {
+      "file": "components/ui/toast.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "lucide-react"
+    },
+    {
+      "file": "components/ui/toggle.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/toggle.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-toggle"
+    },
+    {
+      "file": "components/ui/toggle.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "class-variance-authority"
+    },
+    {
+      "file": "components/ui/tooltip.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/ui/tooltip.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-tooltip"
+    },
+    {
+      "file": "components/ui/use-toast.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/user-account-nav.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "next/link"
+    },
+    {
+      "file": "components/user-account-nav.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next-auth"
+    },
+    {
+      "file": "components/user-account-nav.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "next-auth/react"
+    },
+    {
+      "file": "components/user-auth-form.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/user-auth-form.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "components/user-auth-form.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "@hookform/resolvers/zod"
+    },
+    {
+      "file": "components/user-auth-form.tsx",
+      "line": 6,
+      "kind": "external-package",
+      "specifier": "next-auth/react"
+    },
+    {
+      "file": "components/user-auth-form.tsx",
+      "line": 7,
+      "kind": "external-package",
+      "specifier": "react-hook-form"
+    },
+    {
+      "file": "components/user-auth-form.tsx",
+      "line": 8,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "components/user-avatar.tsx",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "@prisma/client"
+    },
+    {
+      "file": "components/user-avatar.tsx",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "@radix-ui/react-avatar"
+    },
+    {
+      "file": "components/user-name-form.tsx",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "components/user-name-form.tsx",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next/navigation"
+    },
+    {
+      "file": "components/user-name-form.tsx",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "@hookform/resolvers/zod"
+    },
+    {
+      "file": "components/user-name-form.tsx",
+      "line": 6,
+      "kind": "external-package",
+      "specifier": "@prisma/client"
+    },
+    {
+      "file": "components/user-name-form.tsx",
+      "line": 7,
+      "kind": "external-package",
+      "specifier": "react-hook-form"
+    },
+    {
+      "file": "components/user-name-form.tsx",
+      "line": 8,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "config/dashboard.ts",
+      "line": 1,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "config/docs.ts",
+      "line": 1,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "config/marketing.ts",
+      "line": 1,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "config/site.ts",
+      "line": 1,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "config/subscriptions.ts",
+      "line": 1,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "contentlayer.config.js",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "contentlayer/source-files"
+    },
+    {
+      "file": "contentlayer.config.js",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "rehype-autolink-headings"
+    },
+    {
+      "file": "contentlayer.config.js",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "rehype-pretty-code"
+    },
+    {
+      "file": "contentlayer.config.js",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "rehype-slug"
+    },
+    {
+      "file": "contentlayer.config.js",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "remark-gfm"
+    },
+    {
+      "file": "env.mjs",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "@t3-oss/env-nextjs"
+    },
+    {
+      "file": "env.mjs",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "hooks/use-lock-body.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "hooks/use-mounted.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "react"
+    },
+    {
+      "file": "lib/auth.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "@next-auth/prisma-adapter"
+    },
+    {
+      "file": "lib/auth.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "next-auth"
+    },
+    {
+      "file": "lib/auth.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "next-auth/providers/email"
+    },
+    {
+      "file": "lib/auth.ts",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "next-auth/providers/github"
+    },
+    {
+      "file": "lib/auth.ts",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "postmark"
+    },
+    {
+      "file": "lib/db.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "@prisma/client"
+    },
+    {
+      "file": "lib/session.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next-auth/next"
+    },
+    {
+      "file": "lib/stripe.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "stripe"
+    },
+    {
+      "file": "lib/subscription.ts",
+      "line": 3,
+      "kind": "non-code-target",
+      "specifier": "types"
+    },
+    {
+      "file": "lib/toc.ts",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "mdast-util-toc"
+    },
+    {
+      "file": "lib/toc.ts",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "remark"
+    },
+    {
+      "file": "lib/toc.ts",
+      "line": 6,
+      "kind": "external-package",
+      "specifier": "unist-util-visit"
+    },
+    {
+      "file": "lib/utils.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "clsx"
+    },
+    {
+      "file": "lib/utils.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "tailwind-merge"
+    },
+    {
+      "file": "lib/validations/auth.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "lib/validations/og.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "lib/validations/post.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "lib/validations/user.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "zod"
+    },
+    {
+      "file": "middleware.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next-auth/jwt"
+    },
+    {
+      "file": "middleware.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "next-auth/middleware"
+    },
+    {
+      "file": "middleware.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "next/server"
+    },
+    {
+      "file": "next.config.mjs",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next-contentlayer"
+    },
+    {
+      "file": "pages/api/auth/[...nextauth].ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "next-auth"
+    },
+    {
+      "file": "tailwind.config.js",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "tailwindcss/defaultTheme"
+    },
+    {
+      "file": "tailwind.config.js",
+      "line": 81,
+      "kind": "external-package",
+      "specifier": "tailwindcss-animate"
+    },
+    {
+      "file": "tailwind.config.js",
+      "line": 81,
+      "kind": "external-package",
+      "specifier": "@tailwindcss/typography"
+    }
+  ],
+  "limits": {
+    "maxFiles": 2000,
+    "maxBytes": 1000000,
+    "maxTotal": 20000000
+  },
+  "scope": "Static imports (relative and tsconfig baseUrl/paths aliases). No symbol or runtime coverage analysis.",
+  "aliases": {
+    "baseUrl": "",
+    "paths": 2
+  },
+  "id": "a0769643edca2aec56bb1b181ac218c86c040ab3f0456b8c049541b9736ce1a5",
+  "cochange": [
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "app/(editor)/editor/[postId]/page.tsx",
+      "count": 8,
+      "commits": [
+        "f76684c",
+        "11dda1e",
+        "07e25a1"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/settings/page.tsx",
+      "b": "app/(editor)/editor/[postId]/page.tsx",
+      "count": 6,
+      "commits": [
+        "f76684c",
+        "07e25a1",
+        "2980f24"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "app/(dashboard)/dashboard/settings/page.tsx",
+      "count": 5,
+      "commits": [
+        "f76684c",
+        "07e25a1",
+        "2980f24"
+      ]
+    },
+    {
+      "a": "app/(marketing)/[...slug]/page.tsx",
+      "b": "app/(marketing)/blog/[...slug]/page.tsx",
+      "count": 4,
+      "commits": [
+        "4c00141",
+        "f52232a",
+        "cc1aeb2"
+      ]
+    },
+    {
+      "a": "app/(marketing)/blog/[...slug]/page.tsx",
+      "b": "app/(marketing)/blog/page.tsx",
+      "count": 4,
+      "commits": [
+        "f52232a",
+        "10e1947",
+        "7f61c80"
+      ]
+    },
+    {
+      "a": "app/(auth)/login/page.tsx",
+      "b": "app/(auth)/register/page.tsx",
+      "count": 3,
+      "commits": [
+        "7f61c80",
+        "718ed34",
+        "468f95b"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "components/user-avatar.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "d43f670",
+        "f21f4b2"
+      ]
+    },
+    {
+      "a": "app/(editor)/editor/[postId]/page.tsx",
+      "b": "components/user-avatar.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "d43f670",
+        "f21f4b2"
+      ]
+    },
+    {
+      "a": "app/(marketing)/blog/[...slug]/page.tsx",
+      "b": "app/(marketing)/page.tsx",
+      "count": 3,
+      "commits": [
+        "4c00141",
+        "f52232a",
+        "7f61c80"
+      ]
+    },
+    {
+      "a": "components/editor.tsx",
+      "b": "components/post-create-button.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/editor.tsx",
+      "b": "components/post-item.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/editor.tsx",
+      "b": "components/post-operations.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/editor.tsx",
+      "b": "components/user-avatar.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/editor.tsx",
+      "b": "components/user-name-form.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-create-button.tsx",
+      "b": "components/post-item.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-create-button.tsx",
+      "b": "components/post-operations.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-create-button.tsx",
+      "b": "components/user-avatar.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-create-button.tsx",
+      "b": "components/user-name-form.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-item.tsx",
+      "b": "components/post-operations.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-item.tsx",
+      "b": "components/user-avatar.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-item.tsx",
+      "b": "components/user-name-form.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-operations.tsx",
+      "b": "components/user-avatar.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-operations.tsx",
+      "b": "components/user-name-form.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/user-avatar.tsx",
+      "b": "components/user-name-form.tsx",
+      "count": 3,
+      "commits": [
+        "11dda1e",
+        "b918c0a",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(auth)/login/page.tsx",
+      "b": "components/user-auth-form.tsx",
+      "count": 2,
+      "commits": [
+        "718ed34",
+        "468f95b"
+      ]
+    },
+    {
+      "a": "app/(auth)/register/page.tsx",
+      "b": "components/user-auth-form.tsx",
+      "count": 2,
+      "commits": [
+        "718ed34",
+        "468f95b"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/billing/loading.tsx",
+      "b": "app/(dashboard)/dashboard/billing/page.tsx",
+      "count": 2,
+      "commits": [
+        "eb5a258",
+        "b30ac75"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/billing/page.tsx",
+      "b": "lib/subscription.ts",
+      "count": 2,
+      "commits": [
+        "cef699a",
+        "b30ac75"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/layout.tsx",
+      "b": "app/(dashboard)/dashboard/page.tsx",
+      "count": 2,
+      "commits": [
+        "0f73a75",
+        "f21f4b2"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/layout.tsx",
+      "b": "app/(editor)/editor/[postId]/page.tsx",
+      "count": 2,
+      "commits": [
+        "0f73a75",
+        "f21f4b2"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "components/editor.tsx",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "components/post-create-button.tsx",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "components/post-item.tsx",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "components/post-operations.tsx",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "components/user-name-form.tsx",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "lib/auth.ts",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "0f73a75"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "lib/db.ts",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(dashboard)/dashboard/page.tsx",
+      "b": "pages/api/auth/[...nextauth].ts",
+      "count": 2,
+      "commits": [
+        "0f73a75",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(editor)/editor/[postId]/loading.tsx",
+      "b": "components/post-item.tsx",
+      "count": 2,
+      "commits": [
+        "b918c0a",
+        "d4bed71"
+      ]
+    },
+    {
+      "a": "app/(editor)/editor/[postId]/page.tsx",
+      "b": "components/editor.tsx",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(editor)/editor/[postId]/page.tsx",
+      "b": "components/post-create-button.tsx",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(editor)/editor/[postId]/page.tsx",
+      "b": "components/post-item.tsx",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(editor)/editor/[postId]/page.tsx",
+      "b": "components/post-operations.tsx",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(editor)/editor/[postId]/page.tsx",
+      "b": "components/user-name-form.tsx",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(editor)/editor/[postId]/page.tsx",
+      "b": "lib/auth.ts",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "0f73a75"
+      ]
+    },
+    {
+      "a": "app/(editor)/editor/[postId]/page.tsx",
+      "b": "lib/db.ts",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(editor)/editor/[postId]/page.tsx",
+      "b": "pages/api/auth/[...nextauth].ts",
+      "count": 2,
+      "commits": [
+        "0f73a75",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "app/(marketing)/[...slug]/page.tsx",
+      "b": "app/(marketing)/page.tsx",
+      "count": 2,
+      "commits": [
+        "4c00141",
+        "f52232a"
+      ]
+    },
+    {
+      "a": "app/(marketing)/blog/[...slug]/page.tsx",
+      "b": "app/(marketing)/layout.tsx",
+      "count": 2,
+      "commits": [
+        "7f61c80",
+        "4c6d66f"
+      ]
+    },
+    {
+      "a": "app/(marketing)/blog/page.tsx",
+      "b": "app/(marketing)/layout.tsx",
+      "count": 2,
+      "commits": [
+        "7f61c80",
+        "4c6d66f"
+      ]
+    },
+    {
+      "a": "app/(marketing)/blog/page.tsx",
+      "b": "app/(marketing)/page.tsx",
+      "count": 2,
+      "commits": [
+        "f52232a",
+        "7f61c80"
+      ]
+    },
+    {
+      "a": "components/editor.tsx",
+      "b": "lib/db.ts",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/icons.tsx",
+      "b": "config/marketing.ts",
+      "count": 2,
+      "commits": [
+        "e6253c6",
+        "b30ac75"
+      ]
+    },
+    {
+      "a": "components/post-create-button.tsx",
+      "b": "lib/db.ts",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-item.tsx",
+      "b": "lib/db.ts",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/post-operations.tsx",
+      "b": "lib/db.ts",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/user-account-nav.tsx",
+      "b": "components/user-avatar.tsx",
+      "count": 2,
+      "commits": [
+        "b918c0a",
+        "f21f4b2"
+      ]
+    },
+    {
+      "a": "components/user-avatar.tsx",
+      "b": "lib/db.ts",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "components/user-name-form.tsx",
+      "b": "lib/db.ts",
+      "count": 2,
+      "commits": [
+        "11dda1e",
+        "d43f670"
+      ]
+    },
+    {
+      "a": "config/subscriptions.ts",
+      "b": "lib/stripe.ts",
+      "count": 2,
+      "commits": [
+        "4c00141",
+        "b30ac75"
+      ]
+    },
+    {
+      "a": "config/subscriptions.ts",
+      "b": "lib/utils.ts",
+      "count": 2,
+      "commits": [
+        "4c00141",
+        "b30ac75"
+      ]
+    },
+    {
+      "a": "lib/session.ts",
+      "b": "middleware.ts",
+      "count": 2,
+      "commits": [
+        "0f73a75",
+        "420ad3b"
+      ]
+    },
+    {
+      "a": "lib/session.ts",
+      "b": "pages/api/auth/[...nextauth].ts",
+      "count": 2,
+      "commits": [
+        "0f73a75",
+        "420ad3b"
+      ]
+    },
+    {
+      "a": "lib/stripe.ts",
+      "b": "lib/utils.ts",
+      "count": 2,
+      "commits": [
+        "4c00141",
+        "b30ac75"
+      ]
+    },
+    {
+      "a": "middleware.ts",
+      "b": "pages/api/auth/[...nextauth].ts",
+      "count": 2,
+      "commits": [
+        "0f73a75",
+        "420ad3b"
+      ]
+    }
+  ],
+  "history": {
+    "commits": 118,
+    "scope": "git log --no-merges, commits touching 2-30 scanned files, pairs seen at least twice"
+  }
+}

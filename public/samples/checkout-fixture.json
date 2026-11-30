@@ -1,0 +1,128 @@
+{
+  "schema": "reachline/v1",
+  "files": [
+    {
+      "path": "src/cart.ts",
+      "hash": "f977b58ac5984b7a85509491e9bbe9b57355e28e18d476fbbff5dbdeacf0777f",
+      "test": false
+    },
+    {
+      "path": "src/checkout.ts",
+      "hash": "ef437c8af8c0760b11cc278ae8312c061e505ad83892202cf23e5f8a54f66158",
+      "test": false
+    },
+    {
+      "path": "src/lazy.ts",
+      "hash": "7534aacbf06144ba582ae17ab4b1d7857bbf418731c64975dd32493b59c5448b",
+      "test": false
+    },
+    {
+      "path": "src/main.ts",
+      "hash": "f44abdcd43352513810856490988c0094b54b34c7e94d4105114d4ba93d3ebcf",
+      "test": false
+    },
+    {
+      "path": "src/money.ts",
+      "hash": "9c1fd180f1aef84694a99e0cc058ad71120e0b011d2a62516cdba182f5f66957",
+      "test": false
+    },
+    {
+      "path": "src/receipt.ts",
+      "hash": "a7eb90f9079c7fd303cd920981e952b3d27f48ccb487397dcc29348a102395b2",
+      "test": false
+    },
+    {
+      "path": "test/cart.test.ts",
+      "hash": "26792c04427dfe60eb736338b3b9bd5890be092c0622ec82abd4f56fdee9835a",
+      "test": true
+    },
+    {
+      "path": "test/checkout.test.ts",
+      "hash": "09ea20ece9ffe91607477eff92f703466a8a08ad789edb92f4e06ed97d5af93d",
+      "test": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "src/cart.ts",
+      "to": "src/checkout.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "./checkout",
+      "typeOnly": false,
+      "sourceHash": "f977b58ac5984b7a85509491e9bbe9b57355e28e18d476fbbff5dbdeacf0777f"
+    },
+    {
+      "from": "src/checkout.ts",
+      "to": "src/money.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "./money.js",
+      "typeOnly": false,
+      "sourceHash": "ef437c8af8c0760b11cc278ae8312c061e505ad83892202cf23e5f8a54f66158"
+    },
+    {
+      "from": "src/main.ts",
+      "to": "src/cart.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "./cart",
+      "typeOnly": false,
+      "sourceHash": "f44abdcd43352513810856490988c0094b54b34c7e94d4105114d4ba93d3ebcf"
+    },
+    {
+      "from": "src/main.ts",
+      "to": "src/receipt.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "./receipt",
+      "typeOnly": false,
+      "sourceHash": "f44abdcd43352513810856490988c0094b54b34c7e94d4105114d4ba93d3ebcf"
+    },
+    {
+      "from": "src/receipt.ts",
+      "to": "src/money.ts",
+      "line": 1,
+      "kind": "re-export",
+      "spec": "./money",
+      "typeOnly": false,
+      "sourceHash": "a7eb90f9079c7fd303cd920981e952b3d27f48ccb487397dcc29348a102395b2"
+    },
+    {
+      "from": "test/cart.test.ts",
+      "to": "src/cart.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "../src/cart",
+      "typeOnly": false,
+      "sourceHash": "26792c04427dfe60eb736338b3b9bd5890be092c0622ec82abd4f56fdee9835a"
+    },
+    {
+      "from": "test/checkout.test.ts",
+      "to": "src/checkout.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "../src/checkout",
+      "typeOnly": false,
+      "sourceHash": "09ea20ece9ffe91607477eff92f703466a8a08ad789edb92f4e06ed97d5af93d"
+    }
+  ],
+  "unknown": [
+    {
+      "file": "src/lazy.ts",
+      "line": 1,
+      "kind": "dynamic-unresolved"
+    }
+  ],
+  "limits": {
+    "maxFiles": 2000,
+    "maxBytes": 1000000,
+    "maxTotal": 20000000
+  },
+  "scope": "Static imports (relative and tsconfig baseUrl/paths aliases). No symbol or runtime coverage analysis.",
+  "aliases": {
+    "baseUrl": null,
+    "paths": 0
+  },
+  "id": "d5f4f7ad5abab4a6ae6f674f3772962fc3bcbfdde57b6c42826ca316b6e685c0"
+}

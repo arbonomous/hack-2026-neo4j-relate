@@ -1,0 +1,12 @@
+# ky, newest 60 commits as test, older 526 as train, top-10 partners
+{"repo":"ky","files":98,"trainCommits":526,"testCommits":60,"pairsTested":2236,"staticBlindPairs":690,"blindShare":0.309,"blindRecoveredByCochangeTop":10,"recovered":119,"recall":0.172,"avgListSize":9.9,"randomBaselineRecall":0.101,"fileCommitSlotsWithHistory":275}
+{"theta":0.2,"listedPerChange":1.07,"precision":0.245,"recallOfBlind":0.125}
+{"theta":0.3,"listedPerChange":0.41,"precision":0.274,"recallOfBlind":0.054}
+{"theta":0.5,"listedPerChange":0.11,"precision":0.432,"recallOfBlind":0.023}
+# ky, newest 120 as test, top-5
+{"repo":"ky","files":98,"trainCommits":448,"testCommits":120,"pairsTested":3328,"staticBlindPairs":806,"blindShare":0.242,"blindRecoveredByCochangeTop":5,"recovered":78,"recall":0.097,"avgListSize":5,"randomBaselineRecall":0.051,"fileCommitSlotsWithHistory":494}
+{"theta":0.2,"listedPerChange":1.33,"precision":0.148,"recallOfBlind":0.138}
+{"theta":0.3,"listedPerChange":0.74,"precision":0.13,"recallOfBlind":0.067}
+{"theta":0.5,"listedPerChange":0.14,"precision":0.321,"recallOfBlind":0.032}
+# taxonomy, 30 test commits (only 2 older commits exist in this clone, so no history to learn from)
+{"repo":"taxonomy","files":129,"trainCommits":2,"testCommits":30,"pairsTested":894,"staticBlindPairs":740,"blindShare":0.828,"blindRecoveredByCochangeTop":10,"recovered":0,"recall":0,"avgListSize":0,"randomBaselineRecall":0,"fileCommitSlotsWithHistory":0}

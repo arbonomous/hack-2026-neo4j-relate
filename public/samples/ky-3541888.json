@@ -1,0 +1,7886 @@
+{
+  "schema": "reachline/v1",
+  "files": [
+    {
+      "path": "source/core/Ky.ts",
+      "hash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa",
+      "test": false
+    },
+    {
+      "path": "source/core/constants.ts",
+      "hash": "2951964010c96ebc7dba3df6a0a38c64a3856d2afb7bc01f15f9647cefacc312",
+      "test": false
+    },
+    {
+      "path": "source/core/retry-timing.ts",
+      "hash": "86bc4ee98316abb1fff8d8cdeffbee069c39a211c3693e9d44185146619ccd72",
+      "test": false
+    },
+    {
+      "path": "source/errors/ForceRetryError.ts",
+      "hash": "168d48467fef3026efaafebe28e97161470026773ea444e48bb1f02d565e4708",
+      "test": false
+    },
+    {
+      "path": "source/errors/HTTPError.ts",
+      "hash": "7a78df4fde7beaa0b1d2dca8da8fbcb144af9060d8beee2b25599ed50d971e4e",
+      "test": false
+    },
+    {
+      "path": "source/errors/KyError.ts",
+      "hash": "a661da0280c4d2aeed971d433237ffd38d1c4f8293ca5be878456c24347a35a5",
+      "test": false
+    },
+    {
+      "path": "source/errors/NetworkError.ts",
+      "hash": "5e662ebec835bc252e7a1d4a573521adcc2a94bc4e74b4f28abeb4f781d9b147",
+      "test": false
+    },
+    {
+      "path": "source/errors/NonError.ts",
+      "hash": "c5cfb18f2113bc5881a362416e2cdc50358a3abb753d3fc682866d5be0dc1c92",
+      "test": false
+    },
+    {
+      "path": "source/errors/ResponseSizeError.ts",
+      "hash": "66442c7b8f521352865b12b3182bdc94e9e7c61a0593135f4e49b41f8964dee2",
+      "test": false
+    },
+    {
+      "path": "source/errors/SchemaValidationError.ts",
+      "hash": "9898f840cb3ee5dfc3a071ef377ddfe4e8ad057fe9409adf7ce7c40268ec2ec0",
+      "test": false
+    },
+    {
+      "path": "source/errors/TimeoutError.ts",
+      "hash": "1bbafdd078ac08e7b0dff920fee713716897e2d39178f6c364be48221342a1d4",
+      "test": false
+    },
+    {
+      "path": "source/index.ts",
+      "hash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d",
+      "test": false
+    },
+    {
+      "path": "source/types/ResponsePromise.ts",
+      "hash": "804afb5d13cc2d1f312a4b7915df23c39d96f18812c6ecf4769f043ef4713638",
+      "test": false
+    },
+    {
+      "path": "source/types/common.ts",
+      "hash": "e54ee08ce7a9a84ab1ccf46d5e224afd020f2e759b8d4f3917741d1b678abeb4",
+      "test": false
+    },
+    {
+      "path": "source/types/hooks.ts",
+      "hash": "c319aaf61d8df59e74c568d90edfa98addb85505194e5e1e6ec6183bdf1ee568",
+      "test": false
+    },
+    {
+      "path": "source/types/ky.ts",
+      "hash": "4ae943bc2f7a84eba2090814c554f2c5ce55360f212220e0d805fad7f97b9a9c",
+      "test": false
+    },
+    {
+      "path": "source/types/options.ts",
+      "hash": "4172d5f872e91ad43f0ff6790935acac2a4d49b84b94b64f3ea5faaff3a123fc",
+      "test": false
+    },
+    {
+      "path": "source/types/request.ts",
+      "hash": "5e667d2b8b4e2876614d2c82927c560da73d913699e42bdac81b3579d5a98838",
+      "test": false
+    },
+    {
+      "path": "source/types/response.ts",
+      "hash": "fc81ea656a945c5bcb17f5d39be0cd06f9cab7a558576b2936b7e8c5392a5b98",
+      "test": false
+    },
+    {
+      "path": "source/types/retry.ts",
+      "hash": "0b8d6c75ee71e8563a722495cd630da1bc52ec35dd8db09e58e12a09818b3bb7",
+      "test": false
+    },
+    {
+      "path": "source/types/standard-schema.ts",
+      "hash": "7d91cbfe25fb3c6d6a9ae21af45122fdef26c03f54cde2b276b68a0c569e5b98",
+      "test": false
+    },
+    {
+      "path": "source/utils/body.ts",
+      "hash": "ac395fac6252fd1d6a14201cbbabbd7fcda72e469ee012cd77651499162819ad",
+      "test": false
+    },
+    {
+      "path": "source/utils/delay.ts",
+      "hash": "2ce1012c8cba206dfca65b5b9ce54c8e6ba8a06e5e87aca74f3c97cfdf2caa9b",
+      "test": false
+    },
+    {
+      "path": "source/utils/is-network-error.ts",
+      "hash": "b466ec76fd3e8206e039cdc5d9e49a6ed7c2f1b933b4bf01c8df01ce967d8537",
+      "test": false
+    },
+    {
+      "path": "source/utils/is.ts",
+      "hash": "06a3b24e410eb256602bf82250f40fae79ea21cd2f66058c82c0259ae34ed510",
+      "test": false
+    },
+    {
+      "path": "source/utils/merge.ts",
+      "hash": "3df5d33022ceff5dc6363d0c6648c53094026a33b69cfe38917e8a60289a5258",
+      "test": false
+    },
+    {
+      "path": "source/utils/normalize.ts",
+      "hash": "d355eabbf311fb0e94a7e14a0db0fff07a9f92af9faf8cef5ebf29a66b92c874",
+      "test": false
+    },
+    {
+      "path": "source/utils/options.ts",
+      "hash": "fa585ca84728454a2202021385b07cdb412d41830a48916f09f29d55fbe5ffaa",
+      "test": false
+    },
+    {
+      "path": "source/utils/timeout.ts",
+      "hash": "06d8df0754e87bc4aabfb4a0030d964ff54b5990ccc076d81c5846cdbed847d2",
+      "test": false
+    },
+    {
+      "path": "source/utils/type-guards.ts",
+      "hash": "a5ee087ff19cb189745c79988f61a85d743c3f24261c99ec19f13ebb9f6b30f9",
+      "test": false
+    },
+    {
+      "path": "source/utils/types.ts",
+      "hash": "915a9033bcf7890de630ade5d9d1f99becbfb16324c03b1a41169e2e3324a27e",
+      "test": false
+    },
+    {
+      "path": "test-d/error-names.ts",
+      "hash": "4c109d14c57e0bfc9dc0b30ad25a6261d72acbe618813ab7f46b24e5318a2e9a",
+      "test": false
+    },
+    {
+      "path": "test-d/fetch-extensions.ts",
+      "hash": "e8fc7c84973ab5ede8e0a7e915dd7d927a4c75faa1456cda00d61f445785fc98",
+      "test": false
+    },
+    {
+      "path": "test-d/fetch-options.ts",
+      "hash": "33ae98eb5d04d1cb8fc725fa40e53e1a66bafe31c0c40dfa094473111867c06d",
+      "test": false
+    },
+    {
+      "path": "test-d/fetch-request.ts",
+      "hash": "38277e363eff8adecf48c6b4d97748e1eca410bb8949cb63ba06ca6e7a3d0ca9",
+      "test": false
+    },
+    {
+      "path": "test-d/forced-retry.ts",
+      "hash": "9b67beaa9a13ef2b3fb076a603b2e267f12db73909b200bf4fa92c50c1e8ca56",
+      "test": false
+    },
+    {
+      "path": "test-d/headers.ts",
+      "hash": "483de1c2d049e7456312e6a7ea9d41a41bc5a5b08050558b479e76a1bd50e026",
+      "test": false
+    },
+    {
+      "path": "test-d/hooks.ts",
+      "hash": "330649bd373047a3ad929b0d4bb0da779db8aecad313d0148527041979ad7b6b",
+      "test": false
+    },
+    {
+      "path": "test-d/init-search-params.ts",
+      "hash": "ebb1b51d00eb1e1d4408d5c5f112c85fecce28e57cfe8beda180eb57f98fe0fb",
+      "test": false
+    },
+    {
+      "path": "test-d/json-undefined-schema.ts",
+      "hash": "2fde546ea575b8ea983dfb2dd1e48b6fc216c94f70459a2b87c9402f8fd2b235",
+      "test": false
+    },
+    {
+      "path": "test-d/method-options.ts",
+      "hash": "8e27fa904e193ba60deb220b64a0250203ca7c02a94a87886cdebbde897f2bb0",
+      "test": false
+    },
+    {
+      "path": "test-d/network-error-cause.ts",
+      "hash": "31a327a86320f6e75c7bcbe49c9329e37f0432bac943fe1e3364650f1d683706",
+      "test": false
+    },
+    {
+      "path": "test-d/normalized-options.ts",
+      "hash": "d8033b0104a9ac9ec4ad3b5892ee60da96921cf184461db61c52c8a9a7a537fa",
+      "test": false
+    },
+    {
+      "path": "test-d/request-clone.ts",
+      "hash": "c2467ab062b10088422f7f2484716593e38638ef06028a4217aa4d3abdf82d48",
+      "test": false
+    },
+    {
+      "path": "test-d/request-options.ts",
+      "hash": "64f2d5d47476e4eb67ba8d39b7c8d182b58dc74aababe87bab218d858c538c20",
+      "test": false
+    },
+    {
+      "path": "test-d/response-clone.ts",
+      "hash": "9fbb89eb9be641da7b1d169005b8f97b671f9809dcbd600ec47ad9a539dc7635",
+      "test": false
+    },
+    {
+      "path": "test-d/response-promise.ts",
+      "hash": "8513a14310db9bf85200ea22d7a3cd87baeba5238cea9bbfceb7f812c226b4e3",
+      "test": false
+    },
+    {
+      "path": "test-d/response-size.ts",
+      "hash": "cdbe8649979f8ab18b46f741bd0d468f295fce35577c43bbe3ee101701b19e6e",
+      "test": false
+    },
+    {
+      "path": "test-d/retry.ts",
+      "hash": "7243849633b51f3b077af76c17187bc5f2349e20aa83e7350ccb515067763cad",
+      "test": false
+    },
+    {
+      "path": "test-d/search-params.ts",
+      "hash": "9d06931cd3abac5cd5010fc4d51f5daa31c190ff60df5fa12eab28915b2297c8",
+      "test": false
+    },
+    {
+      "path": "test-d/timeout-options.ts",
+      "hash": "3e7869ee51ae1880440937e0fd7770fb6f1da5812713606bbfebf2a06b81bbbc",
+      "test": false
+    },
+    {
+      "path": "test-d/url-options.ts",
+      "hash": "521fde5f97d3b8659938248e015a800d2bb1399e229dc1aaa7d4c22695ee3863",
+      "test": false
+    },
+    {
+      "path": "test/base-url.ts",
+      "hash": "e0603ec930262f564c7636e1e20b7f8d8fb3c625f15f218d5247d18132bcf4e8",
+      "test": true
+    },
+    {
+      "path": "test/body-size.ts",
+      "hash": "3231dbc4a54724cc64b57ccc084a6aef2b097d84b23742cecf4bde0f8abaf907",
+      "test": true
+    },
+    {
+      "path": "test/browser.ts",
+      "hash": "b2f01fda57aabd90d2d1b7ef42658d358eadfc27825ac9f20065d15750a6278e",
+      "test": true
+    },
+    {
+      "path": "test/bytes.ts",
+      "hash": "28656ccd19027928d284135ed672b473924e1dce115034d7f6e295892e923f51",
+      "test": true
+    },
+    {
+      "path": "test/context.ts",
+      "hash": "f43654729f84f653c117b10425b96925d5fd7895246a77caa3410c8ca4386e4b",
+      "test": true
+    },
+    {
+      "path": "test/error-data.ts",
+      "hash": "efbe4e0999fb086fe679b581d0a2ef1115cb6273dce4a87a26c717abad2eb113",
+      "test": true
+    },
+    {
+      "path": "test/errors.ts",
+      "hash": "4c08e7556db617e90cc6ca229e26976a0b44b618f238e6183d5529d494dcead7",
+      "test": true
+    },
+    {
+      "path": "test/fetch.ts",
+      "hash": "7359e42f18dfcd862a3ec5cba72be562854dcb0938e02ff989bc96a76a45519b",
+      "test": true
+    },
+    {
+      "path": "test/formdata-searchparams.ts",
+      "hash": "82285ee87966467152ca82a8fb4341a5180c8c13c118d5e1668544161d8e0a39",
+      "test": true
+    },
+    {
+      "path": "test/headers.ts",
+      "hash": "c498fca60b3e2abf324012fd3bc39a2a4d5baab07fc772dbbf649f37a3eb3bfe",
+      "test": true
+    },
+    {
+      "path": "test/helpers/create-http-test-server.ts",
+      "hash": "ec600d344ecc9062a478717edcacfe81238625eb84c47b3e9184f538b79c526e",
+      "test": true
+    },
+    {
+      "path": "test/helpers/create-large-file.ts",
+      "hash": "fcdf81bd062a7ac226ef695bb1b3cf6c2dc01f4f67b015684380d75b9048c0cf",
+      "test": true
+    },
+    {
+      "path": "test/helpers/index.ts",
+      "hash": "14fcc6bdacbd9ddd957d5f17ed217a30e13bae5ceeaddc381da2a70a05d34bc8",
+      "test": true
+    },
+    {
+      "path": "test/helpers/parse-body.ts",
+      "hash": "2efc48120c7c147c2c3c53df2ae99500a9a4f75cfc10984d9105b5c549cb91e4",
+      "test": true
+    },
+    {
+      "path": "test/helpers/with-page.ts",
+      "hash": "5ded179daed6cb76cdf95b532d9584182189de5024488161517950c93ad21be6",
+      "test": true
+    },
+    {
+      "path": "test/helpers/with-performance.ts",
+      "hash": "3101bd89666a2078fb245fbbd8054bc689b7702681991b448fa3df1c2dbff9b9",
+      "test": true
+    },
+    {
+      "path": "test/hooks.ts",
+      "hash": "e2a4c17712e467723dac7736aba68347d412898e4cd55ec61ff91105dc1c14dd",
+      "test": true
+    },
+    {
+      "path": "test/http-error.ts",
+      "hash": "830d38abffeb6786bbf6d22994d1fd3d8a7a25a1881a0575870220fe2d1dcf07",
+      "test": true
+    },
+    {
+      "path": "test/http-metadata.ts",
+      "hash": "7fbb683b929cae8620d3d6fa4588c671653ef6fdf988b6595ef2eb4622e8a701",
+      "test": true
+    },
+    {
+      "path": "test/http-redirects.ts",
+      "hash": "3157d57664659fd029b3dd18b1eec90dc774b58ea9dedee43db5eb52911988e4",
+      "test": true
+    },
+    {
+      "path": "test/http-response-bodies.ts",
+      "hash": "3bf5648906e2411f5609e3fdb05d58674c7c9f808aeabf416172676d8618da1f",
+      "test": true
+    },
+    {
+      "path": "test/http-semantics.ts",
+      "hash": "447116b8cac8f29d3f2ca6c279191af6f0a416d29eecfba697f97bdf407ed4e2",
+      "test": true
+    },
+    {
+      "path": "test/main.ts",
+      "hash": "8a850e3f21d9ee8d86ae62587a0874dbaa37f970ee638e65821d2e06eac0d7a8",
+      "test": true
+    },
+    {
+      "path": "test/memory-leak.ts",
+      "hash": "e0842abace14eed98d2f353086e1f34ce936cc5468ec161d11d03abd94cd2af6",
+      "test": true
+    },
+    {
+      "path": "test/merge.ts",
+      "hash": "3586f567474e8e47cd12d83874d7e92d3251ceccf551a9b654b397866df71fbe",
+      "test": true
+    },
+    {
+      "path": "test/methods.ts",
+      "hash": "02567075ade7f60cc40cf26558026ff566356e983c23d0298e5f320ff345ad08",
+      "test": true
+    },
+    {
+      "path": "test/network-error.ts",
+      "hash": "33ff3ee062e473261a98d817312b356f9fb560086d0647a6d377bcb7cc61e82a",
+      "test": true
+    },
+    {
+      "path": "test/normalize.ts",
+      "hash": "e31d152dd5d46ac2056464b6e528c9e4a033d84793b52c7468b2a9af9ffc9e1d",
+      "test": true
+    },
+    {
+      "path": "test/prefix.ts",
+      "hash": "f35b3516bae7f5ef12e79df2cafc91956b8921f3bba69f35b785657a37c0aaba",
+      "test": true
+    },
+    {
+      "path": "test/request-body-serialization.ts",
+      "hash": "5943410b04191430708810bdcdbdff8bd8a215172bddb225e36a412b62858619",
+      "test": true
+    },
+    {
+      "path": "test/request-construction.ts",
+      "hash": "80f1d43f0d0bde1a5768fa5c7fb8df059f188de3d8c6fde29e77ba9bce473232",
+      "test": true
+    },
+    {
+      "path": "test/request-options.ts",
+      "hash": "f33e9eb27473f7b953e4d585e49af22b072cc13243e4e41bf512474677861de7",
+      "test": true
+    },
+    {
+      "path": "test/request-stream-support-runtimes.ts",
+      "hash": "9c3778d047b7c75d6be7c20174988389308534d7f8f1237c5742497feb3e5a48",
+      "test": true
+    },
+    {
+      "path": "test/request-stream-support.ts",
+      "hash": "0914f69e550c41b8c9fefcfd6a8291171aca48e74c08e21082dd7a42c2974989",
+      "test": true
+    },
+    {
+      "path": "test/resilience.ts",
+      "hash": "fe88245ce45c1332d5f780d7ad55bfd3e88efd040a118bd53af23fd17e13883a",
+      "test": true
+    },
+    {
+      "path": "test/response-consumption.ts",
+      "hash": "26ac6f7b31547d0b84d4b16979e18c73f5676287dce8a296fa62da8baf5bbca5",
+      "test": true
+    },
+    {
+      "path": "test/response-handling.ts",
+      "hash": "03b223ed8bd20d43b7dfef46e5066370d2a12184464da05a7832b4005df45f54",
+      "test": true
+    },
+    {
+      "path": "test/response-size.ts",
+      "hash": "0330f0fdc8a64ae6051c82bb8ea3a30b6c0d4a2cc785e540de858f72730d7e34",
+      "test": true
+    },
+    {
+      "path": "test/retry-decisions.ts",
+      "hash": "5b46c40dbbdcb2ae13a65a9a660c7cd2e0fc4bd6bee51fe80485bf8a6bc9720e",
+      "test": true
+    },
+    {
+      "path": "test/retry-options.ts",
+      "hash": "a75489339ac6829f26faba3345458e495cf0b95a349509022caa64c12ba8dbe7",
+      "test": true
+    },
+    {
+      "path": "test/retry-timing.ts",
+      "hash": "cd876b343cc0129c8d18db145cc49f0eed215a7953e50ec53e27de829819c4b7",
+      "test": true
+    },
+    {
+      "path": "test/retry.ts",
+      "hash": "8a6483c434196249f7c11c7c19a31ebf049275ee682eb6735f4529cb37b86844",
+      "test": true
+    },
+    {
+      "path": "test/stream.ts",
+      "hash": "588720e192868dd4fc2793bb2aa56fbe89073a46339a757dfdfb50163178d039",
+      "test": true
+    },
+    {
+      "path": "test/type-guards.ts",
+      "hash": "95b770dde0afc2b0b758cd89742c21385ca9380ac7aeb0a091b82573acfb41c3",
+      "test": true
+    },
+    {
+      "path": "test/validation.ts",
+      "hash": "be99c6d3a88ede7d7531075a3e7b304435febd1b7f959570b9a2b1717436b84c",
+      "test": true
+    },
+    {
+      "path": "test/with-page.ts",
+      "hash": "4e9118ceffc843ac63087d448c71a96094e39e240944553f586d68c081493240",
+      "test": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/errors/HTTPError.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "../errors/HTTPError.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/errors/NetworkError.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../errors/NetworkError.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/errors/NonError.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../errors/NonError.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/errors/ForceRetryError.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "../errors/ForceRetryError.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/errors/SchemaValidationError.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "../errors/SchemaValidationError.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/errors/TimeoutError.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "../errors/TimeoutError.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/types/options.ts",
+      "line": 7,
+      "kind": "type-import",
+      "spec": "../types/options.js",
+      "typeOnly": true,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/types/ResponsePromise.ts",
+      "line": 16,
+      "kind": "import",
+      "spec": "../types/ResponsePromise.js",
+      "typeOnly": true,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/types/standard-schema.ts",
+      "line": 17,
+      "kind": "type-import",
+      "spec": "../types/standard-schema.js",
+      "typeOnly": true,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/utils/body.ts",
+      "line": 18,
+      "kind": "import",
+      "spec": "../utils/body.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/utils/merge.ts",
+      "line": 24,
+      "kind": "import",
+      "spec": "../utils/merge.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/utils/normalize.ts",
+      "line": 33,
+      "kind": "import",
+      "spec": "../utils/normalize.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/utils/timeout.ts",
+      "line": 34,
+      "kind": "import",
+      "spec": "../utils/timeout.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/utils/delay.ts",
+      "line": 35,
+      "kind": "import",
+      "spec": "../utils/delay.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/utils/options.ts",
+      "line": 36,
+      "kind": "import",
+      "spec": "../utils/options.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/utils/is-network-error.ts",
+      "line": 37,
+      "kind": "import",
+      "spec": "../utils/is-network-error.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/utils/is.ts",
+      "line": 38,
+      "kind": "import",
+      "spec": "../utils/is.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/utils/type-guards.ts",
+      "line": 41,
+      "kind": "import",
+      "spec": "../utils/type-guards.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/core/retry-timing.ts",
+      "line": 44,
+      "kind": "import",
+      "spec": "./retry-timing.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/Ky.ts",
+      "to": "source/core/constants.ts",
+      "line": 48,
+      "kind": "import",
+      "spec": "./constants.js",
+      "typeOnly": false,
+      "sourceHash": "6b11f976881846307db3e857904c84dcd2728515c8c616d35047fb2f89423dfa"
+    },
+    {
+      "from": "source/core/constants.ts",
+      "to": "source/types/options.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../types/options.js",
+      "typeOnly": true,
+      "sourceHash": "2951964010c96ebc7dba3df6a0a38c64a3856d2afb7bc01f15f9647cefacc312"
+    },
+    {
+      "from": "source/errors/ForceRetryError.ts",
+      "to": "source/core/constants.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "../core/constants.js",
+      "typeOnly": true,
+      "sourceHash": "168d48467fef3026efaafebe28e97161470026773ea444e48bb1f02d565e4708"
+    },
+    {
+      "from": "source/errors/ForceRetryError.ts",
+      "to": "source/utils/is.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../utils/is.js",
+      "typeOnly": false,
+      "sourceHash": "168d48467fef3026efaafebe28e97161470026773ea444e48bb1f02d565e4708"
+    },
+    {
+      "from": "source/errors/ForceRetryError.ts",
+      "to": "source/errors/KyError.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./KyError.js",
+      "typeOnly": false,
+      "sourceHash": "168d48467fef3026efaafebe28e97161470026773ea444e48bb1f02d565e4708"
+    },
+    {
+      "from": "source/errors/ForceRetryError.ts",
+      "to": "source/errors/NonError.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./NonError.js",
+      "typeOnly": false,
+      "sourceHash": "168d48467fef3026efaafebe28e97161470026773ea444e48bb1f02d565e4708"
+    },
+    {
+      "from": "source/errors/HTTPError.ts",
+      "to": "source/types/options.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "../types/options.js",
+      "typeOnly": true,
+      "sourceHash": "7a78df4fde7beaa0b1d2dca8da8fbcb144af9060d8beee2b25599ed50d971e4e"
+    },
+    {
+      "from": "source/errors/HTTPError.ts",
+      "to": "source/types/request.ts",
+      "line": 2,
+      "kind": "type-import",
+      "spec": "../types/request.js",
+      "typeOnly": true,
+      "sourceHash": "7a78df4fde7beaa0b1d2dca8da8fbcb144af9060d8beee2b25599ed50d971e4e"
+    },
+    {
+      "from": "source/errors/HTTPError.ts",
+      "to": "source/types/response.ts",
+      "line": 3,
+      "kind": "type-import",
+      "spec": "../types/response.js",
+      "typeOnly": true,
+      "sourceHash": "7a78df4fde7beaa0b1d2dca8da8fbcb144af9060d8beee2b25599ed50d971e4e"
+    },
+    {
+      "from": "source/errors/HTTPError.ts",
+      "to": "source/errors/KyError.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./KyError.js",
+      "typeOnly": false,
+      "sourceHash": "7a78df4fde7beaa0b1d2dca8da8fbcb144af9060d8beee2b25599ed50d971e4e"
+    },
+    {
+      "from": "source/errors/NetworkError.ts",
+      "to": "source/types/request.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "../types/request.js",
+      "typeOnly": true,
+      "sourceHash": "5e662ebec835bc252e7a1d4a573521adcc2a94bc4e74b4f28abeb4f781d9b147"
+    },
+    {
+      "from": "source/errors/NetworkError.ts",
+      "to": "source/errors/KyError.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "./KyError.js",
+      "typeOnly": false,
+      "sourceHash": "5e662ebec835bc252e7a1d4a573521adcc2a94bc4e74b4f28abeb4f781d9b147"
+    },
+    {
+      "from": "source/errors/NonError.ts",
+      "to": "source/utils/is.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "../utils/is.js",
+      "typeOnly": false,
+      "sourceHash": "c5cfb18f2113bc5881a362416e2cdc50358a3abb753d3fc682866d5be0dc1c92"
+    },
+    {
+      "from": "source/errors/ResponseSizeError.ts",
+      "to": "source/types/request.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "../types/request.js",
+      "typeOnly": true,
+      "sourceHash": "66442c7b8f521352865b12b3182bdc94e9e7c61a0593135f4e49b41f8964dee2"
+    },
+    {
+      "from": "source/errors/ResponseSizeError.ts",
+      "to": "source/errors/KyError.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "./KyError.js",
+      "typeOnly": false,
+      "sourceHash": "66442c7b8f521352865b12b3182bdc94e9e7c61a0593135f4e49b41f8964dee2"
+    },
+    {
+      "from": "source/errors/SchemaValidationError.ts",
+      "to": "source/types/standard-schema.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "../types/standard-schema.js",
+      "typeOnly": true,
+      "sourceHash": "9898f840cb3ee5dfc3a071ef377ddfe4e8ad057fe9409adf7ce7c40268ec2ec0"
+    },
+    {
+      "from": "source/errors/TimeoutError.ts",
+      "to": "source/types/request.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "../types/request.js",
+      "typeOnly": true,
+      "sourceHash": "1bbafdd078ac08e7b0dff920fee713716897e2d39178f6c364be48221342a1d4"
+    },
+    {
+      "from": "source/errors/TimeoutError.ts",
+      "to": "source/errors/KyError.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "./KyError.js",
+      "typeOnly": false,
+      "sourceHash": "1bbafdd078ac08e7b0dff920fee713716897e2d39178f6c364be48221342a1d4"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/core/Ky.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./core/Ky.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/core/constants.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./core/constants.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/types/ky.ts",
+      "line": 10,
+      "kind": "type-import",
+      "spec": "./types/ky.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/types/options.ts",
+      "line": 11,
+      "kind": "type-import",
+      "spec": "./types/options.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/types/ResponsePromise.ts",
+      "line": 12,
+      "kind": "type-import",
+      "spec": "./types/ResponsePromise.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/utils/merge.ts",
+      "line": 13,
+      "kind": "import",
+      "spec": "./utils/merge.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/utils/types.ts",
+      "line": 14,
+      "kind": "import",
+      "spec": "./utils/types.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/types/ky.ts",
+      "line": 62,
+      "kind": "re-export",
+      "spec": "./types/ky.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/types/options.ts",
+      "line": 64,
+      "kind": "re-export",
+      "spec": "./types/options.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/types/hooks.ts",
+      "line": 74,
+      "kind": "re-export",
+      "spec": "./types/hooks.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/types/ResponsePromise.ts",
+      "line": 88,
+      "kind": "re-export",
+      "spec": "./types/ResponsePromise.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/types/standard-schema.ts",
+      "line": 89,
+      "kind": "re-export",
+      "spec": "./types/standard-schema.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/types/request.ts",
+      "line": 94,
+      "kind": "re-export",
+      "spec": "./types/request.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/types/response.ts",
+      "line": 95,
+      "kind": "re-export",
+      "spec": "./types/response.js",
+      "typeOnly": true,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/errors/KyError.ts",
+      "line": 96,
+      "kind": "re-export",
+      "spec": "./errors/KyError.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/errors/HTTPError.ts",
+      "line": 97,
+      "kind": "re-export",
+      "spec": "./errors/HTTPError.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/errors/SchemaValidationError.ts",
+      "line": 98,
+      "kind": "re-export",
+      "spec": "./errors/SchemaValidationError.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/errors/NetworkError.ts",
+      "line": 99,
+      "kind": "re-export",
+      "spec": "./errors/NetworkError.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/errors/TimeoutError.ts",
+      "line": 100,
+      "kind": "re-export",
+      "spec": "./errors/TimeoutError.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/errors/ResponseSizeError.ts",
+      "line": 101,
+      "kind": "re-export",
+      "spec": "./errors/ResponseSizeError.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/errors/ForceRetryError.ts",
+      "line": 102,
+      "kind": "re-export",
+      "spec": "./errors/ForceRetryError.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/utils/type-guards.ts",
+      "line": 103,
+      "kind": "re-export",
+      "spec": "./utils/type-guards.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/index.ts",
+      "to": "source/utils/merge.ts",
+      "line": 111,
+      "kind": "re-export",
+      "spec": "./utils/merge.js",
+      "typeOnly": false,
+      "sourceHash": "d988bde0416a6488b099e63dbdf1beb09aaf8f970b702ea6209b168adf29ff6d"
+    },
+    {
+      "from": "source/types/ResponsePromise.ts",
+      "to": "source/types/response.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "./response.js",
+      "typeOnly": true,
+      "sourceHash": "804afb5d13cc2d1f312a4b7915df23c39d96f18812c6ecf4769f043ef4713638"
+    },
+    {
+      "from": "source/types/ResponsePromise.ts",
+      "to": "source/types/standard-schema.ts",
+      "line": 7,
+      "kind": "type-import",
+      "spec": "./standard-schema.js",
+      "typeOnly": true,
+      "sourceHash": "804afb5d13cc2d1f312a4b7915df23c39d96f18812c6ecf4769f043ef4713638"
+    },
+    {
+      "from": "source/types/hooks.ts",
+      "to": "source/core/constants.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "../core/constants.js",
+      "typeOnly": true,
+      "sourceHash": "c319aaf61d8df59e74c568d90edfa98addb85505194e5e1e6ec6183bdf1ee568"
+    },
+    {
+      "from": "source/types/hooks.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "type-import",
+      "spec": "../index.js",
+      "typeOnly": true,
+      "sourceHash": "c319aaf61d8df59e74c568d90edfa98addb85505194e5e1e6ec6183bdf1ee568"
+    },
+    {
+      "from": "source/types/hooks.ts",
+      "to": "source/types/options.ts",
+      "line": 3,
+      "kind": "type-import",
+      "spec": "./options.js",
+      "typeOnly": true,
+      "sourceHash": "c319aaf61d8df59e74c568d90edfa98addb85505194e5e1e6ec6183bdf1ee568"
+    },
+    {
+      "from": "source/types/ky.ts",
+      "to": "source/core/constants.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "../core/constants.js",
+      "typeOnly": true,
+      "sourceHash": "4ae943bc2f7a84eba2090814c554f2c5ce55360f212220e0d805fad7f97b9a9c"
+    },
+    {
+      "from": "source/types/ky.ts",
+      "to": "source/types/options.ts",
+      "line": 2,
+      "kind": "type-import",
+      "spec": "./options.js",
+      "typeOnly": true,
+      "sourceHash": "4ae943bc2f7a84eba2090814c554f2c5ce55360f212220e0d805fad7f97b9a9c"
+    },
+    {
+      "from": "source/types/ky.ts",
+      "to": "source/types/ResponsePromise.ts",
+      "line": 3,
+      "kind": "type-import",
+      "spec": "./ResponsePromise.js",
+      "typeOnly": true,
+      "sourceHash": "4ae943bc2f7a84eba2090814c554f2c5ce55360f212220e0d805fad7f97b9a9c"
+    },
+    {
+      "from": "source/types/options.ts",
+      "to": "source/types/common.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "./common.js",
+      "typeOnly": true,
+      "sourceHash": "4172d5f872e91ad43f0ff6790935acac2a4d49b84b94b64f3ea5faaff3a123fc"
+    },
+    {
+      "from": "source/types/options.ts",
+      "to": "source/types/hooks.ts",
+      "line": 2,
+      "kind": "type-import",
+      "spec": "./hooks.js",
+      "typeOnly": true,
+      "sourceHash": "4172d5f872e91ad43f0ff6790935acac2a4d49b84b94b64f3ea5faaff3a123fc"
+    },
+    {
+      "from": "source/types/options.ts",
+      "to": "source/types/retry.ts",
+      "line": 3,
+      "kind": "type-import",
+      "spec": "./retry.js",
+      "typeOnly": true,
+      "sourceHash": "4172d5f872e91ad43f0ff6790935acac2a4d49b84b94b64f3ea5faaff3a123fc"
+    },
+    {
+      "from": "source/types/options.ts",
+      "to": "source/types/retry.ts",
+      "line": 555,
+      "kind": "re-export",
+      "spec": "./retry.js",
+      "typeOnly": true,
+      "sourceHash": "4172d5f872e91ad43f0ff6790935acac2a4d49b84b94b64f3ea5faaff3a123fc"
+    },
+    {
+      "from": "source/types/retry.ts",
+      "to": "source/types/options.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "./options.js",
+      "typeOnly": true,
+      "sourceHash": "0b8d6c75ee71e8563a722495cd630da1bc52ec35dd8db09e58e12a09818b3bb7"
+    },
+    {
+      "from": "source/utils/body.ts",
+      "to": "source/types/options.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "../types/options.js",
+      "typeOnly": true,
+      "sourceHash": "ac395fac6252fd1d6a14201cbbabbd7fcda72e469ee012cd77651499162819ad"
+    },
+    {
+      "from": "source/utils/body.ts",
+      "to": "source/core/constants.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../core/constants.js",
+      "typeOnly": false,
+      "sourceHash": "ac395fac6252fd1d6a14201cbbabbd7fcda72e469ee012cd77651499162819ad"
+    },
+    {
+      "from": "source/utils/body.ts",
+      "to": "source/errors/ResponseSizeError.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../errors/ResponseSizeError.js",
+      "typeOnly": false,
+      "sourceHash": "ac395fac6252fd1d6a14201cbbabbd7fcda72e469ee012cd77651499162819ad"
+    },
+    {
+      "from": "source/utils/delay.ts",
+      "to": "source/types/options.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../types/options.js",
+      "typeOnly": true,
+      "sourceHash": "2ce1012c8cba206dfca65b5b9ce54c8e6ba8a06e5e87aca74f3c97cfdf2caa9b"
+    },
+    {
+      "from": "source/utils/is-network-error.ts",
+      "to": "source/utils/is.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "./is.js",
+      "typeOnly": false,
+      "sourceHash": "b466ec76fd3e8206e039cdc5d9e49a6ed7c2f1b933b4bf01c8df01ce967d8537"
+    },
+    {
+      "from": "source/utils/merge.ts",
+      "to": "source/types/options.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "../types/options.js",
+      "typeOnly": true,
+      "sourceHash": "3df5d33022ceff5dc6363d0c6648c53094026a33b69cfe38917e8a60289a5258"
+    },
+    {
+      "from": "source/utils/merge.ts",
+      "to": "source/types/hooks.ts",
+      "line": 2,
+      "kind": "type-import",
+      "spec": "../types/hooks.js",
+      "typeOnly": true,
+      "sourceHash": "3df5d33022ceff5dc6363d0c6648c53094026a33b69cfe38917e8a60289a5258"
+    },
+    {
+      "from": "source/utils/merge.ts",
+      "to": "source/core/constants.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../core/constants.js",
+      "typeOnly": false,
+      "sourceHash": "3df5d33022ceff5dc6363d0c6648c53094026a33b69cfe38917e8a60289a5258"
+    },
+    {
+      "from": "source/utils/merge.ts",
+      "to": "source/utils/is.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./is.js",
+      "typeOnly": false,
+      "sourceHash": "3df5d33022ceff5dc6363d0c6648c53094026a33b69cfe38917e8a60289a5258"
+    },
+    {
+      "from": "source/utils/normalize.ts",
+      "to": "source/core/constants.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "../core/constants.js",
+      "typeOnly": false,
+      "sourceHash": "d355eabbf311fb0e94a7e14a0db0fff07a9f92af9faf8cef5ebf29a66b92c874"
+    },
+    {
+      "from": "source/utils/normalize.ts",
+      "to": "source/types/retry.ts",
+      "line": 2,
+      "kind": "type-import",
+      "spec": "../types/retry.js",
+      "typeOnly": true,
+      "sourceHash": "d355eabbf311fb0e94a7e14a0db0fff07a9f92af9faf8cef5ebf29a66b92c874"
+    },
+    {
+      "from": "source/utils/normalize.ts",
+      "to": "source/types/options.ts",
+      "line": 3,
+      "kind": "type-import",
+      "spec": "../types/options.js",
+      "typeOnly": true,
+      "sourceHash": "d355eabbf311fb0e94a7e14a0db0fff07a9f92af9faf8cef5ebf29a66b92c874"
+    },
+    {
+      "from": "source/utils/normalize.ts",
+      "to": "source/utils/is.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./is.js",
+      "typeOnly": false,
+      "sourceHash": "d355eabbf311fb0e94a7e14a0db0fff07a9f92af9faf8cef5ebf29a66b92c874"
+    },
+    {
+      "from": "source/utils/options.ts",
+      "to": "source/core/constants.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "../core/constants.js",
+      "typeOnly": false,
+      "sourceHash": "fa585ca84728454a2202021385b07cdb412d41830a48916f09f29d55fbe5ffaa"
+    },
+    {
+      "from": "source/utils/options.ts",
+      "to": "source/types/options.ts",
+      "line": 2,
+      "kind": "type-import",
+      "spec": "../types/options.js",
+      "typeOnly": true,
+      "sourceHash": "fa585ca84728454a2202021385b07cdb412d41830a48916f09f29d55fbe5ffaa"
+    },
+    {
+      "from": "source/utils/options.ts",
+      "to": "source/utils/merge.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./merge.js",
+      "typeOnly": false,
+      "sourceHash": "fa585ca84728454a2202021385b07cdb412d41830a48916f09f29d55fbe5ffaa"
+    },
+    {
+      "from": "source/utils/timeout.ts",
+      "to": "source/errors/TimeoutError.ts",
+      "line": 1,
+      "kind": "import",
+      "spec": "../errors/TimeoutError.js",
+      "typeOnly": false,
+      "sourceHash": "06d8df0754e87bc4aabfb4a0030d964ff54b5990ccc076d81c5846cdbed847d2"
+    },
+    {
+      "from": "source/utils/timeout.ts",
+      "to": "source/types/options.ts",
+      "line": 2,
+      "kind": "type-import",
+      "spec": "../types/options.js",
+      "typeOnly": true,
+      "sourceHash": "06d8df0754e87bc4aabfb4a0030d964ff54b5990ccc076d81c5846cdbed847d2"
+    },
+    {
+      "from": "source/utils/timeout.ts",
+      "to": "source/utils/body.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./body.js",
+      "typeOnly": false,
+      "sourceHash": "06d8df0754e87bc4aabfb4a0030d964ff54b5990ccc076d81c5846cdbed847d2"
+    },
+    {
+      "from": "source/utils/type-guards.ts",
+      "to": "source/errors/KyError.ts",
+      "line": 1,
+      "kind": "type-import",
+      "spec": "../errors/KyError.js",
+      "typeOnly": true,
+      "sourceHash": "a5ee087ff19cb189745c79988f61a85d743c3f24261c99ec19f13ebb9f6b30f9"
+    },
+    {
+      "from": "source/utils/type-guards.ts",
+      "to": "source/errors/HTTPError.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../errors/HTTPError.js",
+      "typeOnly": false,
+      "sourceHash": "a5ee087ff19cb189745c79988f61a85d743c3f24261c99ec19f13ebb9f6b30f9"
+    },
+    {
+      "from": "source/utils/type-guards.ts",
+      "to": "source/errors/NetworkError.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../errors/NetworkError.js",
+      "typeOnly": false,
+      "sourceHash": "a5ee087ff19cb189745c79988f61a85d743c3f24261c99ec19f13ebb9f6b30f9"
+    },
+    {
+      "from": "source/utils/type-guards.ts",
+      "to": "source/errors/ResponseSizeError.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "../errors/ResponseSizeError.js",
+      "typeOnly": false,
+      "sourceHash": "a5ee087ff19cb189745c79988f61a85d743c3f24261c99ec19f13ebb9f6b30f9"
+    },
+    {
+      "from": "source/utils/type-guards.ts",
+      "to": "source/errors/TimeoutError.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "../errors/TimeoutError.js",
+      "typeOnly": false,
+      "sourceHash": "a5ee087ff19cb189745c79988f61a85d743c3f24261c99ec19f13ebb9f6b30f9"
+    },
+    {
+      "from": "source/utils/type-guards.ts",
+      "to": "source/errors/ForceRetryError.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "../errors/ForceRetryError.js",
+      "typeOnly": false,
+      "sourceHash": "a5ee087ff19cb189745c79988f61a85d743c3f24261c99ec19f13ebb9f6b30f9"
+    },
+    {
+      "from": "test/base-url.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "e0603ec930262f564c7636e1e20b7f8d8fb3c625f15f218d5247d18132bcf4e8"
+    },
+    {
+      "from": "test/base-url.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "e0603ec930262f564c7636e1e20b7f8d8fb3c625f15f218d5247d18132bcf4e8"
+    },
+    {
+      "from": "test/body-size.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "3231dbc4a54724cc64b57ccc084a6aef2b097d84b23742cecf4bde0f8abaf907"
+    },
+    {
+      "from": "test/body-size.ts",
+      "to": "source/utils/body.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../source/utils/body.js",
+      "typeOnly": false,
+      "sourceHash": "3231dbc4a54724cc64b57ccc084a6aef2b097d84b23742cecf4bde0f8abaf907"
+    },
+    {
+      "from": "test/body-size.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "3231dbc4a54724cc64b57ccc084a6aef2b097d84b23742cecf4bde0f8abaf907"
+    },
+    {
+      "from": "test/browser.ts",
+      "to": "source/index.ts",
+      "line": 9,
+      "kind": "type-import",
+      "spec": "../source/index.js",
+      "typeOnly": true,
+      "sourceHash": "b2f01fda57aabd90d2d1b7ef42658d358eadfc27825ac9f20065d15750a6278e"
+    },
+    {
+      "from": "test/browser.ts",
+      "to": "source/index.ts",
+      "line": 10,
+      "kind": "type-import",
+      "spec": "../source/index.js",
+      "typeOnly": true,
+      "sourceHash": "b2f01fda57aabd90d2d1b7ef42658d358eadfc27825ac9f20065d15750a6278e"
+    },
+    {
+      "from": "test/browser.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 11,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "b2f01fda57aabd90d2d1b7ef42658d358eadfc27825ac9f20065d15750a6278e"
+    },
+    {
+      "from": "test/browser.ts",
+      "to": "test/helpers/parse-body.ts",
+      "line": 12,
+      "kind": "import",
+      "spec": "./helpers/parse-body.js",
+      "typeOnly": false,
+      "sourceHash": "b2f01fda57aabd90d2d1b7ef42658d358eadfc27825ac9f20065d15750a6278e"
+    },
+    {
+      "from": "test/browser.ts",
+      "to": "test/helpers/with-page.ts",
+      "line": 13,
+      "kind": "import",
+      "spec": "./helpers/with-page.js",
+      "typeOnly": false,
+      "sourceHash": "b2f01fda57aabd90d2d1b7ef42658d358eadfc27825ac9f20065d15750a6278e"
+    },
+    {
+      "from": "test/bytes.ts",
+      "to": "source/index.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "28656ccd19027928d284135ed672b473924e1dce115034d7f6e295892e923f51"
+    },
+    {
+      "from": "test/bytes.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "28656ccd19027928d284135ed672b473924e1dce115034d7f6e295892e923f51"
+    },
+    {
+      "from": "test/context.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "f43654729f84f653c117b10425b96925d5fd7895246a77caa3410c8ca4386e4b"
+    },
+    {
+      "from": "test/context.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "f43654729f84f653c117b10425b96925d5fd7895246a77caa3410c8ca4386e4b"
+    },
+    {
+      "from": "test/error-data.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "efbe4e0999fb086fe679b581d0a2ef1115cb6273dce4a87a26c717abad2eb113"
+    },
+    {
+      "from": "test/errors.ts",
+      "to": "source/index.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "4c08e7556db617e90cc6ca229e26976a0b44b618f238e6183d5529d494dcead7"
+    },
+    {
+      "from": "test/errors.ts",
+      "to": "source/errors/NonError.ts",
+      "line": 17,
+      "kind": "import",
+      "spec": "../source/errors/NonError.js",
+      "typeOnly": false,
+      "sourceHash": "4c08e7556db617e90cc6ca229e26976a0b44b618f238e6183d5529d494dcead7"
+    },
+    {
+      "from": "test/errors.ts",
+      "to": "source/utils/is-network-error.ts",
+      "line": 18,
+      "kind": "import",
+      "spec": "../source/utils/is-network-error.js",
+      "typeOnly": false,
+      "sourceHash": "4c08e7556db617e90cc6ca229e26976a0b44b618f238e6183d5529d494dcead7"
+    },
+    {
+      "from": "test/errors.ts",
+      "to": "source/utils/delay.ts",
+      "line": 19,
+      "kind": "import",
+      "spec": "../source/utils/delay.js",
+      "typeOnly": false,
+      "sourceHash": "4c08e7556db617e90cc6ca229e26976a0b44b618f238e6183d5529d494dcead7"
+    },
+    {
+      "from": "test/fetch.ts",
+      "to": "source/index.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "7359e42f18dfcd862a3ec5cba72be562854dcb0938e02ff989bc96a76a45519b"
+    },
+    {
+      "from": "test/fetch.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "7359e42f18dfcd862a3ec5cba72be562854dcb0938e02ff989bc96a76a45519b"
+    },
+    {
+      "from": "test/formdata-searchparams.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "82285ee87966467152ca82a8fb4341a5180c8c13c118d5e1668544161d8e0a39"
+    },
+    {
+      "from": "test/formdata-searchparams.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "82285ee87966467152ca82a8fb4341a5180c8c13c118d5e1668544161d8e0a39"
+    },
+    {
+      "from": "test/headers.ts",
+      "to": "source/index.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "c498fca60b3e2abf324012fd3bc39a2a4d5baab07fc772dbbf649f37a3eb3bfe"
+    },
+    {
+      "from": "test/headers.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 7,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "c498fca60b3e2abf324012fd3bc39a2a4d5baab07fc772dbbf649f37a3eb3bfe"
+    },
+    {
+      "from": "test/helpers/index.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 1,
+      "kind": "re-export",
+      "spec": "./create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "14fcc6bdacbd9ddd957d5f17ed217a30e13bae5ceeaddc381da2a70a05d34bc8"
+    },
+    {
+      "from": "test/helpers/index.ts",
+      "to": "test/helpers/parse-body.ts",
+      "line": 2,
+      "kind": "re-export",
+      "spec": "./parse-body.js",
+      "typeOnly": false,
+      "sourceHash": "14fcc6bdacbd9ddd957d5f17ed217a30e13bae5ceeaddc381da2a70a05d34bc8"
+    },
+    {
+      "from": "test/helpers/index.ts",
+      "to": "test/helpers/with-page.ts",
+      "line": 3,
+      "kind": "re-export",
+      "spec": "./with-page.js",
+      "typeOnly": false,
+      "sourceHash": "14fcc6bdacbd9ddd957d5f17ed217a30e13bae5ceeaddc381da2a70a05d34bc8"
+    },
+    {
+      "from": "test/helpers/index.ts",
+      "to": "test/helpers/create-large-file.ts",
+      "line": 4,
+      "kind": "re-export",
+      "spec": "./create-large-file.js",
+      "typeOnly": false,
+      "sourceHash": "14fcc6bdacbd9ddd957d5f17ed217a30e13bae5ceeaddc381da2a70a05d34bc8"
+    },
+    {
+      "from": "test/hooks.ts",
+      "to": "source/index.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "e2a4c17712e467723dac7736aba68347d412898e4cd55ec61ff91105dc1c14dd"
+    },
+    {
+      "from": "test/hooks.ts",
+      "to": "source/types/options.ts",
+      "line": 14,
+      "kind": "import",
+      "spec": "../source/types/options.js",
+      "typeOnly": true,
+      "sourceHash": "e2a4c17712e467723dac7736aba68347d412898e4cd55ec61ff91105dc1c14dd"
+    },
+    {
+      "from": "test/hooks.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 15,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "e2a4c17712e467723dac7736aba68347d412898e4cd55ec61ff91105dc1c14dd"
+    },
+    {
+      "from": "test/http-error.ts",
+      "to": "source/index.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "830d38abffeb6786bbf6d22994d1fd3d8a7a25a1881a0575870220fe2d1dcf07"
+    },
+    {
+      "from": "test/http-error.ts",
+      "to": "source/utils/types.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "../source/utils/types.js",
+      "typeOnly": true,
+      "sourceHash": "830d38abffeb6786bbf6d22994d1fd3d8a7a25a1881a0575870220fe2d1dcf07"
+    },
+    {
+      "from": "test/http-error.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "830d38abffeb6786bbf6d22994d1fd3d8a7a25a1881a0575870220fe2d1dcf07"
+    },
+    {
+      "from": "test/http-metadata.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "7fbb683b929cae8620d3d6fa4588c671653ef6fdf988b6595ef2eb4622e8a701"
+    },
+    {
+      "from": "test/http-metadata.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "7fbb683b929cae8620d3d6fa4588c671653ef6fdf988b6595ef2eb4622e8a701"
+    },
+    {
+      "from": "test/http-redirects.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "3157d57664659fd029b3dd18b1eec90dc774b58ea9dedee43db5eb52911988e4"
+    },
+    {
+      "from": "test/http-redirects.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "3157d57664659fd029b3dd18b1eec90dc774b58ea9dedee43db5eb52911988e4"
+    },
+    {
+      "from": "test/http-redirects.ts",
+      "to": "test/helpers/parse-body.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./helpers/parse-body.js",
+      "typeOnly": false,
+      "sourceHash": "3157d57664659fd029b3dd18b1eec90dc774b58ea9dedee43db5eb52911988e4"
+    },
+    {
+      "from": "test/http-response-bodies.ts",
+      "to": "source/index.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "3bf5648906e2411f5609e3fdb05d58674c7c9f808aeabf416172676d8618da1f"
+    },
+    {
+      "from": "test/http-response-bodies.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "3bf5648906e2411f5609e3fdb05d58674c7c9f808aeabf416172676d8618da1f"
+    },
+    {
+      "from": "test/http-semantics.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "447116b8cac8f29d3f2ca6c279191af6f0a416d29eecfba697f97bdf407ed4e2"
+    },
+    {
+      "from": "test/http-semantics.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "447116b8cac8f29d3f2ca6c279191af6f0a416d29eecfba697f97bdf407ed4e2"
+    },
+    {
+      "from": "test/main.ts",
+      "to": "source/index.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "8a850e3f21d9ee8d86ae62587a0874dbaa37f970ee638e65821d2e06eac0d7a8"
+    },
+    {
+      "from": "test/main.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 14,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "8a850e3f21d9ee8d86ae62587a0874dbaa37f970ee638e65821d2e06eac0d7a8"
+    },
+    {
+      "from": "test/main.ts",
+      "to": "test/helpers/parse-body.ts",
+      "line": 15,
+      "kind": "import",
+      "spec": "./helpers/parse-body.js",
+      "typeOnly": false,
+      "sourceHash": "8a850e3f21d9ee8d86ae62587a0874dbaa37f970ee638e65821d2e06eac0d7a8"
+    },
+    {
+      "from": "test/memory-leak.ts",
+      "to": "source/index.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "e0842abace14eed98d2f353086e1f34ce936cc5468ec161d11d03abd94cd2af6"
+    },
+    {
+      "from": "test/memory-leak.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "e0842abace14eed98d2f353086e1f34ce936cc5468ec161d11d03abd94cd2af6"
+    },
+    {
+      "from": "test/merge.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "3586f567474e8e47cd12d83874d7e92d3251ceccf551a9b654b397866df71fbe"
+    },
+    {
+      "from": "test/merge.ts",
+      "to": "source/utils/merge.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../source/utils/merge.js",
+      "typeOnly": false,
+      "sourceHash": "3586f567474e8e47cd12d83874d7e92d3251ceccf551a9b654b397866df71fbe"
+    },
+    {
+      "from": "test/methods.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "02567075ade7f60cc40cf26558026ff566356e983c23d0298e5f320ff345ad08"
+    },
+    {
+      "from": "test/methods.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "02567075ade7f60cc40cf26558026ff566356e983c23d0298e5f320ff345ad08"
+    },
+    {
+      "from": "test/network-error.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "33ff3ee062e473261a98d817312b356f9fb560086d0647a6d377bcb7cc61e82a"
+    },
+    {
+      "from": "test/normalize.ts",
+      "to": "source/utils/normalize.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/utils/normalize.js",
+      "typeOnly": false,
+      "sourceHash": "e31d152dd5d46ac2056464b6e528c9e4a033d84793b52c7468b2a9af9ffc9e1d"
+    },
+    {
+      "from": "test/prefix.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "f35b3516bae7f5ef12e79df2cafc91956b8921f3bba69f35b785657a37c0aaba"
+    },
+    {
+      "from": "test/prefix.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "f35b3516bae7f5ef12e79df2cafc91956b8921f3bba69f35b785657a37c0aaba"
+    },
+    {
+      "from": "test/request-body-serialization.ts",
+      "to": "source/index.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "5943410b04191430708810bdcdbdff8bd8a215172bddb225e36a412b62858619"
+    },
+    {
+      "from": "test/request-body-serialization.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "5943410b04191430708810bdcdbdff8bd8a215172bddb225e36a412b62858619"
+    },
+    {
+      "from": "test/request-construction.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "80f1d43f0d0bde1a5768fa5c7fb8df059f188de3d8c6fde29e77ba9bce473232"
+    },
+    {
+      "from": "test/request-options.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "f33e9eb27473f7b953e4d585e49af22b072cc13243e4e41bf512474677861de7"
+    },
+    {
+      "from": "test/request-stream-support-runtimes.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "9c3778d047b7c75d6be7c20174988389308534d7f8f1237c5742497feb3e5a48"
+    },
+    {
+      "from": "test/request-stream-support-runtimes.ts",
+      "to": "source/index.ts",
+      "line": 30,
+      "kind": "dynamic-literal",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "9c3778d047b7c75d6be7c20174988389308534d7f8f1237c5742497feb3e5a48"
+    },
+    {
+      "from": "test/request-stream-support.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "0914f69e550c41b8c9fefcfd6a8291171aca48e74c08e21082dd7a42c2974989"
+    },
+    {
+      "from": "test/request-stream-support.ts",
+      "to": "source/index.ts",
+      "line": 21,
+      "kind": "dynamic-literal",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "0914f69e550c41b8c9fefcfd6a8291171aca48e74c08e21082dd7a42c2974989"
+    },
+    {
+      "from": "test/resilience.ts",
+      "to": "source/index.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "fe88245ce45c1332d5f780d7ad55bfd3e88efd040a118bd53af23fd17e13883a"
+    },
+    {
+      "from": "test/resilience.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 10,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "fe88245ce45c1332d5f780d7ad55bfd3e88efd040a118bd53af23fd17e13883a"
+    },
+    {
+      "from": "test/response-consumption.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "26ac6f7b31547d0b84d4b16979e18c73f5676287dce8a296fa62da8baf5bbca5"
+    },
+    {
+      "from": "test/response-consumption.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "26ac6f7b31547d0b84d4b16979e18c73f5676287dce8a296fa62da8baf5bbca5"
+    },
+    {
+      "from": "test/response-handling.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "03b223ed8bd20d43b7dfef46e5066370d2a12184464da05a7832b4005df45f54"
+    },
+    {
+      "from": "test/response-size.ts",
+      "to": "source/index.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "0330f0fdc8a64ae6051c82bb8ea3a30b6c0d4a2cc785e540de858f72730d7e34"
+    },
+    {
+      "from": "test/response-size.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 6,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "0330f0fdc8a64ae6051c82bb8ea3a30b6c0d4a2cc785e540de858f72730d7e34"
+    },
+    {
+      "from": "test/retry-decisions.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "5b46c40dbbdcb2ae13a65a9a660c7cd2e0fc4bd6bee51fe80485bf8a6bc9720e"
+    },
+    {
+      "from": "test/retry-decisions.ts",
+      "to": "source/errors/NonError.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../source/errors/NonError.js",
+      "typeOnly": false,
+      "sourceHash": "5b46c40dbbdcb2ae13a65a9a660c7cd2e0fc4bd6bee51fe80485bf8a6bc9720e"
+    },
+    {
+      "from": "test/retry-options.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "a75489339ac6829f26faba3345458e495cf0b95a349509022caa64c12ba8dbe7"
+    },
+    {
+      "from": "test/retry-options.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "a75489339ac6829f26faba3345458e495cf0b95a349509022caa64c12ba8dbe7"
+    },
+    {
+      "from": "test/retry-timing.ts",
+      "to": "source/core/retry-timing.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/core/retry-timing.js",
+      "typeOnly": false,
+      "sourceHash": "cd876b343cc0129c8d18db145cc49f0eed215a7953e50ec53e27de829819c4b7"
+    },
+    {
+      "from": "test/retry.ts",
+      "to": "source/index.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "8a6483c434196249f7c11c7c19a31ebf049275ee682eb6735f4529cb37b86844"
+    },
+    {
+      "from": "test/retry.ts",
+      "to": "source/errors/NonError.ts",
+      "line": 14,
+      "kind": "import",
+      "spec": "../source/errors/NonError.js",
+      "typeOnly": false,
+      "sourceHash": "8a6483c434196249f7c11c7c19a31ebf049275ee682eb6735f4529cb37b86844"
+    },
+    {
+      "from": "test/retry.ts",
+      "to": "source/utils/merge.ts",
+      "line": 15,
+      "kind": "import",
+      "spec": "../source/utils/merge.js",
+      "typeOnly": false,
+      "sourceHash": "8a6483c434196249f7c11c7c19a31ebf049275ee682eb6735f4529cb37b86844"
+    },
+    {
+      "from": "test/retry.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 16,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "8a6483c434196249f7c11c7c19a31ebf049275ee682eb6735f4529cb37b86844"
+    },
+    {
+      "from": "test/retry.ts",
+      "to": "test/helpers/parse-body.ts",
+      "line": 17,
+      "kind": "import",
+      "spec": "./helpers/parse-body.js",
+      "typeOnly": false,
+      "sourceHash": "8a6483c434196249f7c11c7c19a31ebf049275ee682eb6735f4529cb37b86844"
+    },
+    {
+      "from": "test/retry.ts",
+      "to": "test/helpers/with-performance.ts",
+      "line": 18,
+      "kind": "import",
+      "spec": "./helpers/with-performance.js",
+      "typeOnly": false,
+      "sourceHash": "8a6483c434196249f7c11c7c19a31ebf049275ee682eb6735f4529cb37b86844"
+    },
+    {
+      "from": "test/retry.ts",
+      "to": "source/index.ts",
+      "line": 2821,
+      "kind": "dynamic-literal",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "8a6483c434196249f7c11c7c19a31ebf049275ee682eb6735f4529cb37b86844"
+    },
+    {
+      "from": "test/retry.ts",
+      "to": "source/index.ts",
+      "line": 3080,
+      "kind": "dynamic-literal",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "8a6483c434196249f7c11c7c19a31ebf049275ee682eb6735f4529cb37b86844"
+    },
+    {
+      "from": "test/stream.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "588720e192868dd4fc2793bb2aa56fbe89073a46339a757dfdfb50163178d039"
+    },
+    {
+      "from": "test/stream.ts",
+      "to": "test/helpers/create-large-file.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/create-large-file.js",
+      "typeOnly": false,
+      "sourceHash": "588720e192868dd4fc2793bb2aa56fbe89073a46339a757dfdfb50163178d039"
+    },
+    {
+      "from": "test/stream.ts",
+      "to": "test/helpers/create-http-test-server.ts",
+      "line": 4,
+      "kind": "import",
+      "spec": "./helpers/create-http-test-server.js",
+      "typeOnly": false,
+      "sourceHash": "588720e192868dd4fc2793bb2aa56fbe89073a46339a757dfdfb50163178d039"
+    },
+    {
+      "from": "test/stream.ts",
+      "to": "test/helpers/parse-body.ts",
+      "line": 5,
+      "kind": "import",
+      "spec": "./helpers/parse-body.js",
+      "typeOnly": false,
+      "sourceHash": "588720e192868dd4fc2793bb2aa56fbe89073a46339a757dfdfb50163178d039"
+    },
+    {
+      "from": "test/type-guards.ts",
+      "to": "source/index.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "95b770dde0afc2b0b758cd89742c21385ca9380ac7aeb0a091b82573acfb41c3"
+    },
+    {
+      "from": "test/validation.ts",
+      "to": "source/index.ts",
+      "line": 2,
+      "kind": "import",
+      "spec": "../source/index.js",
+      "typeOnly": false,
+      "sourceHash": "be99c6d3a88ede7d7531075a3e7b304435febd1b7f959570b9a2b1717436b84c"
+    },
+    {
+      "from": "test/with-page.ts",
+      "to": "test/helpers/with-page.ts",
+      "line": 3,
+      "kind": "import",
+      "spec": "./helpers/with-page.js",
+      "typeOnly": false,
+      "sourceHash": "4e9118ceffc843ac63087d448c71a96094e39e240944553f586d68c081493240"
+    }
+  ],
+  "unknown": [
+    {
+      "file": "source/core/constants.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "@type-challenges/utils"
+    },
+    {
+      "file": "test-d/error-names.ts",
+      "line": 1,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/fetch-extensions.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/fetch-extensions.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/fetch-options.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/fetch-options.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/fetch-request.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/fetch-request.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/forced-retry.ts",
+      "line": 1,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/headers.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/headers.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/hooks.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/hooks.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/init-search-params.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/init-search-params.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/json-undefined-schema.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/json-undefined-schema.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/method-options.ts",
+      "line": 1,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/network-error-cause.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/network-error-cause.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/normalized-options.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/normalized-options.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/request-clone.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/request-clone.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/request-options.ts",
+      "line": 1,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/response-clone.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/response-clone.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/response-promise.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/response-promise.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/response-size.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/response-size.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/retry.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/retry.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/search-params.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/search-params.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/timeout-options.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/timeout-options.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test-d/url-options.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test-d/url-options.ts",
+      "line": 2,
+      "kind": "self-package",
+      "specifier": "ky"
+    },
+    {
+      "file": "test/base-url.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/body-size.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/browser.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/browser.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "busboy"
+    },
+    {
+      "file": "test/browser.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "express"
+    },
+    {
+      "file": "test/browser.ts",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "playwright"
+    },
+    {
+      "file": "test/bytes.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:buffer"
+    },
+    {
+      "file": "test/bytes.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/context.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/error-data.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/errors.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:vm"
+    },
+    {
+      "file": "test/errors.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/fetch.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:timers/promises"
+    },
+    {
+      "file": "test/fetch.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/formdata-searchparams.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/headers.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:buffer"
+    },
+    {
+      "file": "test/headers.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "node:process"
+    },
+    {
+      "file": "test/headers.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "node:http"
+    },
+    {
+      "file": "test/headers.ts",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/headers.ts",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "express"
+    },
+    {
+      "file": "test/helpers/create-http-test-server.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:http"
+    },
+    {
+      "file": "test/helpers/create-http-test-server.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "node:net"
+    },
+    {
+      "file": "test/helpers/create-http-test-server.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "node:util"
+    },
+    {
+      "file": "test/helpers/create-http-test-server.ts",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/helpers/create-http-test-server.ts",
+      "line": 5,
+      "kind": "external-package",
+      "specifier": "express"
+    },
+    {
+      "file": "test/helpers/parse-body.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:stream/consumers"
+    },
+    {
+      "file": "test/helpers/parse-body.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "express"
+    },
+    {
+      "file": "test/helpers/with-page.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:process"
+    },
+    {
+      "file": "test/helpers/with-page.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/helpers/with-page.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "playwright"
+    },
+    {
+      "file": "test/helpers/with-performance.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:perf_hooks"
+    },
+    {
+      "file": "test/helpers/with-performance.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "node:process"
+    },
+    {
+      "file": "test/helpers/with-performance.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/hooks.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:timers/promises"
+    },
+    {
+      "file": "test/hooks.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "node:vm"
+    },
+    {
+      "file": "test/hooks.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/http-error.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:timers/promises"
+    },
+    {
+      "file": "test/http-error.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/http-error.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test/http-metadata.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/http-redirects.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/http-response-bodies.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:zlib"
+    },
+    {
+      "file": "test/http-response-bodies.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/http-semantics.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/main.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:buffer"
+    },
+    {
+      "file": "test/main.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "node:timers/promises"
+    },
+    {
+      "file": "test/main.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/main.ts",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "expect-type"
+    },
+    {
+      "file": "test/memory-leak.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:stream/web"
+    },
+    {
+      "file": "test/memory-leak.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/memory-leak.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "jest-leak-detector"
+    },
+    {
+      "file": "test/merge.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/methods.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/network-error.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/normalize.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/prefix.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/request-body-serialization.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:stream/consumers"
+    },
+    {
+      "file": "test/request-body-serialization.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/request-construction.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/request-options.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/request-stream-support-runtimes.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/request-stream-support.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/resilience.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:events"
+    },
+    {
+      "file": "test/resilience.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "node:timers/promises"
+    },
+    {
+      "file": "test/resilience.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/response-consumption.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/response-handling.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/response-size.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:zlib"
+    },
+    {
+      "file": "test/response-size.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/retry-decisions.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/retry-options.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/retry-timing.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/retry.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:process"
+    },
+    {
+      "file": "test/retry.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "node:timers/promises"
+    },
+    {
+      "file": "test/retry.ts",
+      "line": 3,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/retry.ts",
+      "line": 4,
+      "kind": "external-package",
+      "specifier": "jest-leak-detector"
+    },
+    {
+      "file": "test/stream.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/type-guards.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:timers/promises"
+    },
+    {
+      "file": "test/type-guards.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/validation.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "ava"
+    },
+    {
+      "file": "test/with-page.ts",
+      "line": 1,
+      "kind": "external-package",
+      "specifier": "node:timers/promises"
+    },
+    {
+      "file": "test/with-page.ts",
+      "line": 2,
+      "kind": "external-package",
+      "specifier": "ava"
+    }
+  ],
+  "limits": {
+    "maxFiles": 2000,
+    "maxBytes": 1000000,
+    "maxTotal": 20000000
+  },
+  "scope": "Static imports (relative and tsconfig baseUrl/paths aliases). No symbol or runtime coverage analysis.",
+  "aliases": {
+    "baseUrl": null,
+    "paths": 0
+  },
+  "id": "07f2649bfd1f11713e301c964af5e138ca8f756540f4a632b765730dcc61df32",
+  "cochange": [
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/hooks.ts",
+      "count": 58,
+      "commits": [
+        "7f0137d",
+        "13c8da5",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/types/options.ts",
+      "count": 54,
+      "commits": [
+        "242c327",
+        "7f0137d",
+        "13c8da5"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/main.ts",
+      "count": 47,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "4cc6698"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/retry.ts",
+      "count": 44,
+      "commits": [
+        "7f0137d",
+        "55599c8",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/core/constants.ts",
+      "count": 29,
+      "commits": [
+        "242c327",
+        "7f0137d",
+        "58233f1"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/types/hooks.ts",
+      "count": 28,
+      "commits": [
+        "242c327",
+        "13c8da5",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/utils/merge.ts",
+      "count": 27,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/hooks.ts",
+      "count": 26,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "8d8e7a4"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/browser.ts",
+      "count": 25,
+      "commits": [
+        "242c327",
+        "13c8da5",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/main.ts",
+      "count": 24,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "d89c8c8"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/types/options.ts",
+      "count": 23,
+      "commits": [
+        "242c327",
+        "7f0137d",
+        "58233f1"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/index.ts",
+      "count": 22,
+      "commits": [
+        "242c327",
+        "55599c8",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "source/utils/merge.ts",
+      "count": 22,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "58233f1"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/main.ts",
+      "count": 22,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "d89c8c8"
+      ]
+    },
+    {
+      "a": "test/hooks.ts",
+      "b": "test/main.ts",
+      "count": 22,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "4cc6698"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/utils/body.ts",
+      "count": 21,
+      "commits": [
+        "7f0137d",
+        "13c8da5",
+        "55599c8"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/hooks.ts",
+      "count": 21,
+      "commits": [
+        "7f0137d",
+        "13c8da5",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/stream.ts",
+      "count": 20,
+      "commits": [
+        "13c8da5",
+        "55599c8",
+        "692c435"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/retry.ts",
+      "count": 20,
+      "commits": [
+        "7f0137d",
+        "55599c8",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/hooks.ts",
+      "count": 20,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "test/hooks.ts",
+      "b": "test/retry.ts",
+      "count": 19,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "4cc6698"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/http-error.ts",
+      "count": 18,
+      "commits": [
+        "692c435",
+        "deb5a33",
+        "8d8e7a4"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/stream.ts",
+      "count": 18,
+      "commits": [
+        "13c8da5",
+        "55599c8",
+        "16b5936"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/hooks.ts",
+      "count": 17,
+      "commits": [
+        "3ded2aa",
+        "5b7080a",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "source/utils/body.ts",
+      "count": 17,
+      "commits": [
+        "7f0137d",
+        "13c8da5",
+        "55599c8"
+      ]
+    },
+    {
+      "a": "test/hooks.ts",
+      "b": "test/http-error.ts",
+      "count": 17,
+      "commits": [
+        "692c435",
+        "deb5a33",
+        "8d8e7a4"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "source/types/options.ts",
+      "count": 16,
+      "commits": [
+        "242c327",
+        "13c8da5",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/browser.ts",
+      "count": 16,
+      "commits": [
+        "242c327",
+        "13c8da5",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/hooks.ts",
+      "count": 15,
+      "commits": [
+        "7f0137d",
+        "58233f1",
+        "01b0839"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/types/ky.ts",
+      "count": 15,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "58233f1"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/retry.ts",
+      "count": 15,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "deb5a33"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/retry.ts",
+      "count": 15,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "d9774cf"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 14,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "d9774cf"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/fetch.ts",
+      "count": 14,
+      "commits": [
+        "3ded2aa",
+        "d4ce7b1",
+        "d9774cf"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "source/types/hooks.ts",
+      "count": 14,
+      "commits": [
+        "242c327",
+        "3ded2aa",
+        "0d59458"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test/retry.ts",
+      "count": 14,
+      "commits": [
+        "55599c8",
+        "8778439",
+        "d1c921f"
+      ]
+    },
+    {
+      "a": "test/main.ts",
+      "b": "test/retry.ts",
+      "count": 14,
+      "commits": [
+        "3ded2aa",
+        "4cc6698",
+        "d89c8c8"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/types/retry.ts",
+      "count": 13,
+      "commits": [
+        "55599c8",
+        "8778439",
+        "d1c921f"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "source/types/options.ts",
+      "count": 13,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "58233f1"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/main.ts",
+      "count": 13,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "0bda554"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/hooks.ts",
+      "count": 13,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "8778439"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/types/ResponsePromise.ts",
+      "count": 12,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "294fe63"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "source/types/retry.ts",
+      "count": 12,
+      "commits": [
+        "55599c8",
+        "8778439",
+        "c426f19"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 12,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "b28ba90"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/stream.ts",
+      "count": 12,
+      "commits": [
+        "13c8da5",
+        "55599c8",
+        "16b5936"
+      ]
+    },
+    {
+      "a": "test/hooks.ts",
+      "b": "test/stream.ts",
+      "count": 12,
+      "commits": [
+        "13c8da5",
+        "692c435",
+        "16b5936"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/utils/merge.ts",
+      "count": 11,
+      "commits": [
+        "7f0137d",
+        "58233f1",
+        "6b67569"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/browser.ts",
+      "count": 11,
+      "commits": [
+        "242c327",
+        "0d59458",
+        "6edddd9"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/errors/HTTPError.ts",
+      "count": 11,
+      "commits": [
+        "0d59458",
+        "c426f19",
+        "3419113"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/headers.ts",
+      "count": 11,
+      "commits": [
+        "fa0eac4",
+        "d5bacef",
+        "224034d"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "source/types/options.ts",
+      "count": 11,
+      "commits": [
+        "242c327",
+        "55599c8",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/hooks.ts",
+      "count": 11,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "58233f1"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/main.ts",
+      "count": 11,
+      "commits": [
+        "3ded2aa",
+        "8778439",
+        "6edddd9"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/types/hooks.ts",
+      "count": 10,
+      "commits": [
+        "242c327",
+        "0d59458",
+        "8f28eac"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/types/ky.ts",
+      "count": 10,
+      "commits": [
+        "7f0137d",
+        "58233f1",
+        "6edddd9"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/main.ts",
+      "count": 10,
+      "commits": [
+        "58233f1",
+        "83c711c",
+        "6edddd9"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/retry.ts",
+      "count": 10,
+      "commits": [
+        "7f0137d",
+        "6b67569",
+        "bd0e26f"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/utils/type-guards.ts",
+      "count": 10,
+      "commits": [
+        "0d59458",
+        "a376fc4",
+        "bbc98fc"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/context.ts",
+      "count": 10,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "5b7080a"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/types/hooks.ts",
+      "count": 10,
+      "commits": [
+        "0d59458",
+        "c426f19",
+        "3419113"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "source/utils/merge.ts",
+      "count": 10,
+      "commits": [
+        "3ded2aa",
+        "8d8e7a4",
+        "d5bacef"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "source/utils/merge.ts",
+      "count": 10,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "58233f1"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/browser.ts",
+      "count": 10,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "8778439"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/hooks.ts",
+      "count": 10,
+      "commits": [
+        "7f0137d",
+        "13c8da5",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/retry.ts",
+      "count": 10,
+      "commits": [
+        "7f0137d",
+        "55599c8",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/main.ts",
+      "count": 10,
+      "commits": [
+        "3ded2aa",
+        "83c711c",
+        "e06d351"
+      ]
+    },
+    {
+      "a": "test/http-error.ts",
+      "b": "test/main.ts",
+      "count": 10,
+      "commits": [
+        "8d8e7a4",
+        "82fa84c",
+        "3713ce8"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/fetch.ts",
+      "count": 9,
+      "commits": [
+        "83c711c",
+        "2df9b7e",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/types/options.ts",
+      "count": 9,
+      "commits": [
+        "0d59458",
+        "c426f19",
+        "3419113"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "test/hooks.ts",
+      "count": 9,
+      "commits": [
+        "c426f19",
+        "eaf0b80",
+        "101c74b"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "source/types/ky.ts",
+      "count": 9,
+      "commits": [
+        "3ded2aa",
+        "68a5228",
+        "9587c9d"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/browser.ts",
+      "count": 9,
+      "commits": [
+        "242c327",
+        "3ded2aa",
+        "0d59458"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/main.ts",
+      "count": 9,
+      "commits": [
+        "3ded2aa",
+        "c5dc4e6",
+        "bb8412e"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/headers.ts",
+      "count": 9,
+      "commits": [
+        "d5bacef",
+        "0655b9d",
+        "0f2de47"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "test/main.ts",
+      "count": 9,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "294fe63"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/retry.ts",
+      "count": 9,
+      "commits": [
+        "3ded2aa",
+        "8778439",
+        "de278ae"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/index.ts",
+      "count": 8,
+      "commits": [
+        "242c327",
+        "0d59458",
+        "68a5228"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/utils/body.ts",
+      "count": 8,
+      "commits": [
+        "7f0137d",
+        "6b67569",
+        "83c711c"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/validation.ts",
+      "count": 8,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/errors/TimeoutError.ts",
+      "count": 8,
+      "commits": [
+        "52b8f93",
+        "7f2eade",
+        "191057d"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/fetch.ts",
+      "count": 8,
+      "commits": [
+        "3ded2aa",
+        "d4ce7b1",
+        "e58817d"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 8,
+      "commits": [
+        "c426f19",
+        "6edddd9",
+        "cec10a9"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "source/utils/merge.ts",
+      "count": 8,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "16b5936"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/main.ts",
+      "count": 8,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "f3b1f7d"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/main.ts",
+      "count": 8,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "c426f19"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 8,
+      "commits": [
+        "f1da0fc",
+        "db4247b",
+        "634cb2b"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/hooks.ts",
+      "count": 8,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "5b7080a"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/hooks.ts",
+      "count": 8,
+      "commits": [
+        "3ded2aa",
+        "83c711c",
+        "2df9b7e"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/retry.ts",
+      "count": 8,
+      "commits": [
+        "3ded2aa",
+        "d9774cf",
+        "83c711c"
+      ]
+    },
+    {
+      "a": "test/retry.ts",
+      "b": "test/stream.ts",
+      "count": 8,
+      "commits": [
+        "55599c8",
+        "6b67569",
+        "3f0e330"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/stream.ts",
+      "count": 7,
+      "commits": [
+        "6b67569",
+        "83c711c",
+        "0d59458"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/utils/options.ts",
+      "count": 7,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "d9774cf"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 7,
+      "commits": [
+        "f1da0fc",
+        "db4247b",
+        "634cb2b"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "test/http-error.ts",
+      "count": 7,
+      "commits": [
+        "101c74b",
+        "1341f5c",
+        "f76c7cd"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "source/utils/merge.ts",
+      "count": 7,
+      "commits": [
+        "3ded2aa",
+        "c5dc4e6",
+        "bb8412e"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "source/types/ky.ts",
+      "count": 7,
+      "commits": [
+        "3ded2aa",
+        "d5bacef",
+        "7f2eade"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "source/types/retry.ts",
+      "count": 7,
+      "commits": [
+        "c426f19",
+        "3419113",
+        "7f2eade"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/browser.ts",
+      "count": 7,
+      "commits": [
+        "242c327",
+        "13c8da5",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/http-error.ts",
+      "count": 7,
+      "commits": [
+        "8d8e7a4",
+        "101c74b",
+        "ecdd45e"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/main.ts",
+      "count": 7,
+      "commits": [
+        "3ded2aa",
+        "8d8e7a4",
+        "c426f19"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/browser.ts",
+      "count": 7,
+      "commits": [
+        "3ded2aa",
+        "6edddd9",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/http-error.ts",
+      "count": 7,
+      "commits": [
+        "8d8e7a4",
+        "c20d7c7",
+        "3713ce8"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/fetch.ts",
+      "count": 7,
+      "commits": [
+        "3ded2aa",
+        "83c711c",
+        "ec3d17f"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/headers.ts",
+      "count": 7,
+      "commits": [
+        "a8753dc",
+        "d5bacef",
+        "0655b9d"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/hooks.ts",
+      "count": 7,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "c426f19"
+      ]
+    },
+    {
+      "a": "source/utils/options.ts",
+      "b": "test/fetch.ts",
+      "count": 7,
+      "commits": [
+        "3ded2aa",
+        "d9774cf",
+        "2df9b7e"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/fetch.ts",
+      "count": 7,
+      "commits": [
+        "3ded2aa",
+        "92ef60e",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/stream.ts",
+      "count": 7,
+      "commits": [
+        "13c8da5",
+        "8778439",
+        "a2dfbd7"
+      ]
+    },
+    {
+      "a": "test/headers.ts",
+      "b": "test/hooks.ts",
+      "count": 7,
+      "commits": [
+        "d5bacef",
+        "eaf0b80",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/http-error.ts",
+      "b": "test/retry.ts",
+      "count": 7,
+      "commits": [
+        "deb5a33",
+        "82fa84c",
+        "c20d7c7"
+      ]
+    },
+    {
+      "a": "test/main.ts",
+      "b": "test/methods.ts",
+      "count": 7,
+      "commits": [
+        "fa0eac4",
+        "6edddd9",
+        "ecdd45e"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/errors/HTTPError.ts",
+      "count": 6,
+      "commits": [
+        "0d59458",
+        "7f2eade",
+        "bbc98fc"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 6,
+      "commits": [
+        "6edddd9",
+        "2df9b7e",
+        "f1da0fc"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/http-error.ts",
+      "count": 6,
+      "commits": [
+        "c20d7c7",
+        "ecdd45e",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/types/response.ts",
+      "count": 6,
+      "commits": [
+        "f1da0fc",
+        "f76c7cd",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/response-size.ts",
+      "count": 6,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/index.ts",
+      "count": 6,
+      "commits": [
+        "0d59458",
+        "eaf0b80",
+        "101c74b"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "source/utils/type-guards.ts",
+      "count": 6,
+      "commits": [
+        "0d59458",
+        "eaf0b80",
+        "94741a9"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/http-error.ts",
+      "count": 6,
+      "commits": [
+        "101c74b",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/retry.ts",
+      "count": 6,
+      "commits": [
+        "55599c8",
+        "3ded2aa",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/context.ts",
+      "count": 6,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "8d8e7a4"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/retry.ts",
+      "count": 6,
+      "commits": [
+        "3ded2aa",
+        "c426f19",
+        "3419113"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/stream.ts",
+      "count": 6,
+      "commits": [
+        "13c8da5",
+        "0d59458",
+        "90c6d00"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/http-error.ts",
+      "count": 6,
+      "commits": [
+        "ecdd45e",
+        "f76c7cd",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/context.ts",
+      "count": 6,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "8d8e7a4"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/main.ts",
+      "count": 6,
+      "commits": [
+        "f4886ca",
+        "f1da0fc",
+        "f76c7cd"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test/hooks.ts",
+      "count": 6,
+      "commits": [
+        "8778439",
+        "c426f19",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/response-size.ts",
+      "count": 6,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "3f0e330"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/http-error.ts",
+      "count": 6,
+      "commits": [
+        "692c435",
+        "deb5a33",
+        "8d8e7a4"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/stream.ts",
+      "count": 6,
+      "commits": [
+        "692c435",
+        "16b5936",
+        "6b67569"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/http-error.ts",
+      "count": 6,
+      "commits": [
+        "36d0bd3",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/headers.ts",
+      "b": "test/main.ts",
+      "count": 6,
+      "commits": [
+        "fa0eac4",
+        "dfa3f59",
+        "f1da0fc"
+      ]
+    },
+    {
+      "a": "test/main.ts",
+      "b": "test/stream.ts",
+      "count": 6,
+      "commits": [
+        "d89c8c8",
+        "8778439",
+        "fa0eac4"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/types/retry.ts",
+      "count": 5,
+      "commits": [
+        "6edddd9",
+        "7f2eade",
+        "cec10a9"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 5,
+      "commits": [
+        "f1da0fc",
+        "0e9d7bb",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/errors/ForceRetryError.ts",
+      "count": 5,
+      "commits": [
+        "7f0137d",
+        "bd0e26f",
+        "87a96db"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/base-url.ts",
+      "count": 5,
+      "commits": [
+        "3ded2aa",
+        "be60db5",
+        "0dd9522"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/methods.ts",
+      "count": 5,
+      "commits": [
+        "fa0eac4",
+        "ecdd45e",
+        "762ea4c"
+      ]
+    },
+    {
+      "a": "source/errors/ForceRetryError.ts",
+      "b": "test/hooks.ts",
+      "count": 5,
+      "commits": [
+        "7f0137d",
+        "bd0e26f",
+        "87a96db"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/types/retry.ts",
+      "count": 5,
+      "commits": [
+        "c426f19",
+        "3419113",
+        "7f2eade"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "test/browser.ts",
+      "count": 5,
+      "commits": [
+        "0d59458",
+        "36d0bd3",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "test/main.ts",
+      "count": 5,
+      "commits": [
+        "c426f19",
+        "3419113",
+        "f76c7cd"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "test/retry.ts",
+      "count": 5,
+      "commits": [
+        "c426f19",
+        "3419113",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/KyError.ts",
+      "b": "source/types/hooks.ts",
+      "count": 5,
+      "commits": [
+        "0d59458",
+        "7f2eade",
+        "0dd9522"
+      ]
+    },
+    {
+      "a": "source/errors/TimeoutError.ts",
+      "b": "source/types/hooks.ts",
+      "count": 5,
+      "commits": [
+        "7f2eade",
+        "191057d",
+        "101c74b"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "source/types/retry.ts",
+      "count": 5,
+      "commits": [
+        "55599c8",
+        "eaf0b80",
+        "f0fdbd4"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "source/utils/type-guards.ts",
+      "count": 5,
+      "commits": [
+        "0d59458",
+        "0dd9522",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "source/types/response.ts",
+      "count": 5,
+      "commits": [
+        "f76c7cd",
+        "356d61c",
+        "cff4c7a"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/fetch.ts",
+      "count": 5,
+      "commits": [
+        "3ded2aa",
+        "d4ce7b1",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/retry.ts",
+      "count": 5,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "6edddd9"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "source/utils/type-guards.ts",
+      "count": 5,
+      "commits": [
+        "0d59458",
+        "a376fc4",
+        "bbc98fc"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/hooks.ts",
+      "count": 5,
+      "commits": [
+        "f4886ca",
+        "f1da0fc",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "source/types/ky.ts",
+      "count": 5,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "f76c7cd"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test/main.ts",
+      "count": 5,
+      "commits": [
+        "8778439",
+        "c426f19",
+        "3419113"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/response-size.ts",
+      "count": 5,
+      "commits": [
+        "3ded2aa",
+        "692c435",
+        "deb5a33"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/validation.ts",
+      "count": 5,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/browser.ts",
+      "count": 5,
+      "commits": [
+        "3ded2aa",
+        "6edddd9",
+        "f1da0fc"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/fetch.ts",
+      "count": 5,
+      "commits": [
+        "3ded2aa",
+        "d9774cf",
+        "2df9b7e"
+      ]
+    },
+    {
+      "a": "source/utils/options.ts",
+      "b": "test/main.ts",
+      "count": 5,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "38bbe4e"
+      ]
+    },
+    {
+      "a": "source/utils/timeout.ts",
+      "b": "test/fetch.ts",
+      "count": 5,
+      "commits": [
+        "ec3d17f",
+        "e58817d",
+        "92ef60e"
+      ]
+    },
+    {
+      "a": "source/utils/type-guards.ts",
+      "b": "test/hooks.ts",
+      "count": 5,
+      "commits": [
+        "0dd9522",
+        "eaf0b80",
+        "101c74b"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/headers.ts",
+      "count": 5,
+      "commits": [
+        "f1da0fc",
+        "634cb2b",
+        "a8a3a26"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/main.ts",
+      "count": 5,
+      "commits": [
+        "3ded2aa",
+        "8d8e7a4",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/headers.ts",
+      "count": 5,
+      "commits": [
+        "dfa3f59",
+        "2fb39e9",
+        "a8a3a26"
+      ]
+    },
+    {
+      "a": "test/headers.ts",
+      "b": "test/methods.ts",
+      "count": 5,
+      "commits": [
+        "fa0eac4",
+        "dfa3f59",
+        "a8a3a26"
+      ]
+    },
+    {
+      "a": "test/helpers/create-http-test-server.ts",
+      "b": "test/hooks.ts",
+      "count": 5,
+      "commits": [
+        "dfa3f59",
+        "f1da0fc",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "test/helpers/with-page.ts",
+      "b": "test/hooks.ts",
+      "count": 5,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "616d276"
+      ]
+    },
+    {
+      "a": "test/hooks.ts",
+      "b": "test/methods.ts",
+      "count": 5,
+      "commits": [
+        "ecdd45e",
+        "dfa3f59",
+        "a8a3a26"
+      ]
+    },
+    {
+      "a": "test/hooks.ts",
+      "b": "test/response-size.ts",
+      "count": 5,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "test/response-size.ts",
+      "b": "test/retry.ts",
+      "count": 5,
+      "commits": [
+        "3ded2aa",
+        "deb5a33",
+        "3f0e330"
+      ]
+    },
+    {
+      "a": "test/response-size.ts",
+      "b": "test/stream.ts",
+      "count": 5,
+      "commits": [
+        "13c8da5",
+        "692c435",
+        "3f0e330"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/errors/ForceRetryError.ts",
+      "count": 4,
+      "commits": [
+        "7f0137d",
+        "bd0e26f",
+        "191057d"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/types/response.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/types/ResponsePromise.ts",
+      "count": 4,
+      "commits": [
+        "58233f1",
+        "bbc98fc",
+        "d112283"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/utils/options.ts",
+      "count": 4,
+      "commits": [
+        "2df9b7e",
+        "caf78d2",
+        "0e9d7bb"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/methods.ts",
+      "count": 4,
+      "commits": [
+        "6edddd9",
+        "ecdd45e",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/errors/KyError.ts",
+      "count": 4,
+      "commits": [
+        "0d59458",
+        "0dd9522",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/types/common.ts",
+      "count": 4,
+      "commits": [
+        "b28ba90",
+        "f1da0fc",
+        "de66c16"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/utils/timeout.ts",
+      "count": 4,
+      "commits": [
+        "ec3d17f",
+        "92ef60e",
+        "e93bc6d"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/formdata-searchparams.ts",
+      "count": 4,
+      "commits": [
+        "8778439",
+        "ecdd45e",
+        "d02b636"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/memory-leak.ts",
+      "count": 4,
+      "commits": [
+        "eaf0b80",
+        "f1da0fc",
+        "9a89a35"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/response-consumption.ts",
+      "count": 4,
+      "commits": [
+        "692c435",
+        "6b67569",
+        "a0eeae2"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/errors/KyError.ts",
+      "count": 4,
+      "commits": [
+        "0d59458",
+        "7f2eade",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/types/ky.ts",
+      "count": 4,
+      "commits": [
+        "7f2eade",
+        "f76c7cd",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/utils/merge.ts",
+      "count": 4,
+      "commits": [
+        "7f2eade",
+        "191057d",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/utils/type-guards.ts",
+      "count": 4,
+      "commits": [
+        "0d59458",
+        "bbc98fc",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/KyError.ts",
+      "b": "source/types/options.ts",
+      "count": 4,
+      "commits": [
+        "0d59458",
+        "7f2eade",
+        "0dd9522"
+      ]
+    },
+    {
+      "a": "source/errors/KyError.ts",
+      "b": "source/utils/type-guards.ts",
+      "count": 4,
+      "commits": [
+        "0d59458",
+        "0dd9522",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/TimeoutError.ts",
+      "b": "test/hooks.ts",
+      "count": 4,
+      "commits": [
+        "101c74b",
+        "8e171f5",
+        "36d0bd3"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "source/types/response.ts",
+      "count": 4,
+      "commits": [
+        "356d61c",
+        "cff4c7a",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "source/types/ResponsePromise.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "94741a9",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "source/utils/body.ts",
+      "count": 4,
+      "commits": [
+        "55599c8",
+        "3ded2aa",
+        "0d59458"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "f0fdbd4",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/fetch.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "2049aff",
+        "870a0b2"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 4,
+      "commits": [
+        "356d61c",
+        "616d276",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/stream.ts",
+      "count": 4,
+      "commits": [
+        "55599c8",
+        "0d59458",
+        "68a5228"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "source/types/options.ts",
+      "count": 4,
+      "commits": [
+        "b28ba90",
+        "f1da0fc",
+        "de66c16"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "source/utils/body.ts",
+      "count": 4,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "0d59458"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "source/types/retry.ts",
+      "count": 4,
+      "commits": [
+        "6edddd9",
+        "7f2eade",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "6edddd9",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/headers.ts",
+      "count": 4,
+      "commits": [
+        "d5bacef",
+        "0655b9d",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 4,
+      "commits": [
+        "db4247b",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/methods.ts",
+      "count": 4,
+      "commits": [
+        "6edddd9",
+        "ecdd45e",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "source/types/response.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "source/utils/options.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "29e78fe"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test-d/normalized-options.ts",
+      "count": 4,
+      "commits": [
+        "8778439",
+        "b99fb79",
+        "ee806e0"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/base-url.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "0dd9522",
+        "4b37c96"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/methods.ts",
+      "count": 4,
+      "commits": [
+        "6edddd9",
+        "ecdd45e",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/response-size.ts",
+      "count": 4,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "23ca564"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/validation.ts",
+      "count": 4,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "16b5936"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/browser.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/http-error.ts",
+      "count": 4,
+      "commits": [
+        "f76c7cd",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "source/types/options.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "bbc98fc"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test/browser.ts",
+      "count": 4,
+      "commits": [
+        "8778439",
+        "6edddd9",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/validation.ts",
+      "count": 4,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "16b5936"
+      ]
+    },
+    {
+      "a": "source/utils/delay.ts",
+      "b": "test/browser.ts",
+      "count": 4,
+      "commits": [
+        "db4247b",
+        "a8a3a26",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/browser.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/context.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "8d8e7a4",
+        "a8753dc"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "source/utils/options.ts",
+      "count": 4,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "d9774cf"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/methods.ts",
+      "count": 4,
+      "commits": [
+        "8950864",
+        "6edddd9",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/methods.ts",
+      "count": 4,
+      "commits": [
+        "6edddd9",
+        "a8a3a26",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/http-error.ts",
+      "count": 4,
+      "commits": [
+        "8d8e7a4",
+        "101c74b",
+        "ecdd45e"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/stream.ts",
+      "count": 4,
+      "commits": [
+        "13c8da5",
+        "90c6d00",
+        "ecdd45e"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/http-error.ts",
+      "count": 4,
+      "commits": [
+        "dfa3f59",
+        "2049aff",
+        "870a0b2"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/methods.ts",
+      "count": 4,
+      "commits": [
+        "dfa3f59",
+        "a8a3a26",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/formdata-searchparams.ts",
+      "b": "test/hooks.ts",
+      "count": 4,
+      "commits": [
+        "8778439",
+        "83c711c",
+        "ecdd45e"
+      ]
+    },
+    {
+      "a": "test/formdata-searchparams.ts",
+      "b": "test/main.ts",
+      "count": 4,
+      "commits": [
+        "8778439",
+        "83c711c",
+        "ecdd45e"
+      ]
+    },
+    {
+      "a": "test/formdata-searchparams.ts",
+      "b": "test/stream.ts",
+      "count": 4,
+      "commits": [
+        "8778439",
+        "83c711c",
+        "ecdd45e"
+      ]
+    },
+    {
+      "a": "test/headers.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 4,
+      "commits": [
+        "dfa3f59",
+        "f1da0fc",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/headers.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "634cb2b",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/headers.ts",
+      "b": "test/retry.ts",
+      "count": 4,
+      "commits": [
+        "eaf0b80",
+        "dfa3f59",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/helpers/create-http-test-server.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/helpers/create-http-test-server.ts",
+      "b": "test/http-error.ts",
+      "count": 4,
+      "commits": [
+        "dfa3f59",
+        "356d61c",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/helpers/create-http-test-server.ts",
+      "b": "test/main.ts",
+      "count": 4,
+      "commits": [
+        "dfa3f59",
+        "f1da0fc",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/helpers/with-page.ts",
+      "b": "test/main.ts",
+      "count": 4,
+      "commits": [
+        "f1da0fc",
+        "db4247b",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/hooks.ts",
+      "b": "test/validation.ts",
+      "count": 4,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "test/http-error.ts",
+      "b": "test/methods.ts",
+      "count": 4,
+      "commits": [
+        "ecdd45e",
+        "dfa3f59",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/methods.ts",
+      "b": "test/retry.ts",
+      "count": 4,
+      "commits": [
+        "6edddd9",
+        "dfa3f59",
+        "2049aff"
+      ]
+    },
+    {
+      "a": "test/retry.ts",
+      "b": "test/validation.ts",
+      "count": 4,
+      "commits": [
+        "7f0137d",
+        "3ded2aa",
+        "6b67569"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/errors/TimeoutError.ts",
+      "count": 3,
+      "commits": [
+        "7f2eade",
+        "191057d",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/utils/is.ts",
+      "count": 3,
+      "commits": [
+        "bd0e26f",
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/utils/type-guards.ts",
+      "count": 3,
+      "commits": [
+        "0d59458",
+        "bbc98fc",
+        "68a5228"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/context.ts",
+      "count": 3,
+      "commits": [
+        "1f2ad7f",
+        "ecdd45e",
+        "1e749ba"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/headers.ts",
+      "count": 3,
+      "commits": [
+        "f1da0fc",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/errors/TimeoutError.ts",
+      "count": 3,
+      "commits": [
+        "101c74b",
+        "453846e",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/utils/delay.ts",
+      "count": 3,
+      "commits": [
+        "db4247b",
+        "356d61c",
+        "dddf7ba"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/utils/is.ts",
+      "count": 3,
+      "commits": [
+        "bd0e26f",
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test-d/hooks.ts",
+      "count": 3,
+      "commits": [
+        "242c327",
+        "3ded2aa",
+        "ff0155d"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test-d/normalized-options.ts",
+      "count": 3,
+      "commits": [
+        "8778439",
+        "ee806e0",
+        "c426f19"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/helpers/index.ts",
+      "count": 3,
+      "commits": [
+        "a53fd34",
+        "de66c16",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/prefix.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "4b37c96",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "source/errors/ForceRetryError.ts",
+      "b": "source/errors/HTTPError.ts",
+      "count": 3,
+      "commits": [
+        "52b8f93",
+        "191057d",
+        "101c74b"
+      ]
+    },
+    {
+      "a": "source/errors/ForceRetryError.ts",
+      "b": "source/errors/TimeoutError.ts",
+      "count": 3,
+      "commits": [
+        "52b8f93",
+        "191057d",
+        "101c74b"
+      ]
+    },
+    {
+      "a": "source/errors/ForceRetryError.ts",
+      "b": "source/types/hooks.ts",
+      "count": 3,
+      "commits": [
+        "191057d",
+        "101c74b",
+        "68a5228"
+      ]
+    },
+    {
+      "a": "source/errors/ForceRetryError.ts",
+      "b": "test/retry.ts",
+      "count": 3,
+      "commits": [
+        "7f0137d",
+        "bd0e26f",
+        "87a96db"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/errors/NetworkError.ts",
+      "count": 3,
+      "commits": [
+        "52b8f93",
+        "7f2eade",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/types/response.ts",
+      "count": 3,
+      "commits": [
+        "f76c7cd",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 3,
+      "commits": [
+        "c426f19",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "test/headers.ts",
+      "count": 3,
+      "commits": [
+        "eaf0b80",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/KyError.ts",
+      "b": "source/index.ts",
+      "count": 3,
+      "commits": [
+        "0d59458",
+        "eaf0b80",
+        "101c74b"
+      ]
+    },
+    {
+      "a": "source/errors/KyError.ts",
+      "b": "test/hooks.ts",
+      "count": 3,
+      "commits": [
+        "0dd9522",
+        "eaf0b80",
+        "101c74b"
+      ]
+    },
+    {
+      "a": "source/errors/TimeoutError.ts",
+      "b": "source/index.ts",
+      "count": 3,
+      "commits": [
+        "101c74b",
+        "8e171f5",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/TimeoutError.ts",
+      "b": "source/types/options.ts",
+      "count": 3,
+      "commits": [
+        "7f2eade",
+        "191057d",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/TimeoutError.ts",
+      "b": "source/utils/merge.ts",
+      "count": 3,
+      "commits": [
+        "7f2eade",
+        "191057d",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/TimeoutError.ts",
+      "b": "test/http-error.ts",
+      "count": 3,
+      "commits": [
+        "101c74b",
+        "36d0bd3",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/context.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "5b7080a",
+        "101c74b"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/headers.ts",
+      "count": 3,
+      "commits": [
+        "eaf0b80",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 3,
+      "commits": [
+        "356d61c",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 3,
+      "commits": [
+        "b28ba90",
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "test/browser.ts",
+      "count": 3,
+      "commits": [
+        "f1da0fc",
+        "de66c16",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "test/hooks.ts",
+      "count": 3,
+      "commits": [
+        "f1da0fc",
+        "de66c16",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "test/main.ts",
+      "count": 3,
+      "commits": [
+        "f1da0fc",
+        "de66c16",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "c426f19",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/fetch.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "870a0b2",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/headers.ts",
+      "count": 3,
+      "commits": [
+        "d5bacef",
+        "eaf0b80",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 3,
+      "commits": [
+        "356d61c",
+        "616d276",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/response-size.ts",
+      "count": 3,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "0d59458"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/context.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f",
+        "ecdd45e"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 3,
+      "commits": [
+        "356d61c",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test-d/hooks.ts",
+      "count": 3,
+      "commits": [
+        "242c327",
+        "3ded2aa",
+        "ff0155d"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/helpers/index.ts",
+      "count": 3,
+      "commits": [
+        "a53fd34",
+        "de66c16",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/prefix.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "4b37c96",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "source/utils/merge.ts",
+      "count": 3,
+      "commits": [
+        "356d61c",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 3,
+      "commits": [
+        "f1da0fc",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/headers.ts",
+      "count": 3,
+      "commits": [
+        "f1da0fc",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "source/types/response.ts",
+      "count": 3,
+      "commits": [
+        "f76c7cd",
+        "356d61c",
+        "cff4c7a"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "source/utils/merge.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "test/hooks.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "58233f1",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "source/utils/merge.ts",
+      "count": 3,
+      "commits": [
+        "7f2eade",
+        "356d61c",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test-d/normalized-options.ts",
+      "count": 3,
+      "commits": [
+        "8778439",
+        "178767e",
+        "c426f19"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test/stream.ts",
+      "count": 3,
+      "commits": [
+        "55599c8",
+        "8778439",
+        "90c6d00"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "f1da0fc"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "source/utils/type-guards.ts",
+      "count": 3,
+      "commits": [
+        "0d59458",
+        "0dd9522",
+        "333afbe"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/fetch.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "83c711c",
+        "f87efe6"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/formdata-searchparams.ts",
+      "count": 3,
+      "commits": [
+        "8778439",
+        "83c711c",
+        "3a8f89c"
+      ]
+    },
+    {
+      "a": "source/utils/delay.ts",
+      "b": "test/main.ts",
+      "count": 3,
+      "commits": [
+        "db4247b",
+        "a8a3a26",
+        "dddf7ba"
+      ]
+    },
+    {
+      "a": "source/utils/is-network-error.ts",
+      "b": "test/retry.ts",
+      "count": 3,
+      "commits": [
+        "bd0e26f",
+        "61d6d66",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/utils/is.ts",
+      "b": "test/hooks.ts",
+      "count": 3,
+      "commits": [
+        "bd0e26f",
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "source/utils/options.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "29e78fe"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 3,
+      "commits": [
+        "356d61c",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 3,
+      "commits": [
+        "356d61c",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/response-consumption.ts",
+      "count": 3,
+      "commits": [
+        "692c435",
+        "6b67569",
+        "a0eeae2"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/headers.ts",
+      "count": 3,
+      "commits": [
+        "f1da0fc",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 3,
+      "commits": [
+        "f1da0fc",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 3,
+      "commits": [
+        "f1da0fc",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/options.ts",
+      "b": "test/hooks.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "2df9b7e"
+      ]
+    },
+    {
+      "a": "source/utils/options.ts",
+      "b": "test/retry.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8",
+        "d9774cf"
+      ]
+    },
+    {
+      "a": "test-d/normalized-options.ts",
+      "b": "test/main.ts",
+      "count": 3,
+      "commits": [
+        "8778439",
+        "b99fb79",
+        "c426f19"
+      ]
+    },
+    {
+      "a": "test/base-url.ts",
+      "b": "test/main.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "0dd9522",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/base-url.ts",
+      "b": "test/prefix.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "4b37c96",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/context.ts",
+      "count": 3,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/helpers/index.ts",
+      "count": 3,
+      "commits": [
+        "a53fd34",
+        "de66c16",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/response-size.ts",
+      "count": 3,
+      "commits": [
+        "13c8da5",
+        "3ded2aa",
+        "0d59458"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/fetch.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/retry.ts",
+      "count": 3,
+      "commits": [
+        "3ded2aa",
+        "90c6d00",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 3,
+      "commits": [
+        "dfa3f59",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/stream.ts",
+      "count": 3,
+      "commits": [
+        "83c711c",
+        "f87efe6",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/formdata-searchparams.ts",
+      "b": "test/retry.ts",
+      "count": 3,
+      "commits": [
+        "8778439",
+        "83c711c",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/headers.ts",
+      "b": "test/http-error.ts",
+      "count": 3,
+      "commits": [
+        "dfa3f59",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/headers.ts",
+      "b": "test/memory-leak.ts",
+      "count": 3,
+      "commits": [
+        "eaf0b80",
+        "dfa3f59",
+        "f1da0fc"
+      ]
+    },
+    {
+      "a": "test/helpers/create-http-test-server.ts",
+      "b": "test/methods.ts",
+      "count": 3,
+      "commits": [
+        "dfa3f59",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/helpers/create-http-test-server.ts",
+      "b": "test/retry.ts",
+      "count": 3,
+      "commits": [
+        "dfa3f59",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/helpers/with-page.ts",
+      "b": "test/http-error.ts",
+      "count": 3,
+      "commits": [
+        "356d61c",
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/hooks.ts",
+      "b": "test/memory-leak.ts",
+      "count": 3,
+      "commits": [
+        "eaf0b80",
+        "dfa3f59",
+        "f1da0fc"
+      ]
+    },
+    {
+      "a": "test/http-error.ts",
+      "b": "test/stream.ts",
+      "count": 3,
+      "commits": [
+        "692c435",
+        "ecdd45e",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/methods.ts",
+      "b": "test/stream.ts",
+      "count": 3,
+      "commits": [
+        "fa0eac4",
+        "ecdd45e",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/stream.ts",
+      "b": "test/validation.ts",
+      "count": 3,
+      "commits": [
+        "692c435",
+        "16b5936",
+        "6b67569"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/errors/KyError.ts",
+      "count": 2,
+      "commits": [
+        "0d59458",
+        "7f2eade"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/types/common.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "source/types/request.ts",
+      "count": 2,
+      "commits": [
+        "5a3fc90",
+        "0e9d7bb"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/formdata-searchparams.ts",
+      "count": 2,
+      "commits": [
+        "83c711c",
+        "ecdd45e"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/helpers/index.ts",
+      "count": 2,
+      "commits": [
+        "a53fd34",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/helpers/parse-body.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/response-consumption.ts",
+      "count": 2,
+      "commits": [
+        "6b67569",
+        "a0eeae2"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/response-size.ts",
+      "count": 2,
+      "commits": [
+        "83c711c",
+        "0d59458"
+      ]
+    },
+    {
+      "a": "source/core/constants.ts",
+      "b": "test/validation.ts",
+      "count": 2,
+      "commits": [
+        "7f0137d",
+        "6b67569"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/errors/NetworkError.ts",
+      "count": 2,
+      "commits": [
+        "50c3810",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "source/utils/is-network-error.ts",
+      "count": 2,
+      "commits": [
+        "bd0e26f",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test-d/fetch-extensions.ts",
+      "count": 2,
+      "commits": [
+        "58233f1",
+        "d4ce7b1"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/body-size.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/helpers/parse-body.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/helpers/with-performance.ts",
+      "count": 2,
+      "commits": [
+        "f0fdbd4",
+        "974f1e9"
+      ]
+    },
+    {
+      "a": "source/core/Ky.ts",
+      "b": "test/type-guards.ts",
+      "count": 2,
+      "commits": [
+        "13c8da5",
+        "f3b1f7d"
+      ]
+    },
+    {
+      "a": "source/core/retry-timing.ts",
+      "b": "source/types/options.ts",
+      "count": 2,
+      "commits": [
+        "23ca564",
+        "3419113"
+      ]
+    },
+    {
+      "a": "source/core/retry-timing.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "23ca564",
+        "3419113"
+      ]
+    },
+    {
+      "a": "source/errors/ForceRetryError.ts",
+      "b": "source/index.ts",
+      "count": 2,
+      "commits": [
+        "101c74b",
+        "68a5228"
+      ]
+    },
+    {
+      "a": "source/errors/ForceRetryError.ts",
+      "b": "source/types/ky.ts",
+      "count": 2,
+      "commits": [
+        "7f0137d",
+        "68a5228"
+      ]
+    },
+    {
+      "a": "source/errors/ForceRetryError.ts",
+      "b": "source/types/options.ts",
+      "count": 2,
+      "commits": [
+        "7f0137d",
+        "191057d"
+      ]
+    },
+    {
+      "a": "source/errors/ForceRetryError.ts",
+      "b": "source/utils/merge.ts",
+      "count": 2,
+      "commits": [
+        "7f0137d",
+        "191057d"
+      ]
+    },
+    {
+      "a": "source/errors/ForceRetryError.ts",
+      "b": "source/utils/type-guards.ts",
+      "count": 2,
+      "commits": [
+        "101c74b",
+        "68a5228"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/errors/SchemaValidationError.ts",
+      "count": 2,
+      "commits": [
+        "52b8f93",
+        "7f2eade"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/types/request.ts",
+      "count": 2,
+      "commits": [
+        "f76c7cd",
+        "8e171f5"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "source/types/ResponsePromise.ts",
+      "count": 2,
+      "commits": [
+        "bbc98fc",
+        "f76c7cd"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "test/fetch.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/HTTPError.ts",
+      "b": "test/methods.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/KyError.ts",
+      "b": "source/errors/NetworkError.ts",
+      "count": 2,
+      "commits": [
+        "7f2eade",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/KyError.ts",
+      "b": "source/errors/TimeoutError.ts",
+      "count": 2,
+      "commits": [
+        "7f2eade",
+        "101c74b"
+      ]
+    },
+    {
+      "a": "source/errors/KyError.ts",
+      "b": "source/types/retry.ts",
+      "count": 2,
+      "commits": [
+        "7f2eade",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/KyError.ts",
+      "b": "source/utils/body.ts",
+      "count": 2,
+      "commits": [
+        "0d59458",
+        "0dd9522"
+      ]
+    },
+    {
+      "a": "source/errors/KyError.ts",
+      "b": "source/utils/merge.ts",
+      "count": 2,
+      "commits": [
+        "7f2eade",
+        "0dd9522"
+      ]
+    },
+    {
+      "a": "source/errors/NetworkError.ts",
+      "b": "source/errors/SchemaValidationError.ts",
+      "count": 2,
+      "commits": [
+        "52b8f93",
+        "7f2eade"
+      ]
+    },
+    {
+      "a": "source/errors/NetworkError.ts",
+      "b": "source/errors/TimeoutError.ts",
+      "count": 2,
+      "commits": [
+        "52b8f93",
+        "7f2eade"
+      ]
+    },
+    {
+      "a": "source/errors/NetworkError.ts",
+      "b": "source/types/hooks.ts",
+      "count": 2,
+      "commits": [
+        "7f2eade",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/NetworkError.ts",
+      "b": "source/types/options.ts",
+      "count": 2,
+      "commits": [
+        "7f2eade",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/NetworkError.ts",
+      "b": "source/types/retry.ts",
+      "count": 2,
+      "commits": [
+        "7f2eade",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/NetworkError.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "50c3810",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/errors/SchemaValidationError.ts",
+      "b": "source/errors/TimeoutError.ts",
+      "count": 2,
+      "commits": [
+        "52b8f93",
+        "7f2eade"
+      ]
+    },
+    {
+      "a": "source/errors/TimeoutError.ts",
+      "b": "source/types/ky.ts",
+      "count": 2,
+      "commits": [
+        "7f2eade",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/TimeoutError.ts",
+      "b": "source/types/retry.ts",
+      "count": 2,
+      "commits": [
+        "7f2eade",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/errors/TimeoutError.ts",
+      "b": "test/browser.ts",
+      "count": 2,
+      "commits": [
+        "36d0bd3",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test-d/hooks.ts",
+      "count": 2,
+      "commits": [
+        "242c327",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/helpers/index.ts",
+      "count": 2,
+      "commits": [
+        "a53fd34",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/methods.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/index.ts",
+      "b": "test/response-size.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "0d59458"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "source/types/response.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "source/utils/is.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "test/headers.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "test/helpers/index.ts",
+      "count": 2,
+      "commits": [
+        "de66c16",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "test/helpers/parse-body.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/common.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "source/types/response.ts",
+      "count": 2,
+      "commits": [
+        "356d61c",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test-d/hooks.ts",
+      "count": 2,
+      "commits": [
+        "242c327",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test-d/normalized-options.ts",
+      "count": 2,
+      "commits": [
+        "ee806e0",
+        "c426f19"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/base-url.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "0dd9522"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 2,
+      "commits": [
+        "356d61c",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/hooks.ts",
+      "b": "test/methods.ts",
+      "count": 2,
+      "commits": [
+        "ecdd45e",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "source/utils/body.ts",
+      "count": 2,
+      "commits": [
+        "7f0137d",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "source/utils/delay.ts",
+      "count": 2,
+      "commits": [
+        "db4247b",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test-d/fetch-extensions.ts",
+      "count": 2,
+      "commits": [
+        "58233f1",
+        "d4ce7b1"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/base-url.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/prefix.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/stream.ts",
+      "count": 2,
+      "commits": [
+        "ecdd45e",
+        "68a5228"
+      ]
+    },
+    {
+      "a": "source/types/ky.ts",
+      "b": "test/validation.ts",
+      "count": 2,
+      "commits": [
+        "7f0137d",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "source/utils/is.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "source/utils/timeout.ts",
+      "count": 2,
+      "commits": [
+        "e58817d",
+        "e93bc6d"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test-d/fetch-extensions.ts",
+      "count": 2,
+      "commits": [
+        "58233f1",
+        "d4ce7b1"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/formdata-searchparams.ts",
+      "count": 2,
+      "commits": [
+        "8778439",
+        "ecdd45e"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/helpers/parse-body.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/options.ts",
+      "b": "test/memory-leak.ts",
+      "count": 2,
+      "commits": [
+        "eaf0b80",
+        "f1da0fc"
+      ]
+    },
+    {
+      "a": "source/types/request.ts",
+      "b": "source/types/response.ts",
+      "count": 2,
+      "commits": [
+        "f4886ca",
+        "f76c7cd"
+      ]
+    },
+    {
+      "a": "source/types/request.ts",
+      "b": "test/hooks.ts",
+      "count": 2,
+      "commits": [
+        "f4886ca",
+        "8e171f5"
+      ]
+    },
+    {
+      "a": "source/types/request.ts",
+      "b": "test/main.ts",
+      "count": 2,
+      "commits": [
+        "f4886ca",
+        "f76c7cd"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "source/types/retry.ts",
+      "count": 2,
+      "commits": [
+        "356d61c",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "source/utils/is.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/fetch.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/helpers/parse-body.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/methods.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/response.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "source/types/hooks.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "source/utils/type-guards.ts",
+      "count": 2,
+      "commits": [
+        "bbc98fc",
+        "94741a9"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "test/browser.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "test/bytes.ts",
+      "count": 2,
+      "commits": [
+        "481f6f7",
+        "d112283"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "test/http-error.ts",
+      "count": 2,
+      "commits": [
+        "f76c7cd",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/types/ResponsePromise.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "294fe63"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "source/utils/body.ts",
+      "count": 2,
+      "commits": [
+        "55599c8",
+        "8778439"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test/headers.ts",
+      "count": 2,
+      "commits": [
+        "eaf0b80",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 2,
+      "commits": [
+        "356d61c",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 2,
+      "commits": [
+        "356d61c",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test/http-error.ts",
+      "count": 2,
+      "commits": [
+        "356d61c",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/types/retry.ts",
+      "b": "test/methods.ts",
+      "count": 2,
+      "commits": [
+        "6edddd9",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "source/utils/options.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "d89c8c8"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/base-url.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "0dd9522"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/body-size.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "7565d94"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/context.ts",
+      "count": 2,
+      "commits": [
+        "13c8da5",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/headers.ts",
+      "count": 2,
+      "commits": [
+        "fa0eac4",
+        "f1da0fc"
+      ]
+    },
+    {
+      "a": "source/utils/body.ts",
+      "b": "test/type-guards.ts",
+      "count": 2,
+      "commits": [
+        "13c8da5",
+        "f3b1f7d"
+      ]
+    },
+    {
+      "a": "source/utils/delay.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 2,
+      "commits": [
+        "db4247b",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/utils/delay.ts",
+      "b": "test/hooks.ts",
+      "count": 2,
+      "commits": [
+        "a8a3a26",
+        "356d61c"
+      ]
+    },
+    {
+      "a": "source/utils/is-network-error.ts",
+      "b": "test/hooks.ts",
+      "count": 2,
+      "commits": [
+        "bd0e26f",
+        "eaf0b80"
+      ]
+    },
+    {
+      "a": "source/utils/is.ts",
+      "b": "source/utils/normalize.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/is.ts",
+      "b": "test/browser.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/is.ts",
+      "b": "test/headers.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/is.ts",
+      "b": "test/helpers/create-http-test-server.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/is.ts",
+      "b": "test/helpers/parse-body.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/is.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/is.ts",
+      "b": "test/main.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/is.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "bd0e26f",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test-d/hooks.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "ff0155d"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/base-url.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "0dd9522"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/body-size.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/methods.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/merge.ts",
+      "b": "test/network-error.ts",
+      "count": 2,
+      "commits": [
+        "83c711c",
+        "ec3d17f"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/helpers/parse-body.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/http-error.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "source/utils/normalize.ts",
+      "b": "test/validation.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "d9774cf"
+      ]
+    },
+    {
+      "a": "source/utils/options.ts",
+      "b": "test/browser.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "0e9d7bb"
+      ]
+    },
+    {
+      "a": "source/utils/options.ts",
+      "b": "test/validation.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "d9774cf"
+      ]
+    },
+    {
+      "a": "source/utils/timeout.ts",
+      "b": "test/browser.ts",
+      "count": 2,
+      "commits": [
+        "92ef60e",
+        "dddf7ba"
+      ]
+    },
+    {
+      "a": "source/utils/type-guards.ts",
+      "b": "test/main.ts",
+      "count": 2,
+      "commits": [
+        "0dd9522",
+        "94741a9"
+      ]
+    },
+    {
+      "a": "source/utils/type-guards.ts",
+      "b": "test/stream.ts",
+      "count": 2,
+      "commits": [
+        "0d59458",
+        "68a5228"
+      ]
+    },
+    {
+      "a": "test-d/hooks.ts",
+      "b": "test/browser.ts",
+      "count": 2,
+      "commits": [
+        "242c327",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "test-d/hooks.ts",
+      "b": "test/hooks.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "ff0155d"
+      ]
+    },
+    {
+      "a": "test-d/normalized-options.ts",
+      "b": "test/hooks.ts",
+      "count": 2,
+      "commits": [
+        "8778439",
+        "c426f19"
+      ]
+    },
+    {
+      "a": "test-d/normalized-options.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "8778439",
+        "c426f19"
+      ]
+    },
+    {
+      "a": "test/base-url.ts",
+      "b": "test/browser.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/base-url.ts",
+      "b": "test/context.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/base-url.ts",
+      "b": "test/fetch.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/base-url.ts",
+      "b": "test/hooks.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "0dd9522"
+      ]
+    },
+    {
+      "a": "test/body-size.ts",
+      "b": "test/hooks.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "test/body-size.ts",
+      "b": "test/response-size.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "test/body-size.ts",
+      "b": "test/validation.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "692c435"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/helpers/parse-body.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/browser.ts",
+      "b": "test/prefix.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/formdata-searchparams.ts",
+      "count": 2,
+      "commits": [
+        "ecdd45e",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/headers.ts",
+      "count": 2,
+      "commits": [
+        "a8753dc",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/methods.ts",
+      "count": 2,
+      "commits": [
+        "ecdd45e",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/prefix.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/context.ts",
+      "b": "test/response-size.ts",
+      "count": 2,
+      "commits": [
+        "13c8da5",
+        "3ded2aa"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/formdata-searchparams.ts",
+      "count": 2,
+      "commits": [
+        "83c711c",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/network-error.ts",
+      "count": 2,
+      "commits": [
+        "83c711c",
+        "ec3d17f"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/prefix.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/response-size.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "83c711c"
+      ]
+    },
+    {
+      "a": "test/fetch.ts",
+      "b": "test/validation.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "d9774cf"
+      ]
+    },
+    {
+      "a": "test/formdata-searchparams.ts",
+      "b": "test/http-error.ts",
+      "count": 2,
+      "commits": [
+        "ecdd45e",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/formdata-searchparams.ts",
+      "b": "test/methods.ts",
+      "count": 2,
+      "commits": [
+        "ecdd45e",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/headers.ts",
+      "b": "test/helpers/parse-body.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/headers.ts",
+      "b": "test/stream.ts",
+      "count": 2,
+      "commits": [
+        "fa0eac4",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/helpers/create-http-test-server.ts",
+      "b": "test/helpers/parse-body.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/helpers/create-http-test-server.ts",
+      "b": "test/memory-leak.ts",
+      "count": 2,
+      "commits": [
+        "dfa3f59",
+        "f1da0fc"
+      ]
+    },
+    {
+      "a": "test/helpers/index.ts",
+      "b": "test/hooks.ts",
+      "count": 2,
+      "commits": [
+        "de66c16",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/helpers/index.ts",
+      "b": "test/main.ts",
+      "count": 2,
+      "commits": [
+        "de66c16",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/helpers/parse-body.ts",
+      "b": "test/helpers/with-page.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/helpers/parse-body.ts",
+      "b": "test/hooks.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/helpers/parse-body.ts",
+      "b": "test/main.ts",
+      "count": 2,
+      "commits": [
+        "f1da0fc",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/helpers/with-page.ts",
+      "b": "test/methods.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/helpers/with-page.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "2049aff",
+        "2d8d68a"
+      ]
+    },
+    {
+      "a": "test/helpers/with-performance.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "f0fdbd4",
+        "974f1e9"
+      ]
+    },
+    {
+      "a": "test/hooks.ts",
+      "b": "test/response-consumption.ts",
+      "count": 2,
+      "commits": [
+        "692c435",
+        "a0eeae2"
+      ]
+    },
+    {
+      "a": "test/hooks.ts",
+      "b": "test/type-guards.ts",
+      "count": 2,
+      "commits": [
+        "13c8da5",
+        "f3b1f7d"
+      ]
+    },
+    {
+      "a": "test/http-error.ts",
+      "b": "test/response-size.ts",
+      "count": 2,
+      "commits": [
+        "692c435",
+        "deb5a33"
+      ]
+    },
+    {
+      "a": "test/main.ts",
+      "b": "test/memory-leak.ts",
+      "count": 2,
+      "commits": [
+        "dfa3f59",
+        "f1da0fc"
+      ]
+    },
+    {
+      "a": "test/main.ts",
+      "b": "test/prefix.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "1f2ad7f"
+      ]
+    },
+    {
+      "a": "test/main.ts",
+      "b": "test/response-size.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "83c711c"
+      ]
+    },
+    {
+      "a": "test/memory-leak.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "eaf0b80",
+        "dfa3f59"
+      ]
+    },
+    {
+      "a": "test/network-error.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "83c711c",
+        "ec3d17f"
+      ]
+    },
+    {
+      "a": "test/response-consumption.ts",
+      "b": "test/retry.ts",
+      "count": 2,
+      "commits": [
+        "6b67569",
+        "a0eeae2"
+      ]
+    },
+    {
+      "a": "test/response-consumption.ts",
+      "b": "test/stream.ts",
+      "count": 2,
+      "commits": [
+        "692c435",
+        "6b67569"
+      ]
+    },
+    {
+      "a": "test/response-consumption.ts",
+      "b": "test/validation.ts",
+      "count": 2,
+      "commits": [
+        "692c435",
+        "6b67569"
+      ]
+    },
+    {
+      "a": "test/response-size.ts",
+      "b": "test/validation.ts",
+      "count": 2,
+      "commits": [
+        "3ded2aa",
+        "692c435"
+      ]
+    }
+  ],
+  "history": {
+    "commits": 592,
+    "scope": "git log --no-merges, commits touching 2-30 scanned files, pairs seen at least twice"
+  }
+}
