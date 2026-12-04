@@ -13,14 +13,14 @@ const $=s=>document.querySelector(s);
 const query=(q,p={})=>{const r=JSON.parse(db.execute(q,JSON.stringify(p)));if(r.error)throw Error(r.error);return r.rows};
 const select=$('select:not(#sample)');
 const MAX_TARGETS=50;
-const cypherSet='MATCH (f:File)-[:IMPORTS*1..8]->(:File {path:$path}) RETURN DISTINCT f.path AS file, f.test AS test ORDER BY file';
-const cypherUp='MATCH (x:File {path:$path})-[:IMPORTS*1..8]->(f:File) RETURN DISTINCT f.path AS file';
+const cypherUp='MATCH p=shortestPath((x:File {path:$path})-[:IMPORTS*1..8]->(f:File)) WHERE f.path<>$path RETURN DISTINCT f.path AS file';
+const cypherDirect='MATCH (x:File {path:$path})-[:IMPORTS]->(y:File) RETURN DISTINCT y.path AS file';
 const cypherCo='MATCH (x:File {path:$path})-[c:COCHANGES]-(f:File) RETURN f.path AS file, c.count AS count, c.commits AS commits ORDER BY count DESC, file LIMIT 60';
 const cypher='MATCH p=shortestPath((f:File)-[:IMPORTS*1..8]->(x:File {path:$path})) WHERE f.path<>$path RETURN f.path AS file, f.test AS test, nodes(p) AS nodes, relationships(p) AS evidence, length(p) AS hops ORDER BY hops, file LIMIT 2001';
 const status=t=>{$('#status').textContent=t};
 
 function load(g,{keep=false}={}){
-  if(!['reachline/v1','scope-ledger/v1'].includes(g.schema)||!Array.isArray(g.files)||!Array.isArray(g.edges)||g.files.length>2000||g.edges.length>10000)throw Error('Unsupported or oversized graph');
+  if(!['reachline/v1','scope-ledger/v1'].includes(g.schema)||!Array.isArray(g.files)||!Array.isArray(g.edges)||!g.files.length||g.files.length>2000||g.edges.length>10000)throw Error('Unsupported, empty or oversized graph (needs a reachline/v1 snapshot with 1-2000 files, 10000 edges max)');
   db.reset();
   for(const f of g.files)query('CREATE (:File {path:$path, hash:$hash, test:$test})',f);
   for(const e of g.edges.filter(e=>!(runtimeOnly&&e.typeOnly)))query('MATCH (a:File {path:$from}),(b:File {path:$to}) CREATE (a)-[:IMPORTS {line:$line, kind:$kind, sourceHash:$sourceHash}]->(b)',e);
@@ -43,7 +43,7 @@ function run(){
   for(const path of mapped){
     const rows=query(cypher,{path});if(rows.length>2000)truncated=true;
     for(const r of rows.slice(0,2000)){if(changedSet.has(r.file))continue;const prev=byFile.get(r.file);if(!prev||r.hops<prev.hops)byFile.set(r.file,{...r,target:path})}
-    if(query(cypherSet,{path}).some(r=>r.file===path))cycle=true;
+    {const reach=new Set(rows.slice(0,2000).map(r=>r.file));if(query(cypherDirect,{path}).some(r=>r.file===path||reach.has(r.file)))cycle=true}
     for(const r of query(cypherUp,{path}))upstream.add(r.file);
     for(const r of query(cypherCo,{path})){const o=partnerMap.get(r.file);if(!o||r.count>o.count)partnerMap.set(r.file,{...r,target:path})}
   }
@@ -69,7 +69,7 @@ function run(){
   for(const r of impacted){const li=document.createElement('li'),code=document.createElement('code'),span=document.createElement('span');code.textContent=r.file;span.textContent=r.hops===1?'Direct import':r.hops+' hops';li.append(code,span);list.append(li)}
   if(!impacted.length)list.textContent=mapped.length?'No downstream imports found within eight hops. Not a safety verdict.':'Nothing in the graph matches the changed files.';
   $('#testlist').textContent=tests.map(t=>t.file).join(' · ')||'No reachable test imports in this snapshot';
-  $('#cypher').textContent=cypherSet+'\n\n'+cypher;
+  $('#cypher').textContent=cypher+'\n\n'+cypherUp+'\n\n'+cypherDirect;
   const notes=[];
   if(unmapped.length)notes.push(unmapped.length+' changed file(s) are not in the graph (config, docs, assets, new files, excluded folders, or a graph from a different commit). Their effects are unknown.');
   if(capped)notes.push('Only the first '+MAX_TARGETS+' changed files were analyzed.');
@@ -87,7 +87,7 @@ function run(){
 // 1. paste a diff
 function applyDiff(){
   const text=$('#diff').value;const d=parseDiff(text);
-  if(!d.files.length){status(text.trim()?'No changed files found in that text. Paste output of `git diff`.':'Paste a git diff first.');return}
+  if(!d.files.length){changed=[];run();status(text.trim()?'No changed files found in that text. Paste output of `git diff`.':'Paste a git diff first.');return}
   changed=d.files.flatMap(f=>f.oldPath&&f.oldPath!==f.path?[f.path,f.oldPath]:[f.path]);
   run();status(d.files.length+' changed file(s) read from the diff · snapshot '+String(snapshot.id).slice(0,12));
 }
@@ -116,7 +116,8 @@ async function analyzeFolder(fileList){
   status('Parsing '+sources.size+' files with the TypeScript compiler…');
   const ts=(await import('typescript')).default||(await import('typescript'));
   const readText=async rel=>{const x=keep.find(k=>k.rel===rel);return x?await x.f.text():null};
-  const snap=analyze({ts,sources,hashes,tsconfigText:await readText('tsconfig.json'),packageJsonText:await readText('package.json'),exists:r=>filePaths.has(r)||dirPaths.has(r),isFile:r=>filePaths.has(r),unknown,limits:LIM});
+  const tsconfigs={},packageJsons={};for(const x of keep){const n=x.rel.split('/').at(-1);if((n==='tsconfig.json'||n==='package.json')&&x.f.size<500000)(n==='tsconfig.json'?tsconfigs:packageJsons)[x.rel]=await x.f.text()}
+  const snap=analyze({ts,sources,hashes,tsconfigs,packageJsons,exists:r=>filePaths.has(r)||dirPaths.has(r),isFile:r=>filePaths.has(r),unknown,limits:LIM});
   snap.id=await sha(JSON.stringify(snap));
   snap.history=null;
   return snap;

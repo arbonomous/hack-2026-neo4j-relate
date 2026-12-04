@@ -63,12 +63,12 @@ Copy it first if you do not want to modify the file. Real-repo graphs ship as JS
 | [sindresorhus/ky](docs/evals/ky.md) @ 3541888 | 98 TS | 190 | Reach sets and every shortest path matched an independent BFS; a real import cycle found and hand-checked |
 | [shadcn-ui/taxonomy](docs/evals/taxonomy.md) @ 298a885 | 129 | 258 | tsconfig `@/*` aliases resolved; every importer of a sample component accounted for |
 
-Two repos so far; that is the honest sample size.
+Six more repos (zod, tRPC, Vue core, SWR, got, date-fns), including monorepos, are in [docs/evals/stress.md](docs/evals/stress.md): 12 of 12 reach sets matched an independent BFS, and the stress run found and fixed five bugs.
 
 ## Honest limits
 
 - File-level reachability, not symbol-level. A reachable test is not proof of coverage. No tests are executed.
-- Static imports, re-exports, type-only imports, `require` and literal dynamic `import()`. Aliases: tsconfig `baseUrl` / `paths` at the repo root only (no `extends`, project references or package exports maps).
+- Static imports, re-exports, type-only imports, `require` and literal dynamic `import()`. Aliases: nearest-tsconfig `baseUrl` / `paths`, and workspace package names via package.json `exports`/`main`. No tsconfig `extends` or project references.
 - Eight-hop reach bound. Browser folder analysis caps at 2000 code files / 20 MB and carries no git history; use the CLI with `--git` for history.
 - The history signal is weak and advisory: about 25% precision at about one suggestion per change on ky.
 - Verified in Brave and headless Firefox 157; not tested in Safari.
