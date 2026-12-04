@@ -4,7 +4,7 @@
 
 ![Reachline reviewing a change in the ky repository](docs/screenshots/polish-desktop.png)
 
-## Why
+## Use case
 
 Reviewers and coding agents change files blind: the blast radius of an edit usually shows up as the next failing build. Reachline makes the blast radius visible before the change, and says plainly when it does not know.
 
@@ -21,12 +21,29 @@ Or point it at your own work: paste a `git diff` and the changed files are detec
 
 ## How Relate is used
 
+- **Mode:** in memory in the browser (`@relate/relate-wasm`), and single file on disk (`.rl`, via `relate-db`).
+- **Why this mode:** the browser app has to run with no server and no upload, so the graph lives in memory and is rebuilt per repo in seconds. The single-file store exists so a judge can open the same graph with the Python or CLI tools and inspect it without running the app.
+- **What the graph models:** `File` nodes (path, hash, test flag), `IMPORTS` edges (source line, kind, type-only flag, source hash), `COCHANGES` edges from `git log`, and one `Snapshot` node.
+
 - **`@relate/relate-wasm` 1.4.0 in the browser.** The import graph is loaded with `CREATE` statements, then queried with real Cypher: one variable-length reach query and one `shortestPath` per affected file (up to eight hops), using `nodes(p)`, `relationships(p)`, `DISTINCT`, `ORDER BY` and undirected relationship matching. The page shows the actual Cypher it ran.
 - **Two graphs in one store.** `IMPORTS` edges from the TypeScript AST, each with its source line and file hash, plus `COCHANGES` edges from `git log`. That combination answers a question neither graph answers alone: which files changed together in history but have no import path?
 - **`relate-db` 1.4.0 (Python).** `scripts/persist.py` builds a native persistent `.rl` store from a snapshot; a prebuilt store for the synthetic fixture ships in `fixtures/checkout/fixture.rl`.
 
+## Where the data lives
+
+`fixtures/checkout/fixture.rl` is a persistent Relate store (8 files, 7 import edges, 1 snapshot). Open it with:
+
+```python
+import relate
+with relate.connect('fixtures/checkout/fixture.rl') as c:
+    print(c.execute('MATCH (f:File)-[e:IMPORTS]->(g:File) RETURN f.path, e.line, g.path').fetchall())
+```
+
+Copy it first if you do not want to modify the file. Real-repo graphs ship as JSON snapshots in `public/samples/`; `scripts/persist.py` turns any snapshot into a `.rl` store.
+
 ## What you get
 
+- A blast-radius map: the changed file at the centre, one ring per import hop, tests as squares, hover any node for the exact import line behind each hop.
 - Change impact: downstream files and reachable tests, each with its shortest import path and the source line behind every hop.
 - A one-line risk reading (narrow, moderate or wide) computed from counts, with every blind spot listed. A reading aid, not a score.
 - Unknowns reported as results, never passed over: external packages, unresolved aliases, non-literal dynamic imports, parse errors, skipped files.

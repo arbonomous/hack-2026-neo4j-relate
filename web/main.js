@@ -1,3 +1,4 @@
+import {renderBlast} from './blast.js';
 import init,{RelateDb} from '@relate/relate-wasm';
 import wasmUrl from '@relate/relate-wasm/relate_bg.wasm?url';
 import './style.css';
@@ -79,7 +80,7 @@ function run(){
   $('#unknown').textContent=((extN?extN+' external package imports are outside the repo and not analyzed.\n':'')+(nonCodeN?nonCodeN+' imports resolve to declaration or asset files (.d.ts, .css) that are not graph nodes.\n':'')+gapsList.map(u=>`${u.file}:${u.line||'?'} ${u.kind}`).join('\n'))||'No unresolved repo imports detected in this scope';
   $('#hidden').textContent=snapshot.cochange?(hidden.length?hidden.map(h=>`${h.file}  changed together ${h.count}x (e.g. ${h.commits.split(',')[0]})`).join('\n'):'No history-only partners for the changed files.'):'No git history in this snapshot. Run the importer with --git to add it.';
   $('#evidence').textContent=all.slice(0,8).map(r=>r.nodes.map((n,i)=>n.properties.path+(i<r.evidence.length?' :'+r.evidence[i].properties.line+' → ':'')).join('')).join('\n');
-  $('.graph').replaceChildren(...all.filter(r=>!r.test).slice(0,3).map(r=>{const d=document.createElement('div');d.className='node';d.textContent=r.nodes.map(n=>n.properties.path.split('/').at(-1)).join(' → ');return d}));
+  renderBlast($('.graph'),result);
   window.__result=result;
 }
 
